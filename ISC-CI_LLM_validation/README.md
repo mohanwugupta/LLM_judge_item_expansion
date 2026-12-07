@@ -1,5 +1,22 @@
 # ISC-CI LLM Validation
 
+## Latest Results and Sensitivity Run
+
+See [December 7 results](../docs/iscci_semantic_retraining/RESULTS_20261207.md)
+for the completed ISC40/matched ISC-CI comparisons and all human-task figures.
+The separate [no-prevalence sensitivity](../docs/iscci_semantic_retraining/NO_PREVALENCE_SENSITIVITY.md)
+retains singleton features without overwriting those results.
+
+## Current Production Default: ISC40 and Matched ISC-CI
+
+The default `run_semantic_retraining.py` profile now uses full-domain40-epoch ISC
+checkpoints and matched source-to-source ISC-CI only. No cross-condition grid or
+new paid calls. See [FULL_DOMAIN40_MATCHED_ISCCI.md](../docs/iscci_semantic_retraining/FULL_DOMAIN40_MATCHED_ISCCI.md)
+for commands, post-hoc epoch selection, original projection, context filtering
+and evaluation. The >3-positive-object criterion is explicitly flagged for
+revisiting; it is not a judge-count rule. Historical commands below require an
+explicit `--profile native-isc`, `--profile archived-native`, or `--profile legacy`.
+
 ## Current Full-Domain Results
 
 The full 350-object Luna V3/V3.1 and source-only V4 semantic training and original

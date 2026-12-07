@@ -1,0 +1,14 @@
+{
+  "version": "isc40-no-context-prevalence-cutoff-1",
+  "stage1_epochs": 40,
+  "seeds": [0, 1, 2, 3],
+  "context_pairing": "matched_only",
+  "minimum_positive_objects": 1,
+  "human_rater_cutoff": 3,
+  "support_policy": "requested1or2; cap at distinct positive availability; zero-pad unused slots; no replacement",
+  "output_directory": "artifacts/semantic_retraining_no_prevalence_20261207_v1",
+  "report_directory": "reports/semantic_retraining_no_prevalence_20261207_v1",
+  "downstream_protocol": "configs/v4_human_behavior_validation.json",
+  "selection_status": "Investigator-requested post-hoc sensitivity after reviewing filtered human results",
+  "no_new_api_calls": true
+}

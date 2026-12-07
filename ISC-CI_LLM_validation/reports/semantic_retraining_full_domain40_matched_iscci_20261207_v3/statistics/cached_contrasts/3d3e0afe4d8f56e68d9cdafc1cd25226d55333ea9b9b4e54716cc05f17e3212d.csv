@@ -1,0 +1,55 @@
+condition_a,condition_b,task,dataset,metric,difference_a_minus_b,ci_low,ci_high,paired_seeds,paired_items,finite_bootstrap_draws
+v4_source_v3_1_C_calibrated,released,asymmetry,asymmetry,paper_statistic,-0.12499999999999997,-0.32258064516129026,0.08571428571428572,4,50,2000
+v4_source_v3_1_C_calibrated,released,asymmetry,asymmetry,spearman_r,-0.16915984388498312,-0.4679621546312089,0.1334876776061215,4,50,2000
+v4_source_v3_1_C_calibrated,released,asymmetry,asymmetry,cv_rmse,0.018806609251054728,-0.021325415800078452,0.056085385793087986,4,50,2000
+v4_source_v3_1_C_calibrated,released,context,context,paper_statistic,-0.02631578947368421,-0.14473684210526316,0.08974358974358973,4,41,2000
+v4_source_v3_1_C_calibrated,released,context,context,spearman_r,0.07809233449477351,-0.35164645274676004,0.48424424028889024,4,41,2000
+v4_source_v3_1_C_calibrated,released,context,context,cv_rmse,-0.010424647928940337,-0.02880060659065334,0.006375798330804295,4,41,2000
+v4_source_v3_1_C_calibrated,released,induction,Bhatia - Exp 1,paper_statistic,0.01039095338994045,-0.17483308767024033,0.19823396119838518,4,132,2000
+v4_source_v3_1_C_calibrated,released,induction,Bhatia - Exp 1,spearman_r,0.023562176334852747,-0.1729467009260494,0.2305460261846543,4,132,2000
+v4_source_v3_1_C_calibrated,released,induction,Bhatia - Exp 1,cv_rmse,-0.030699831533524513,-1.3836597738366578,1.256851322900809,4,132,2000
+v4_source_v3_1_C_calibrated,released,induction,Bhatia - Exp 3,paper_statistic,-0.047378032242983426,-0.22309886558222544,0.1458994461068147,4,124,2000
+v4_source_v3_1_C_calibrated,released,induction,Bhatia - Exp 3,spearman_r,-0.02416698793928411,-0.20951397796977542,0.1663056072826774,4,124,2000
+v4_source_v3_1_C_calibrated,released,induction,Bhatia - Exp 3,cv_rmse,0.18236129678650626,-0.5802466554954421,0.9124686560750965,4,124,2000
+v4_source_v3_1_C_calibrated,released,induction,Han - Exp 2,paper_statistic,-0.17901034470905053,-0.2736158644947698,-0.08788359936173405,4,759,2000
+v4_source_v3_1_C_calibrated,released,induction,Han - Exp 2,spearman_r,-0.18959369196337747,-0.28358629550686226,-0.09738264092575262,4,759,2000
+v4_source_v3_1_C_calibrated,released,induction,Han - Exp 2,cv_rmse,1.8682359882396051,0.9096815092093753,2.852445454752031,4,759,2000
+v4_source_v3_1_C_calibrated,released,induction,Osherson - Exp 4,paper_statistic,0.04275904872572331,-0.3710955026465039,0.4477665639056741,4,10,1998
+v4_source_v3_1_C_calibrated,released,induction,Osherson - Exp 4,spearman_r,0.028875513324803093,-0.30510522958435893,0.43301270189221935,4,10,1998
+v4_source_v3_1_C_calibrated,released,induction,Osherson - Exp 4,cv_rmse,-0.030837994515414663,-0.13509946036062356,0.040853694291352584,4,10,2000
+v4_source_v3_1_C_calibrated,released,induction,Rips,paper_statistic,-0.4027488949913373,-0.6436009421248938,-0.08423997127763354,4,42,2000
+v4_source_v3_1_C_calibrated,released,induction,Rips,spearman_r,-0.27818134688965557,-0.5856749488635067,0.014038098519054583,4,42,2000
+v4_source_v3_1_C_calibrated,released,induction,Rips,cv_rmse,1.8296732765181627,-0.4844353518527783,4.068201418580528,4,42,2000
+v4_source_v3_1_C_calibrated,released,nonmonotonicity,nonmonotonicity,paper_statistic,-0.140625,-0.33125,0.05937499999999998,4,80,2000
+v4_source_v3_1_C_calibrated,released,nonmonotonicity,nonmonotonicity,spearman_r,0.15003762455478098,-0.10326241696526867,0.3892420598962516,4,80,2000
+v4_source_v3_1_C_calibrated,released,nonmonotonicity,nonmonotonicity,cv_rmse,-0.00013986757680466144,-0.005293269990007526,0.004940540487723118,4,80,2000
+v4_source_v3_1_C_calibrated,released,similarity,Birds,paper_statistic,-0.2523510439673428,-0.3472630913759934,-0.16551707905116833,4,435,2000
+v4_source_v3_1_C_calibrated,released,similarity,Birds,spearman_r,-0.30715335373365193,-0.39301092251411757,-0.21593578474707228,4,435,2000
+v4_source_v3_1_C_calibrated,released,similarity,Birds,cv_rmse,0.09532646162290624,0.0641936497790396,0.12734939990246819,4,435,2000
+v4_source_v3_1_C_calibrated,released,similarity,Clothing,paper_statistic,-0.06686417492549021,-0.20402012182442128,0.06082724505505819,4,406,2000
+v4_source_v3_1_C_calibrated,released,similarity,Clothing,spearman_r,-0.14016948100703985,-0.26670521141921033,-0.01695105194975169,4,406,2000
+v4_source_v3_1_C_calibrated,released,similarity,Clothing,cv_rmse,0.010949800193533019,-0.013422746803075862,0.03511050016046094,4,406,2000
+v4_source_v3_1_C_calibrated,released,similarity,Fish,paper_statistic,-0.07926988450987166,-0.20838199663916576,0.03868957680301793,4,253,2000
+v4_source_v3_1_C_calibrated,released,similarity,Fish,spearman_r,-0.1586771219212893,-0.2683511892139327,-0.04829847345697215,4,253,2000
+v4_source_v3_1_C_calibrated,released,similarity,Fish,cv_rmse,0.031292186809736916,-0.014408898686542137,0.07447697401048972,4,253,2000
+v4_source_v3_1_C_calibrated,released,similarity,Insects,paper_statistic,0.01749130284591341,-0.12627456277967208,0.15077126559046142,4,325,2000
+v4_source_v3_1_C_calibrated,released,similarity,Insects,spearman_r,-0.10053003687973011,-0.24349958133322763,0.03290308907147572,4,325,2000
+v4_source_v3_1_C_calibrated,released,similarity,Insects,cv_rmse,-0.0011115354858179105,-0.030305083581609105,0.028251447836123572,4,325,2000
+v4_source_v3_1_C_calibrated,released,similarity,Mammals,paper_statistic,-0.12912198269773384,-0.215433203667956,-0.04352784536835451,4,435,2000
+v4_source_v3_1_C_calibrated,released,similarity,Mammals,spearman_r,-0.10412669093517338,-0.19796954416191737,-0.01398169959509408,4,435,2000
+v4_source_v3_1_C_calibrated,released,similarity,Mammals,cv_rmse,0.04659327618464146,0.013081157162619025,0.08041559921735028,4,435,2000
+v4_source_v3_1_C_calibrated,released,similarity,Reptiles,paper_statistic,-0.11488491216365669,-0.22173585885414301,-0.01639366276596653,4,190,2000
+v4_source_v3_1_C_calibrated,released,similarity,Reptiles,spearman_r,-0.07770030135547437,-0.20348602783932843,0.05015287935654455,4,190,2000
+v4_source_v3_1_C_calibrated,released,similarity,Reptiles,cv_rmse,0.0535859465723721,0.007487554408874711,0.10125644248412824,4,190,2000
+v4_source_v3_1_C_calibrated,released,similarity,Tools,paper_statistic,-0.14278197437895013,-0.26162287074673135,-0.00730979751758165,4,351,2000
+v4_source_v3_1_C_calibrated,released,similarity,Tools,spearman_r,-0.21995462870462867,-0.3257088919122217,-0.09630469923336817,4,351,2000
+v4_source_v3_1_C_calibrated,released,similarity,Tools,cv_rmse,0.031495472087401846,0.0020364060675558764,0.05816082206409077,4,351,2000
+v4_source_v3_1_C_calibrated,released,similarity,Vehicles,paper_statistic,-0.5154847398376213,-0.6241700149411786,-0.3914987310611255,4,351,2000
+v4_source_v3_1_C_calibrated,released,similarity,Vehicles,spearman_r,-0.3656833444333444,-0.48338575014865176,-0.25528047742774856,4,351,2000
+v4_source_v3_1_C_calibrated,released,similarity,Vehicles,cv_rmse,0.2248493770165567,0.17044825283598602,0.2788594229462746,4,351,2000
+v4_source_v3_1_C_calibrated,released,similarity,Weapons,paper_statistic,-0.27352737911327024,-0.4235793897061832,-0.13129927389127782,4,171,2000
+v4_source_v3_1_C_calibrated,released,similarity,Weapons,spearman_r,-0.31034459604900666,-0.4327098668976855,-0.18761556334929744,4,171,2000
+v4_source_v3_1_C_calibrated,released,similarity,Weapons,cv_rmse,0.14221648242820628,0.08504987437529206,0.2007443661761489,4,171,2000
+v4_source_v3_1_C_calibrated,released,thematic,thematic,paper_statistic,-0.34913793103448276,-0.46131465517241377,-0.21551724137931036,4,58,2000
+v4_source_v3_1_C_calibrated,released,thematic,thematic,spearman_r,0.05551880735587876,-0.34892529355403035,0.4311718512509935,4,58,2000
+v4_source_v3_1_C_calibrated,released,thematic,thematic,cv_rmse,-0.003881957956655316,-0.01954831354737916,0.0086577262894994,4,58,2000

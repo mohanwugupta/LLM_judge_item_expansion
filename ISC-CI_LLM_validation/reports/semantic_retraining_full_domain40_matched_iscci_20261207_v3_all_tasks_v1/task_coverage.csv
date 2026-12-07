@@ -1,0 +1,8 @@
+task,conditions,seeds,prediction_rows
+asymmetry,15,4,3000
+context,15,4,2460
+induction,15,4,64020
+nonmonotonicity,15,4,4800
+phenomena,15,4,420000
+similarity,15,4,175020
+thematic,15,4,3480

@@ -16,5 +16,7 @@ ISC-CI_LLM_validation/inputs/semantic_classification_r2_20261103_144630.tar.gz f
 ISC-CI_LLM_validation/inputs/original_isc_reference_inputs.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/inputs/luna_full_domain_20261206_inputs.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/inputs/luna_isc_20261206_outputs.tar.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/inputs/luna_isc40_70_20261207_outputs.tar.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/semantic_retraining_full_domain40_matched_iscci_20261207_v3/*.csv.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/luna_v4_source_isc_20261205_v2/source_data/object_rdms.npz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/luna_v4_source_isc_20261205_v2/source_data/triplet_item_predictions.csv filter=lfs diff=lfs merge=lfs -text

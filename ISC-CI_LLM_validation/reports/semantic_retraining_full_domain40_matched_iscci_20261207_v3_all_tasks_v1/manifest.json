@@ -1,0 +1,23 @@
+{
+  "correction": "Qualitative simulations grouped per condition/seed; six human-task results unchanged",
+  "files": {
+    "RESULTS.md": "b53d3bf114f843bf2a14e3efe134bfa9c83410ec546823fabb9a1f69ddfd3d8f",
+    "all_conditions_overview.csv": "a6fdce2808efcccd0a5325c64f5a7df94fe27052593907e2b34f3ff336dc3d38",
+    "all_datasets_statistics_with_intervals.csv": "fc64051a59f053f9bee6f7dce34e5f64808e6d3cef7c27894248a7d2148fba91",
+    "all_human_tasks.pdf": "c9de78d895e0073d6f82e954dd75ee309fe5fb13dc04d6923dfb88010d718760",
+    "all_human_tasks.png": "1894ffad2e414664f5fad981e7cf92bef5a12b0647f6d464334d00c3ced007e7",
+    "original_paper_statistics_all_datasets.csv": "19f277d9f268a51b0b3adcb078e9c01d46dfd3b029c064d4c32fd778a3430eb2",
+    "phenomena_condition_summary.csv": "e0a93e848a361dea89d28976b09d34928b8148f060c58be74ba84b3800f43dbd",
+    "phenomena_per_condition_seed.csv": "61a7c52ff6c7eff05a02c268d186072041632199a78004f707ee9aba4c29e1eb",
+    "task_coverage.csv": "8f07ff90eb293990cc82f12541415262285b08e589569acc835ff3fe99b53f9e"
+  },
+  "no_retraining": true,
+  "original_sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_full_domain40_matched_iscci_20261207_v3/all_behavior_items.csv.gz": "69f169fcf0838e4031a634731d16542e1b6af49d272ea1fe657f7d56b1f3b9e2",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_full_domain40_matched_iscci_20261207_v3/manifest.json": "a01fb2680cbc9df22dee77b21e0c443f53b581003b7e92f66da3a4c80a028d63",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_full_domain40_matched_iscci_20261207_v3/statistics/per_seed_statistics.csv": "56c545cff81f04d759c3cc87eacdf49e337ca77fc38cec028c2b972b873064ba",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_full_domain40_matched_iscci_20261207_v3/statistics/summary.csv": "4de04b63aad12028829d83504ef52392dac808e5ad18714a3274e1b6bbde9c8b",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/summarize_full_domain40.py": "cca0ad5bdd6042a0be69ced0ff4c2bed60dc3dcc9a543f15c52a8a5782d69d28"
+  },
+  "reporting_only": true
+}

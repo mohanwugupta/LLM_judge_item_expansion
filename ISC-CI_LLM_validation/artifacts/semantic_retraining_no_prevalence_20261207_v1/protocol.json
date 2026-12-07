@@ -1,0 +1,46 @@
+{
+  "comparisons": "Same original human tasks, probes, scoring, folds, uncertainties; paired contrasts against filtered source/seed matches",
+  "config": {
+    "context_pairing": "matched_only",
+    "downstream_protocol": "configs/v4_human_behavior_validation.json",
+    "human_rater_cutoff": 3,
+    "minimum_positive_objects": 1,
+    "no_new_api_calls": true,
+    "output_directory": "artifacts/semantic_retraining_no_prevalence_20261207_v1",
+    "report_directory": "reports/semantic_retraining_no_prevalence_20261207_v1",
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "selection_status": "Investigator-requested post-hoc sensitivity after reviewing filtered human results",
+    "stage1_epochs": 40,
+    "support_policy": "requested1or2; cap at distinct positive availability; zero-pad unused slots; no replacement",
+    "version": "isc40-no-context-prevalence-cutoff-1"
+  },
+  "confounds": "More feature classes dilute fixed episode budget and change effective one/two-shot mix; not a unique causal estimate of rare-feature content",
+  "downstream_settings": {
+    "batch_size": 128,
+    "episodes_per_epoch": 1024,
+    "epochs": 400,
+    "freeze_semantic_embedding": true,
+    "learning_rate": 0.001,
+    "support_sizes": [
+      1,
+      2
+    ],
+    "task_loss_weight": 0.5
+  },
+  "human_rater_cutoff_unchanged": 3,
+  "no_paid_calls": true,
+  "original_parent_protocol": "d72748fc6bb9f79bca00620f50ca2ddb785e8e5c17af4698715fb41b55b12e7d",
+  "projection": "Same released293-row projection and verified-object sensitivity",
+  "sampler": "RareFeatureDataset",
+  "sampler_sha256": "a94db6df87cdd9c1b5e4d4ed0760be22eff605ae23b1af3126fee603741cfce7",
+  "source_only_zero_caveat": true,
+  "stage1": "Reuse identical52 epoch40 encoders; no Stage1 retraining",
+  "support_policy": "Cap requested shots at distinct positive availability; preserve zero support/query padding; no replacement or fabricated labels",
+  "unchanged_eligible_tasks": "Episode arrays and RNG exactly match native sampler whenever at least2 positives exist",
+  "zero_positive_exclusion": "No available positive support; never convert absence into a positive"
+}

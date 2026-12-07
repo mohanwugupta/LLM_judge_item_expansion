@@ -1,0 +1,14 @@
+{
+  "version": "full-domain-isc40-matched-iscci-1",
+  "stage1_epochs": 40,
+  "seeds": [0, 1, 2, 3],
+  "stage1_checkpoint_source": "artifacts/luna_isc_70epochs_20261206_v1",
+  "output_directory": "artifacts/semantic_retraining_full_domain40_matched_iscci_20261207_v3",
+  "report_directory": "reports/semantic_retraining_full_domain40_matched_iscci_20261207_v3",
+  "context_pairing": "matched_only",
+  "stage2_object_convention": "original_293_release_projection",
+  "stage2_feature_retention": "positive_object_count > 3; binary LLM matrices do not receive a human rater-count threshold",
+  "stage1_selection_status": "Investigator selected 40 after inspecting 30-to-70 training and human-triplet curves; post-hoc, not preregistered",
+  "downstream_protocol": "configs/v4_human_behavior_validation.json",
+  "no_new_api_calls": true
+}

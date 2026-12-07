@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
-"""Original ISC training by default; old workflows require an explicit profile."""
+"""Full-domain ISC40 and matched ISC-CI by default; historical profiles remain explicit."""
 import argparse
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument(
         "--profile",
-        choices=["native-isc", "archived-native", "legacy", "upstream-faithful"],
-        default="native-isc",
+        choices=["full-domain-isc", "native-isc", "archived-native", "legacy", "upstream-faithful"],
+        default="full-domain-isc",
     )
     parser.add_argument("--accept-documented-isc-limitations", action="store_true")
     profile, remaining = parser.parse_known_args(sys.argv[1:] if argv is None else argv)
-    if profile.profile == "native-isc":
+    if profile.profile == "full-domain-isc":
+        from semantic_retraining.full_domain40 import main as entry
+    elif profile.profile == "native-isc":
         if profile.accept_documented_isc_limitations:
             parser.error(
                 "The old scoped opt-in is archived; use the original-human reference stage first"

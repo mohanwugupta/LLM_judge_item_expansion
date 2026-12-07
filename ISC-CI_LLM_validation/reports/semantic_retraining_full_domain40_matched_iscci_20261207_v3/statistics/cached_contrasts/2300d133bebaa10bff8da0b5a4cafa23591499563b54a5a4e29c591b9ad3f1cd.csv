@@ -1,0 +1,55 @@
+condition_a,condition_b,task,dataset,metric,difference_a_minus_b,ci_low,ci_high,paired_seeds,paired_items,finite_bootstrap_draws
+v4_source_v3_1_B_locked,original_reconstructed,asymmetry,asymmetry,paper_statistic,-0.19852941176470584,-0.3857305194805195,-0.022622053872054425,4,50,2000
+v4_source_v3_1_B_locked,original_reconstructed,asymmetry,asymmetry,spearman_r,-0.2914615706171565,-0.5537772152208911,-0.017913422892466835,4,50,2000
+v4_source_v3_1_B_locked,original_reconstructed,asymmetry,asymmetry,cv_rmse,0.025437396005628714,-0.008198571540376802,0.05679180752388963,4,50,2000
+v4_source_v3_1_B_locked,original_reconstructed,context,context,paper_statistic,-0.06578947368421048,-0.15131578947368418,0.013157894736842146,4,41,2000
+v4_source_v3_1_B_locked,original_reconstructed,context,context,spearman_r,0.1635017421602787,-0.14907172310464675,0.4726988778974733,4,41,2000
+v4_source_v3_1_B_locked,original_reconstructed,context,context,cv_rmse,0.004017781630398953,-0.014041705579427617,0.024799421728520604,4,41,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Bhatia - Exp 1,paper_statistic,0.028883044915889264,-0.15060760679108662,0.22234503239029216,4,132,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Bhatia - Exp 1,spearman_r,0.0598668162431434,-0.12778015839661924,0.24938139935558398,4,132,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Bhatia - Exp 1,cv_rmse,-0.16751404603226883,-1.5752847582750396,1.1718524495099554,4,132,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Bhatia - Exp 3,paper_statistic,-0.05668486410842665,-0.24251387891495058,0.14258281923561708,4,124,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Bhatia - Exp 3,spearman_r,0.00402678227221176,-0.1832336514415582,0.19737671986166525,4,124,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Bhatia - Exp 3,cv_rmse,0.18524430904688094,-0.59997196730783,0.8922144737312189,4,124,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Han - Exp 2,paper_statistic,-0.1285696117123918,-0.19232605016107637,-0.06896565019644443,4,759,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Han - Exp 2,spearman_r,-0.1264653507520057,-0.1917890244669272,-0.06620044575954553,4,759,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Han - Exp 2,cv_rmse,1.426907489911366,0.7457509158679131,2.122755814051721,4,759,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Osherson - Exp 4,paper_statistic,0.06416425684562574,-0.24313267605681346,0.5603482901193553,4,10,1998
+v4_source_v3_1_B_locked,original_reconstructed,induction,Osherson - Exp 4,spearman_r,0.06383008208640675,-0.1759374999999999,0.5750569476082011,4,10,1998
+v4_source_v3_1_B_locked,original_reconstructed,induction,Osherson - Exp 4,cv_rmse,-0.051259750363584836,-0.15632188811337208,0.04528972515334236,4,10,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Rips,paper_statistic,-0.16165827360915097,-0.37886757067560267,0.11591125477070438,4,42,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Rips,spearman_r,-0.06198032925742107,-0.3699351625018358,0.25447053588816587,4,42,2000
+v4_source_v3_1_B_locked,original_reconstructed,induction,Rips,cv_rmse,0.4928638783447439,-1.1557334908898222,2.025849823126348,4,42,2000
+v4_source_v3_1_B_locked,original_reconstructed,nonmonotonicity,nonmonotonicity,paper_statistic,-0.15000000000000002,-0.26562499999999994,-0.03750000000000003,4,80,2000
+v4_source_v3_1_B_locked,original_reconstructed,nonmonotonicity,nonmonotonicity,spearman_r,0.06401355016975954,-0.16169004326854755,0.29118659461333446,4,80,2000
+v4_source_v3_1_B_locked,original_reconstructed,nonmonotonicity,nonmonotonicity,cv_rmse,0.0026542630777269885,-0.0015289897920454708,0.006899650412257503,4,80,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Birds,paper_statistic,-0.1826506137421488,-0.2671049983768784,-0.1018418495931011,4,435,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Birds,spearman_r,-0.23268576414452063,-0.3171879029794609,-0.148294760580945,4,435,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Birds,cv_rmse,0.07769399686704802,0.04534776243464108,0.11180356012341998,4,435,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Clothing,paper_statistic,0.009619109393672678,-0.11259010772995316,0.12517839918094678,4,406,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Clothing,spearman_r,-0.08190615645010725,-0.195319034696725,0.029798749787713106,4,406,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Clothing,cv_rmse,-0.0017749133400417894,-0.027005172111900257,0.025229289400712496,4,406,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Fish,paper_statistic,-0.15964371418664017,-0.27953515440236015,-0.03181930093096625,4,253,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Fish,spearman_r,-0.17758920774123702,-0.2849670665548889,-0.07569157332983006,4,253,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Fish,cv_rmse,0.05823965590450021,0.012738474607412995,0.09943160493713615,4,253,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Insects,paper_statistic,0.06494751188416764,-0.0593232469692085,0.1841782446790953,4,325,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Insects,spearman_r,0.051206631360005625,-0.05675401875219335,0.16668561121601955,4,325,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Insects,cv_rmse,-0.01123939361288609,-0.04275845003553226,0.018129572602441007,4,325,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Mammals,paper_statistic,-0.10003217395603481,-0.1978001613953365,-0.012620215374632801,4,435,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Mammals,spearman_r,0.022286849958523883,-0.062253789491153705,0.10227907652721203,4,435,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Mammals,cv_rmse,0.034216884502437594,0.0006034986597032794,0.07016693253122593,4,435,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Reptiles,paper_statistic,-0.01639957416355231,-0.1162117037540719,0.06944668479461365,4,190,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Reptiles,spearman_r,-0.029728876979885813,-0.14795857931247708,0.093312186380257,4,190,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Reptiles,cv_rmse,0.0073326282701954015,-0.03948313783027492,0.05425830805483472,4,190,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Tools,paper_statistic,-0.18201512265930464,-0.33283126554392145,-0.019397430781729338,4,351,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Tools,spearman_r,-0.19994047619047617,-0.32957579974860146,-0.06479822337663539,4,351,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Tools,cv_rmse,0.038346939375086084,0.004700736066527158,0.06876761013023319,4,351,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Vehicles,paper_statistic,-0.26672834362677084,-0.35938263414656246,-0.17438335073363645,4,351,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Vehicles,spearman_r,-0.22286997724497726,-0.3064086663364209,-0.1264048468272968,4,351,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Vehicles,cv_rmse,0.15882827345162542,0.10544418558200584,0.21273143409437467,4,351,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Weapons,paper_statistic,-0.17664063913124817,-0.2947856681031272,-0.06436642358017768,4,171,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Weapons,spearman_r,-0.2226104020856633,-0.34531832619097974,-0.09052103860410456,4,171,2000
+v4_source_v3_1_B_locked,original_reconstructed,similarity,Weapons,cv_rmse,0.11150299968168421,0.05595489406030668,0.16679955126982696,4,171,2000
+v4_source_v3_1_B_locked,original_reconstructed,thematic,thematic,paper_statistic,-0.3275862068965517,-0.4913793103448276,-0.13362068965517246,4,58,2000
+v4_source_v3_1_B_locked,original_reconstructed,thematic,thematic,spearman_r,-0.14753480796524115,-0.4781313928039834,0.18560953975262398,4,58,2000
+v4_source_v3_1_B_locked,original_reconstructed,thematic,thematic,cv_rmse,0.00392575674398276,-0.006302618177052021,0.013027704426788127,4,58,2000

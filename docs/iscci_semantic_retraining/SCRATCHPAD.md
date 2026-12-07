@@ -4859,3 +4859,228 @@ rather than invalidating recorded scientific file hashes merely for formatting.
 The pending working-tree source changes were inspected and included together
 with their dependent modules, not left as untracked imports in a results-only
 commit. No scientific outputs, thresholds or weights changed for publication.
+
+### 70-Epoch Stage 1 Sensitivity Analysis
+
+Investigator authorized training to 70 epochs after inspecting Figure 4. Actual
+pooled recall at epochs25->30: human .9902->.9991, V3.1B .4099->.8970,
+V4B stricter .3939->.8944, V4A original .0790->.4014. This supports a convergence
+sensitivity analysis, not an assumption that human prediction will improve.
+Preserve published 30-epoch runs; train all 13 full-domain human/LLM conditions,
+four original seeds each (52 models), same native trainer and scientific inputs.
+Only duration changes. Milestones30/40/50/60/70; 70 is prespecified, not selected
+on human outcomes. Original triplet scoring/mappings at all milestones, paired
+changes from30, and original control-learning comparisons at70 are chained.
+
+Added `run_luna_epoch_extension.py`, `semantic_retraining/luna_epoch_extension.py`
+and `LUNA_70_EPOCHS.md`. New versioned artifacts/report directories:
+`luna_isc_70epochs_20261206_v1`. Existing checkpoints omit Adam state, so rerun
+from original seeds with a mandatory bitwise epoch30 weight-parity gate. New
+resume files contain model, Adam, Torch and NumPy states plus complete history.
+Every-five-epoch restart points preserve the exact native trajectory. Diagnostics
+track optimized BCE and separate semantic/auxiliary recall and precision, not
+only pooled recall. Exported human predictions must also reproduce epoch30.
+
+TDD RED: missing module; GREEN: six tests passed4.80s (native segmented-update
+parity, no diagnostic RNG/weight changes, exact Adam/RNG continuation, strict
+parity failure, scope and explicit threshold labels). Added real-source milestone
+and synthetic/reused-checkpoint report tests: eight passed5.18s. Additional RED
+for absent paired epoch helper, then GREEN. Combined regression18passed4.84s
+before final export-hash guard. No new paid calls, labels or ISC-CI experiments.
+Production launch and actual epoch30 parity verification follow.
+
+Final targeted regression after adding export-hash verification: **18 passed
+in 5.01s**. Report fixture uses explicitly reused old weights, not claimed new
+scientific results; its learning-plot layout was visually checked. Production
+prepared and launched at 2026-12-07T03:51:38Z (Dec6 22:51 EST), PID38728, with
+process-scoped caffeinate and a detached train/report/control chain. No push is
+automatically performed for this newly requested analysis.
+
+Verified actual production human seed0 epoch30 weights match its old checkpoint
+bitwise. All 936 original triplet/mapping rows also reproduce: exact choices,
+margin tolerance1e-12. First 70-epoch human model completed and all exported
+file hashes verified. Status then showed2/52 models complete, human seed2 at
+epoch62; logs and per-epoch status were advancing. All protected sources and
+previous checkpoints remain unchanged. These checks establish execution and
+trajectory fidelity, not improved human agreement. Final 52-model figures and
+epoch70 control comparisons remain pending while the chain runs.
+
+Broader regression including the frozen control runner, automatic Stage1 trainer
+and source-pruning code: **41 passed in 8.76s**, only16 known upstream
+deprecation warnings. Production advanced to4/52 completed models (all human
+seeds at70), V3-A seed0 epoch34. All five currently reached epoch30 gates passed
+bitwise, including the first large LLM feature space, establishing exact data/
+optimizer trajectory parity beyond the small test fixtures. No settings were
+changed after launch. Human seed0 showed a temporary loss/recall excursion near
+epoch50 and recovered afterward; retained the prespecified70 endpoint and fixed
+learning rate rather than choosing a favorable checkpoint. Final comparisons
+remain pending; no claim yet that extra epochs improve human prediction.
+
+### 2026-12-07: ISC40 Production Default and Matched ISC-CI
+
+70-epoch chain completed52 semantic models and168 control fits. Verified all52
+epoch30 weight/prediction gates and report manifests (11 semantic files,243
+control files). Training fit generally saturated near40-45 but human triplet
+agreement did not consistently improve; all paired30->70 intervals included0.
+One V4-B stricter-threshold seed had a late loss excursion. No checkpoint was
+silently selected from its behavioral performance.
+
+Investigator now selected40 as the production duration. This follows inspection
+of training/human-triplet curves: record as post-hoc, not preregistered. New
+`configs/full_domain40.json`, `semantic_retraining/full_domain40.py`, and default
+entrypoint adopt verified epoch40 weights from the completed sensitivity run.
+Missing sources have a native direct-original40-epoch training path. Historical
+native30 and70 profiles/configurations stay untouched. Existing default-profile
+test now exercises historical native behavior through explicit `--profile`.
+
+Scope clarified by investigator: matched source->same-source only, no crosses.
+52 new ISC-CI fits (13 conditions x4 paired seeds). Reuse all existing Luna
+generation/judgment matrices; Stage2 needs feature-column context IDs, not a new
+round of33-class semantic classification. No new paid calls. Original Stage2
+400epochs/1024episodes/batch128/Adam.001/task-weight.5/support1-2/frozen raw hubs/
+zero padding remain fixed. Original released and four reconstructed baselines
+are restored read-only, and their prior fidelity gate is checked.
+
+The original293-row projection was reverified uniquely against original ISC
+model0 (maxerror1.192e-7):280 distinct source rows,13 reused rows,all266 verified
+crosswalk mappings agree.27 aliases remain unverified as semantic identities;
+projection is release provenance, not invented metadata. All conditions use the
+same projection; verified-object behavioral sensitivity is exported separately.
+An all350-object CI extension is not silently added to the main comparison.
+
+Investigator explicitly asked to document and revisit original Stage2 context
+prevalence. Added `ISC_CI_FEATURE_RETENTION_NOTE.md`; the report renderer copies
+it into results. >3 means at least4 positive OBJECT ROWS, not judges or repeated
+judgments; verified from original data.py:72 and checkpoint n_obj_cutoff=3, not
+confirmed verbatim in paper prose. Human rater-count cutoff is separate and is
+not applied to Luna. Stage1 full inventories stay intact. Coverage includes
+Luna pre/post counts, retained fractions, empty objects, and contexts crossing
+the threshold only because of original row reuse. Many rare source-only columns
+are excluded; do not claim the inherited cutoff is optimal. Revisit in a separate
+prespecified sensitivity, not by optimizing current human behavioral outcomes.
+
+TDD RED missing module; GREEN initial14tests5.31s. Fresh CLI exposed project-path
+import error; RED reproduced subprocess failure, fixed path,15tests7.36s. Real
+transfer hit existing protected-output-directory guard; kept guard and adopted
+semantic_retraining_ prefix. RED path test then GREEN17tests10.27s. V1 preparation
+only; V2 short real smoke completed but no production fits. Saved V2 source/config
+before adding investigator-requested methods note; V3 is production namespace.
+Combined40/legacy/epoch-extension regression **26 passed11.24s**. Real smoke:
+293x64 transferred values, padding/freeze preserved; original scorer errors0
+(induction),5.96e-8(phenomena). All eight released/reconstructed references
+restored and protected hashes verified. No scientific old artifacts overwritten.
+
+Workflow: `FULL_DOMAIN40_MATCHED_ISCCI.md`. V3 artifacts/reports:
+`semantic_retraining_full_domain40_matched_iscci_20261207_v3`.
+Production launch and progress verification follow. No automatic GitHub push.
+
+V3 prepared52 verified40-epoch sources. Restored all eight frozen reference
+models successfully. The new current-default CLI's missing-project-path and
+protected-directory regressions remain covered by tests. Production launched
+2026-12-07T12:55:54Z (07:55 EST), PID89836, detached with job-scoped caffeinate:
+`run_semantic_retraining.py --stage all --workers 2`. Verified actual native
+human->human seed0 training progressed through epochs25/50/75 of400, loss
+2.4697/1.9911/1.9204; these are execution checks, not behavioral results.
+All52 matched fits and full original behavioral/representation evaluation are
+chained. No crosses, newly generated labels, paid calls or automatic push.
+
+Latest investigator question specifically requested an explicit writeup caveat
+for the inherited >3-positive-object filter. The standalone methods note and
+automatic result inclusion are implemented and tested, including pre/post
+retention and empty-object tables. Future reconsideration must remain separate
+from the present release-matched results; no threshold changed in response to
+this question. Training already underway uses the documented original rule.
+
+### Completed Matched Pipeline and All-Task Reporting
+
+All52 matched ISC-CI fits and all60 model evaluations completed. Verified1247
+original report hashes with no mismatches. Original-scorer checks:120/120 passed.
+All six observed-human families covered across15 conditions/four seeds: five
+induction datasets, nine similarity domains, plus asymmetry, context, thematic,
+and nonmonotonicity (18 task/dataset combinations). Qualitative phenomena add
+7000 simulated arguments/model but no observed item-level human judgments.
+Behavior is an external evaluation, not a training objective; CV mappings are
+measurement-only. Prior response highlighted only nonmonotonicity and was an
+incomplete presentation, not a description of the full evaluation scope.
+
+Added `summarize_full_domain40.py` and all-tasks_v1 supplement:15-condition
+overview,18-dataset original-paper table, all metrics/intervals, and a six-panel
+human-task figure. Correlation macros are explicitly equal-weight descriptive
+means (five/nine datasets), not pooled correlations or new fitted objectives.
+Directional agreement uses all items, distinct from model argument2 preference
+and from original paper-selected subsets. Individual original statistics remain
+available separately, with uncertainty. Performance recovery is mixed rather
+than uniformly good; V4 does not consistently improve each parent feature space.
+
+Found a reporting bug in the qualitative-only export: original helper was
+called on all conditions/seeds together. This pooled t-tests and could produce
+cross-model pairings for paired phenomena. Do NOT interpret the historical
+pooled phenomena_statistics.csv by condition. Preserved it for provenance and
+recomputed the unchanged helper separately for each condition/seed:420 rows
+(15x4x7); descriptive across-seed effects are separate. Raw predictions and all
+six observed-human task statistics were unaffected. No retraining or new labels.
+
+TDD RED missing reporting module; GREEN2tests4.47s, covering macro definitions
+and a pooling trap with opposite condition effects. Four expected scipy
+precision warnings arise only from constant-effect synthetic test fixtures.
+Verified frozen report inputs unchanged before/after export. Visually inspected
+new all-task figure: all15 labels visible, panels readable, no overlaps. Full
+table has18 rows/15 model columns. Reproduction command is in workflow doc.
+
+### December 7: Remove Stage 2 Object-Prevalence Cutoff
+
+Investigator requested a separate retry without the original >3-positive-object
+feature filter, and publication of recent completed work. Stage1 remains the
+same 52 epoch40 encoders; no new API calls, labels, crosses or encoder retraining.
+Default release-matched outputs are untouched. New config/CLI/module are
+`rare_feature_sensitivity`; output version is
+`semantic_retraining_no_prevalence_20261207_v1` under artifacts and reports.
+
+Retain all nonempty feature columns. Human rater cutoff >3 remains unchanged.
+Zero-positive columns cannot define positive-support episodes and are excluded.
+Native sampler cannot batch singleton requested-two episodes. New isolated
+adapter caps actual shots at available distinct positives, pads with the original
+zero row, and excludes real support objects from queries. Never duplicates an
+object. Exact episode/RNG parity holds for tasks with >=2 positives. Original
+training/modeling/dataio files remain unchanged. Original reference models keep
+their original385-context matrices; raw geometry uses the same fixed original
+human benchmark. Qualitative summaries now call the original statistic separately
+per condition/seed rather than pooling unrelated models.
+
+TDD RED: new tests initially failed because the sensitivity module was absent.
+GREEN: 28 focused tests passed in11.03s, including seven sensitivity tests,
+40-epoch default profile, epoch extension and all-task reporting tests. Four
+expected scipy warnings arise from the constant-effect synthetic reporting trap.
+Sensitivity plus legacy profile tests:14 passed in4.09s. Real human1149-context
+diagnostic completed four optimizer updates with frozen embeddings and saved
+sampling counters. No diagnostic is reported as a completed scientific fit.
+
+Prepared13 matrices: human385->1149 contexts; Luna conditions139-501 ->
+12432-29787 contexts. Human526 singleton contexts; Luna singleton proportions
+imply effective one-shot rates90.49%-95.66%, versus72.89% human. This is a
+material change to the task distribution: more classes dilute fixed409600
+episodes and singleton queries contain no remaining positive object. Do not
+attribute any improvement/degradation uniquely to rare-feature semantics.
+
+Launched52 matched400-epoch fits, then original human-task/probe evaluations,
+then paired item/seed comparisons against filtered counterparts (2000 resamples).
+Run under caffeinate with one BLAS/Torch thread and two evaluation workers;
+launch.json/run.log/status.json record progress. No results claimed yet.
+
+Reproduction:
+`.venv/bin/python ISC-CI_LLM_validation/run_rare_feature_sensitivity.py --stage all --workers 2`
+
+Publishing completed70epoch and ISC40 reports, corrected all-task supplement,
+code/tests/docs and reproducibility archive. Archive includes52 matchedCI weights,
+projected embeddings/matrices, epoch70 diagnostics/semantic outputs and original
+behavioral trial exports. Intentionally omits12.2GB of Stage1 weight/optimizer
+history and regenerable derived probe caches. Inventory preserves file hashes;
+historical manifests retain absolute paths and are not claimed portable installs.
+Never include credentials, API ledgers or partial new scientific fits in commit.
+
+Launch verified advancing: first human1149-context seed reached400/400 in109.1s;
+next seed training. The extra whole-directory pytest attempt encountered missing
+`nltk`/`matplotlib` during collection and was interrupted after126.98s; it is not
+a full-suite pass. Focused tests above use the existing persistent plotting
+environment when needed and passed. Staged paths/credential-pattern scan found
+no environment files, API receipts, budget ledgers or recognizable API secrets.

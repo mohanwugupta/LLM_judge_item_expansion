@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "epoch30_weight_and_prediction_parity": true,
+  "files": {
+    "RESULTS.md": "6f0cc3315dbc264002279c6fea7897467d4d79e3526956c1e10ce4ae7ee12c96",
+    "epoch30_prediction_parity.csv": "884868761ab099a824daf9e581cec3377cd45136ba11992a5a5208c4d1576b87",
+    "geometry_per_seed.csv": "e1823ef15f871fe352c2ce54aaa3bcf1f418d9d84d7b67820ce1bff70b36ea70",
+    "human_agreement_to_70.pdf": "97c4c8541df1fdf9653cace6ee77beef2c94a152eb918c36efbd81f3d0b626d1",
+    "human_agreement_to_70.png": "55b6256f21751511b40a1d3012f8692c536a5b53db425178c5927f485f54cd7d",
+    "human_triplet_predictions.csv.gz": "6937a947b1924c1ba49b5120a7a71c361a22bb14a06951a7b88bf8be6b2cea20",
+    "human_triplet_summary.csv": "f411f9dff5a8738ba4de5e92eaea0fba3d95b2bfb68b9680bfd0f6c4c9259c59",
+    "learning_curves.csv": "9905b01e69a1554b97142fec0c7526ed78fbb3918fc2b1df040d56d8a05c0fd8",
+    "learning_to_70.pdf": "13b45f9e145adcd72e1005a088e6f640864e247c900676cba65aa9f0ac7806b0",
+    "learning_to_70.png": "ecbf4a13287ce25f31e7975801910e0740bee57702cccfa909faaf1baafea7d8",
+    "paired_agreement_change_from_epoch30.csv": "1eb5b69bd06fa8e0b7dd7b858b3a4cac9d024f9b5f58269653744962f5a47108"
+  }
+}

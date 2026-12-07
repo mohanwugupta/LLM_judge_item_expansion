@@ -10,12 +10,12 @@ import torch
 import isc_training as training
 
 
-def test_primary_entrypoint_uses_direct_original_pipeline(monkeypatch):
+def test_explicit_historical_entrypoint_uses_direct_original_pipeline(monkeypatch):
     import run_semantic_retraining
 
     calls = []
     monkeypatch.setattr(training, "main", lambda args: calls.extend(args) or 0)
-    assert run_semantic_retraining.main(["--stage", "plan"]) == 0
+    assert run_semantic_retraining.main(["--profile", "native-isc", "--stage", "plan"]) == 0
     assert calls == ["--stage", "plan"]
 
 
