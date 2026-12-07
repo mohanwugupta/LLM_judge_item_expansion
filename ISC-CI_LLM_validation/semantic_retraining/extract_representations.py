@@ -43,10 +43,13 @@ def extract(model, object_ids):
     return activations
 
 
-def load_run(directory):
+def load_run(directory, allowed_protocols=None):
     directory = Path(directory)
     manifest = json.loads((directory / "manifest.json").read_text())
-    if manifest.get("protocol") != PROTOCOL or manifest.get("complete") is not True:
+    if (
+        manifest.get("protocol") not in (allowed_protocols or {PROTOCOL})
+        or manifest.get("complete") is not True
+    ):
         raise ValueError("A complete new semantic run is required")
     if manifest["signature"]["code"] != code_hashes("semantic"):
         raise ValueError("Semantic implementation signature changed")
@@ -80,6 +83,7 @@ def train_run(
     taxonomy_sha256,
     classification_sha256,
     resume=False,
+    protocol=PROTOCOL,
 ):
     directory = Path(directory)
     validate_output_directory(directory)
@@ -87,11 +91,12 @@ def train_run(
         dataset.values, index=dataset.object_ids, columns=dataset.feature_ids
     )
     signature = {
-        "protocol": PROTOCOL,
+        "protocol": protocol,
         "condition": condition,
         "seed": seed,
         "matrix_sha256": matrix_sha256(matrix),
         "feature_tasks_sha256": digest(dataset.feature_tasks.tolist()),
+        "pairs_sha256": digest(dataset.pairs.tolist()),
         "taxonomy_sha256": taxonomy_sha256,
         "classification_sha256": classification_sha256,
         "training": asdict(config),
@@ -109,14 +114,14 @@ def train_run(
             if previous["signature"] != signature:
                 raise ValueError("Semantic run signature mismatch")
             if previous.get("complete"):
-                load_run(directory)
+                load_run(directory, allowed_protocols={protocol})
                 return {**previous, "reused": True}
         elif any(p.name != ".run.lock" for p in directory.iterdir()):
             raise ValueError("Existing files without a matching semantic manifest")
         atomic_json(
             manifest_path,
             {
-                "protocol": PROTOCOL,
+                "protocol": protocol,
                 "signature": signature,
                 "complete": False,
                 "status": "running",
@@ -154,6 +159,7 @@ def train_run(
                 "num_objects": len(dataset.object_ids),
                 "num_output": len(dataset.feature_ids),
                 "num_tasks": dataset.task_count,
+                "biases": config.biases,
             }
             checkpoint = {
                 "signature": signature,
@@ -190,7 +196,7 @@ def train_run(
                 )
                 outputs.append("representations.npz")
             manifest = {
-                "protocol": PROTOCOL,
+                "protocol": protocol,
                 "signature": signature,
                 "complete": result["complete"],
                 "status": result["status"],
@@ -203,7 +209,7 @@ def train_run(
             atomic_json(
                 manifest_path,
                 {
-                    "protocol": PROTOCOL,
+                    "protocol": protocol,
                     "signature": signature,
                     "complete": False,
                     "status": "interrupted",

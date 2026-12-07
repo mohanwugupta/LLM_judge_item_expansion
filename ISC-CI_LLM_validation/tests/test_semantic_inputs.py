@@ -190,3 +190,41 @@ def test_cluster_bootstrap_precedes_scientific_prepare():
     assert launcher.index("run_semantic_inputs.py --install") < launcher.index(
         "--stage prepare"
     )
+
+
+def test_standard_installer_also_restores_the_original_reference_supplement(
+    tmp_path, monkeypatch, capsys
+):
+    import sys
+    import run_semantic_inputs as runner
+
+    supplement = (
+        tmp_path / "ISC-CI_LLM_validation/configs/original_isc_reference_inputs.json"
+    )
+    supplement.parent.mkdir(parents=True)
+    supplement.write_text("{}")
+    calls = []
+
+    def install(root, bundle, manifest):
+        calls.append(Path(manifest).name)
+        return {
+            "passed": True,
+            "verified": 14 if Path(manifest).name.startswith("original_") else 345,
+            "installed": 0,
+        }
+
+    monkeypatch.setattr(runner, "install_inputs", install)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["run_semantic_inputs.py", "--install", "--project-root", str(tmp_path)],
+    )
+    assert runner.main() == 0
+    result = json.loads(capsys.readouterr().out)
+    assert (
+        result["verified"] == 359 and result["original_isc_reference"]["verified"] == 14
+    )
+    assert calls == [
+        "semantic_frozen_inputs.json",
+        "original_isc_reference_inputs.json",
+    ]

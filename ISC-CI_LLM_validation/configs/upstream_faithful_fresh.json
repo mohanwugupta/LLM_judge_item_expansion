@@ -1,0 +1,19 @@
+{
+  "version": "isc-upstream-faithful-2",
+  "output_directory": "artifacts/semantic_retraining_upstream_faithful_fresh_20261122",
+  "report_directory": "reports/semantic_retraining_upstream_faithful_fresh_20261122",
+  "reference_semantic_seed": 0,
+  "native_fit_source": null,
+  "original_seeds": [0,1,2,3,4,5,6,7,8,9],
+  "downstream_seeds": [0,1,2,3],
+  "semantic_training": {"epochs": 30, "batch_size": 64, "learning_rate": 0.05, "biases": true},
+  "rsa_bootstrap_draws": 10000,
+  "rsa_absolute_tolerance": 0.05,
+  "original_target_policy": "Literal released loader, including last-ID dropping; historical reference only",
+  "adapted_target_policy": "Approved corrected full-vector targets, frozen Qwen32 labels, verified266 auxiliary metadata only",
+  "adapted_review_status": "provisional_unreviewed",
+  "downstream_protocol": "Unchanged frozen human protocol1.1.0; 400epochs/1024episodes/batch128/Adam0.001; native zero padding, no mean-neutral intervention",
+  "default_adapted_conditions": ["human"],
+  "source_revisions": {"ISC": "4ecc76d4817fb927d2ad79dfbe1ff44ea72affc0", "ISC-CI": "29e1c672215b8cbe3dc6bfbfd1d414fbf8915d14"},
+  "selection_policy": "All prespecified seeds; no behavioral tuning, invented33 labels or automatic additional experiments"
+}

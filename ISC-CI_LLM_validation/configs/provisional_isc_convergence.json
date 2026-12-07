@@ -1,0 +1,25 @@
+{
+  "protocol": "isc-32-unreviewed-convergence-v1",
+  "allow_unreviewed": true,
+  "approval_basis": "Investigator requested training before human verification; the training-only human pilot converged at epoch 93 with rate 0.01, maximum error 0.09823.",
+  "archive": "inputs/semantic_classification_r2_20261103_144630.tar.gz",
+  "archive_sha256": "7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34",
+  "output_directory": "artifacts/semantic_retraining_20261103_provisional_convergence",
+  "report_directory": "reports/semantic_retraining_20261103_provisional_convergence",
+  "seeds": [0, 1, 2, 3],
+  "epochs": 1000,
+  "batch_size": 64,
+  "learning_rate": 0.01,
+  "max_seconds_per_model": 900,
+  "device": "cpu",
+  "schedule_basis": "Matched convergence criterion maximum absolute error <0.1, cap 1000 epochs and 900 seconds/model. Chosen using training diagnostics only, after human pilot. No human behavioral outcomes or RDM scores used to choose settings.",
+  "original_rsa_bootstrap_draws": 10000,
+  "statistical_replication_tolerance": 0.05,
+  "reference_training_directory": "artifacts/semantic_retraining_20261103_provisional_fixed30",
+  "reference_report_directory": "reports/semantic_retraining_20261103_provisional_fixed30",
+  "reference_report_hashes": {
+    "comparison.json": "40d0bb42db26a95a3248bde83a47139cfa9455a4628537e8d58456243186ccad",
+    "original_rsa_bootstrap.npz": "c04a09f25312b2742a822998222ce3732e41539f8440d45b8cde3dc9a1a883e5"
+  },
+  "review_status": "provisional_unreviewed; current Qwen assignments and uncertainty retained; verification later requires new training after any mapping correction"
+}

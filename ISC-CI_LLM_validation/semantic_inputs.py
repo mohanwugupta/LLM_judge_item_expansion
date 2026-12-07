@@ -166,7 +166,7 @@ def install_inputs(root, bundle, manifest):
     if not bundle.is_file() or file_hash(bundle) != record["bundle_sha256"]:
         raise ValueError(
             "Frozen input bundle missing or hash mismatch. Run git lfs pull "
-            "--include='ISC-CI_LLM_validation/inputs/semantic_frozen_inputs.tar.gz' --exclude=''"
+            f"--include='ISC-CI_LLM_validation/inputs/{bundle.name}' --exclude=''"
         )
     expected = {row["path"]: row for row in record["files"]}
     wanted = {row["path"] for row in needed}

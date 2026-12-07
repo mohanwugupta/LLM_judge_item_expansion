@@ -1,0 +1,11 @@
+{
+  "version": "isc-practical-remediation-2",
+  "output_directory": "artifacts/semantic_retraining_isc_remediation_v2_20261122",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "seed_offset": 20261122,
+  "comparison": {"epochs": 30, "biases": true, "learning_rate": 0.05, "batch_size": 64, "target_policy": "literal historical targets matched to main reference"},
+  "task_control": {"analysis5_epochs": 5, "learning_rate": 0.05, "trainable": "task-input weight columns only; 16 parameters per cue", "initialization": "original size column plus entire original task bias", "behavior_target_mae": 0.18, "behavior_max_epochs": 200, "plateau_patience": 20, "plateau_min_improvement": 0.00001},
+  "aliases": "configs/isc_triplet_aliases_v2.json",
+  "policy": "No model/threshold selection using human judgments; preserve all prior source-replay results. Practical acceptance is an investigator-authorized post-replication judgment, not preregistered equivalence.",
+  "automatic_alternative_training": false
+}

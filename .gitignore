@@ -11,6 +11,7 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
+.venv-python314-backup-20261123/
 dist/
 build/
 
@@ -30,6 +31,7 @@ ISC-CI_LLM_validation/upstream/
 ISC-CI_LLM_validation/inputs/reference_sources/
 ISC-CI_LLM_validation/__pycache__/
 ISC-CI_LLM_validation/**/__pycache__/
+ISC-CI_LLM_validation/archive/isc_history_20261122/reports/
 
 # Jupyter
 .ipynb_checkpoints/

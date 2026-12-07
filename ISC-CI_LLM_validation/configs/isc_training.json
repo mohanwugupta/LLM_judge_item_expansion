@@ -1,0 +1,21 @@
+{
+  "version": "isc-original-engine-1",
+  "output_directory": "artifacts/isc_training_20261122_v1",
+  "conditions": ["human", "random_human", "v2", "v3_A", "v3_B", "v3_C", "v3_1_A", "v3_1_B", "v3_1_C", "v4_b_locked_v2", "v4_b_calibrated", "v4_ensemble_source_only"],
+  "reference_seeds": [0,1,2,3,4,5,6,7,8,9],
+  "seeds": [0,1,2,3],
+  "taxonomy": "configs/task_taxonomy_32_reconstructed.json",
+  "label_archive": "inputs/semantic_classification_r2_20261103_144630.tar.gz",
+  "label_archive_sha256": "7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34",
+  "crosswalk": "artifacts/semantic_retraining_human_behavior_20261103/direct/object_crosswalk.csv",
+  "upstream_commit": "4ecc76d4817fb927d2ad79dfbe1ff44ea72affc0",
+  "upstream_sha256": {
+    "analysis.py": "8aef85c38dc0b302c4fd8aa415dd4beebdc185f44bc7da7b4152942ef94f4106",
+    "data.py": "0ff1f8a168c69d8c527f200b138f6e5d944417a7b9b4555e8d02c1dc5801f893",
+    "data/leuven_rum_nozeroes.ex": "f91a3e3a5af19b35e51f5fb5a77a9e8a34756ad8f63c67408eddc609a11e9aeb",
+    "data/leuven_size.csv": "13725c29979ffa24518c19a08c1fc97365a381cbfa89c955a70a78ee78d73630",
+    "data/object_features_in_context.pkl": "57cbf58d4e2cf98b34a3a29b2b8ed6a5552fdf90aaf6a154cfac790ea3e33c49",
+    "models.py": "dfe42e77d70e32e6fac266bb97077adddfa1d1895ade77959d78c421c69d3c6c",
+    "utils.py": "2a5b888c3526958b1529008ca8351d9cef5472a6f763cc9841be78e2816a6cd9"
+  }
+}

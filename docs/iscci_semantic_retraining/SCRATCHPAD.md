@@ -925,6 +925,1522 @@ have not been pushed. Next: sync code, run the new cluster smoke, then productio
 with SMOKE_TEST=0, CLASSIFY_CONDITION=all, INCLUDE_DEFERRED=0. Classification
 completion does not bypass review, human pilot, or the still-unlocked full schedule.
 
+## 2026-11-03: Completed R2 Snapshot, Read-Only Quality Audit
+
+Investigator requested inspection of the newest completed run. Local HEAD
+6fe3f07 contains inputs/semantic_classification_r2_20261103_144630.tar.gz;
+its bytes match the committed Git LFS SHA-256 exactly:
+`7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34`
+(8,376,146 bytes). Initial filter-disabled git status showed the materialized
+archive as modified relative to its pointer; independent hash verification ruled
+out a data change. No archive/LFS entry was reverted or rewritten.
+
+The enabled 12-source task classification is genuinely complete: **2,751 / 2,751**
+exact descriptions, 344 initial requests, 12 ambiguous descriptions in two
+adjudication requests, and one isolated eight-item smoke request. All **347** raw
+responses finished normally and passed identity/schema checks. Every SQLite row
+matches both a raw model response and an accepted validation-attempt record.
+No contradictory raw labels or posthoc merge discrepancies were found. Protocol,
+model fingerprint records, registry binding, prompts and taxonomy match. Actual
+cluster weight files were not independently downloaded/rehashed.
+
+All 14 archived matrix/catalog records match frozen local inputs; all **316**
+archived preservation hashes independently verify locally. Final requested scope
+is the intended 12 conditions. The two large completed V4 ensembles remain
+deferred; 2,387 overlapping described features in each are shared annotations,
+not completion of either large inventory. No feature memberships were changed.
+Human/random_human remain on the same exact description mapping.
+
+Initial uncertainty: 12/2,751. Adjudication changes seven task IDs and resolves
+nine uncertainty flags, leaving **three compound source-only descriptions**:
+`varies in style and material`, `varies in thickness and material`, and
+`varies in thickness and warmth`. The smoke's known missing-class example is
+properly flagged. Production reports zero inventory gaps, but that is not an
+independent assessment of recall for the omitted Associated object class.
+
+The original ten targeted failures are all corrected: tail/claws are now outside
+parts, and the eating/drinking/nest-building examples are behaviors. The typo
+and trailing-space descriptions are preserved exactly by the ID protocol.
+Nevertheless a targeted source-definition audit flags **43 confident labels**,
+including **21 human-feature descriptions**. Examples: `is a reptile` -> State;
+`has an on/off switch` -> Function; `found in a tool box` -> Building;
+`aquatic`/`arboreal` -> invisible interior property; person-specific use phrases
+-> Function. Seven selected near-paraphrase pairs disagree, including
+`is a herbivore` -> More general category versus `is an herbivore` -> More
+specific category. These selected concerns are **not** a measured error rate,
+independent human gold, exhaustive annotation, or evidence about behavioral fit.
+The existing prompt/taxonomy files and official assignments were not edited.
+
+Review template has **649** distinct items, including all 385 human descriptions,
+with **zero completed human reviews**. Fifteen targeted confident flags fall
+outside that template. Saved a separate supplemental_review.csv with those
+15 rows, blank approved task/reviewer fields, and explicit assistant-flag strata.
+It is not a modified official review file or an automatic relabeling. Recommended
+next action: complete source-grounded review, including these extra cases, before
+freeze/pilot/training. Inactive classes are retained: human has 29 occupied tasks,
+and smaller inventories have 18-22; do not invent labels to force 32 occupied tasks.
+
+Initial raw-response timestamps span 5,453 seconds (~91 minutes), excluding
+first-request latency, model loading and job setup. Total recorded usage including
+smoke/adjudication: 1,066,888 prompt tokens and 170,485 completion tokens. These
+are logged usage/span diagnostics, not a controlled runtime/cost benchmark.
+Sorted batch examples are available for inspection; no causal claim about batch
+anchoring is possible from this single run.
+
+Added audit_semantic_classification_r2.py and five portable fixture tests.
+TDD RED: missing module collection failure; GREEN: **5 passed (1.58 s)**.
+Tests cover safe memory-only archive/SQLite reads, no mutation during qualitative
+flagging, complete-snapshot verification without training authorization, mismatched
+raw predictions and final-label tampering. No real Qwen calls occur in tests.
+Full local preflight: **191 passed (34.27 s)**, no stderr or preservation changes;
+316 preserved files. Classifier/scientific implementation signature unchanged:
+`013939f1b614fb891d283b69c8609f4847280bf065a2b523471a18090961a080`.
+
+Final report, machine-readable checks and analysis tables:
+`ISC-CI_LLM_validation/reports/semantic_retraining_r2_label_audit_20261103_144630/`.
+The earlier same-day working audit directory is exploratory; use this timestamped
+report, which adds the supplemental review coverage. Code/tests/docs are local,
+not pushed. No production cache, label, human review, frozen mapping, prompt,
+training setting, human behavioral result or model weight was modified; no new
+cluster job or scientific training was started.
+
+## 2026-11-03: Authorized Provisional Training and Original ISC Replication
+
+The investigator explicitly changed review order: train first, human feature-task
+verification afterward, and retrain OG ISC through our pipeline. Implemented a
+separate opt-in provisional runner; **standard reviewed gates are unchanged**.
+No human approvals were fabricated and no current feature-task assignment,
+uncertainty flag, membership matrix or human behavioral result was revised.
+Source classification archive remains SHA-256
+`7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34`.
+
+New original_isc.py reconstructs the released 350-object/36-task/2,896-output
+environment, including its size/category/naming auxiliary tasks and original
+row order. Six thousand twenty-one raw semantic rows include 14 viger rows;
+the released loader excludes those, leaving 6,007 semantic + 1,050 auxiliary
+patterns = **7,057**. Feature-task identity is recovered from the full numeric
+file before that exclusion, preserving output units unique to excluded viger.
+The legacy reference deliberately drops the final feature token and retains
+the resulting **1,532** zero-target rows. A corrected original-environment control
+fixes only that parsing behavior. Neither reference uses Qwen task annotations.
+All new 293-object models retain approved 32 classes and corrected full targets,
+with no imported auxiliary tasks and the approved no-hidden-bias graph.
+
+TrainingConfig adds an explicit biases flag, default false; historical reference
+uses true, matching the actual notebook/checkpoints. Row/pair hashes now enter
+fit/checkpoint signatures. train_run accepts explicit experiment protocols;
+ordinary load_run rejects provisional/reference protocols unless explicitly
+requested. Saved model_params include bias mode. Existing initialization,
+forward, dense/chunked gradient and exact-resume tests remain passing.
+
+TDD RED: new original/provisional tests failed collection on missing modules.
+Early failures exposed omitted task identities for viger-only features and an
+unnecessary Numba dependency in non-analysis helpers; both were corrected before
+scientific training. GREEN original checks compare **every original input/target
+row** against unedited released loader definitions and compare same-seed optimizer
+updates in both bias modes. No upstream source file was edited.
+
+Sequence and outputs (all inside validation artifacts/reports):
+
+- `semantic_retraining_20261103_provisional_fixed30`: 48 feature-space fits and
+  eight original-environment controls, four seeds each. Original executable
+  schedule: 30 epochs, batch 64, Adam .05, fixed budget. All 56 completed, none
+  met strict maximum-error .1; several V3/V3.1 models substantially underfit.
+- `semantic_retraining_20261103_provisional_convergence_pilot`: human seed 0,
+  pre-existing PRD pilot rate .01, batch 64, max 1,000 epochs / 900 seconds,
+  convergence max error <.1. Converged at **epoch 93**, max error **.0982335**,
+  positive recall and binary accuracy 1.0.
+- `semantic_retraining_20261103_provisional_convergence`: same settings/limits
+  across all 12 enabled sources and four seeds: **48/48 converged**, epochs
+  **92-487**, largest final max error **.0999360**, every positive recall 1.0.
+  The two large completed V4 ensembles remain deferred. No behavioral data or
+  RDM score was used to select rate, stopping, labels or cohort.
+
+Original notebook Analysis 2 was re-executed with original feature representations,
+filtering, cosine/correlation definitions and the unmodified 10,000-draw bootstrap.
+The source's padded-index sampling and empirical directional p=0 were retained
+for fidelity, not silently corrected. One Numba thread and compiled seed 20261103
+give reproducible sampling within this runtime. Released ten-model results:
+**independent .376614 / dependent .524012**, reproducing the notebook's rounded
+**.38 / .52**. Four retrained historical seeds gave **.339654 / .473232**:
+the dependent result narrowly missed the already specified +/- .05 tolerance.
+That failure remains reported; no threshold was changed.
+
+A separately declared **posthoc ensemble-size diagnostic** extended only the
+historical reference to all seeds 0..9, adding six models with the same training
+settings. No seeds were selected by score. Ten retrained models gave
+**.367799 / .507822**, passing the unchanged descriptive tolerance. This is not
+a formal equivalence test, exact checkpoint match or full-paper behavioral
+replication. The original fixed-30 controls are not claimed to satisfy the
+paper's strict max-error stopping criterion. Both initial and extended results
+are preserved under fixed30 reports (`ORIGINAL_REFERENCE10.md` and JSON/NPZ).
+
+The convergence comparison reuses the existing eight four-seed reference
+checkpoints and hash-pinned original-RSA cache; these are references only, never
+initialization for new feature models. Independently seeded coordinates are not
+averaged; RDMs are. Case/space/underscore matching with category consistency yields
+**266/293** common objects. Excluded apparent exact matches: bowl, axe, rope
+(category conflict). Another 24 names remain unmatched; no semantic aliases were
+guessed or training objects removed. Per-seed results, seed intervals, crosswalk,
+pairwise RDM vectors and original self-agreement are saved. These are semantic
+representational comparisons, not new human behavioral prediction scores.
+
+Selected converged hub-RDM vs human-feature-norm correlations (four-seed means):
+human .6079, random -.0004, V2 .4727, V3.1-B .0845, fixed-B locked .4382,
+fixed-B calibrated .4183, source-only .3045. Different conditions can fit targets
+perfectly but produce different hub geometry; this is not evidence about final
+ISC-CI behavior. No downstream ISC-CI training or new human behavioral evaluation
+was performed in this phase. Human review remains pending; changed assignments
+require a new namespace and new training.
+
+New original-analysis dependency issue: installed Numba required llvmlite >=.45
+but global environment had .44. Downloaded llvmlite **.45.1 only into**
+`/private/tmp/iscci-original-rsa-deps`, using PYTHONPATH for original analyses.
+No global scientific package was modified. Training/fixtures do not import Numba
+unless decorated original analysis functions are explicitly loaded.
+
+Portability: original 345-file bundle lacked the CSV, feature pickle, original
+analysis/notebook and ten released checkpoints required by new integration tests.
+Added separate deterministic **14-file** `original_isc_reference_inputs.tar.gz`
+(21,619,399 bytes), SHA-256
+`1fcd37d183a6d16cb34aef17ebf78e197470fd35b77ffd480c5f6679d845e3d2`,
+its JSON manifest and builder; marked bundle for Git LFS. Default stdlib input
+install/check now also handles this supplement. Old 345-file bundle is unchanged.
+Fresh isolated restoration installed 345+14 files, reconstructed the exact 7,057
+original rows, then verified idempotent supplement install (14 verified, 0 writes).
+Actual local `python -S run_semantic_inputs.py --install`: **359 verified, 0 writes**.
+Existing-file conflicts still fail without replacement; missing-bundle errors
+now name the requested bundle, not a hardcoded unrelated archive.
+
+Final full preflight: **202 passed (34.81 s)**, no stderr, no preservation changes
+across **316** protected files. Focused original/provisional/installer suite:
+**28 passed (13.64 s)**. Checkpoint verification additionally loads all **111**
+saved fits, verifies file hashes/signatures and exact canonical saved activation
+extraction. Count includes 56 fixed-budget, six extra historical seeds, one pilot
+and 48 converged fits; it is not 111 statistically independent experimental units.
+
+Tracked methodology/commands: PROVISIONAL_TRAINING.md. Main results:
+`ISC-CI_LLM_validation/reports/semantic_retraining_20261103_provisional_convergence/RESULTS.md`.
+Model roots are the three separate artifact namespaces above. No previous
+completed experiment, frozen evaluation implementation, source weights or inputs
+was overwritten. No cluster job was submitted. New code, inputs supplement and
+docs remain local/unpushed; generated model/report directories remain ignored.
+
+## Human Behavioral Validation — November 2026
+
+### November 3: M1–M2, audit and original behavioral gate
+
+Objective: implement `PRD_ISC_Human_comps.md` without retraining Stage 1,
+changing annotations, or replacing the external human test. Read local original
+model graph, dataset loader, frozen protocol 1.1.0, behavioral scoring, fidelity,
+CV/bootstrap, transfer/training utilities and previous provisional reports.
+
+New adapters: `semantic_retraining/human_registry.py`, `human_semantics.py`,
+`human_study.py`; CLI `run_isc_human_comparisons.py`; tests
+`test_isc_human_study.py`. Outputs use the validator-compatible namespace
+`artifacts/semantic_retraining_human_behavior_20261103`. The PRD's shorter
+suggested namespace does not satisfy the existing output-directory guard.
+
+M1 RED: initial test collection failed on missing adapter module. GREEN:
+five tests passed (3.60 s), checking exact object ordering, duplicate/missing
+object rejection, cosine/missingness, original RSA formula, approved 12+6 pairs
+and failed-baseline blocking. Regression: **207 passed (35.97 s)**.
+Audited all 48 converged new encoders and 24 original350 references, including
+checkpoint, source matrix, taxonomy, classification, configuration and ordering.
+Original350 mapping remains exactly 266 matched / 24 unmatched / 3 conflicts.
+
+Independently verified an authoritative full293 semantic table in all four
+released ISC-CI checkpoints: all four tensors are bit-identical, zero padding
+is exact, and the unmodified original loader matches all human matrix rows and
+columns. This is not an inferred extension of the partial350 crosswalk. Saved
+dataset metadata have stale 100-epoch/1024-batch entries; actual checkpoint epoch
+is 400. Retained independently validated 400/1024-episodes/128-batch protocol.
+
+M2 executed short baseline smoke, four fresh original-semantic/human-context
+400-epoch fits, and all original behavioral probes. **Fidelity gate passed:**
+33 required statistic checks, zero failed; original graph/item checks passed;
+four human seeds complete; historical deterministic item predictions agree.
+The existing released-seed prediction envelope is a replication-consistency
+check, not a formal equivalence test. No thresholds changed. Original PDF versus
+notebook stochastic context discrepancy remains documented and non-gating.
+Baseline command: `python ISC-CI_LLM_validation/run_isc_human_comparisons.py
+--stage baseline --workers 4` (Python 3.11, single-thread BLAS).
+
+### November 3: M3–M4, direct similarity and task RSA
+
+RED: three missing-adapter imports (`restrict_common`, `attach_trials`,
+`task_activations`, plus request selection) failed as expected; six tests passed.
+GREEN: **9 passed (3.65 s)** after implementing retained missing predictions,
+common-inventory CV refitting, original human trial joins, task-cue identity and
+unplanned-cross rejection. Confirmed original human similarity input has
+54,888 observations / 2,917 pair items across exactly nine domains.
+Point RSA uses Pearson(feature-row correlation, model cosine), not the newer
+Spearman/cosine feature-geometry statistic. Original36 and new32 remain separate.
+32 classes reflect the investigator-approved omission of Associated object,
+not an empty class and not a new classification correction. Labels remain
+provisional/unreviewed. Original padded-index bootstrap estimates remain a
+separately labeled historical reference, not interchangeable with point RSA.
+
+### November 3: M5–M8 transfer/cohort gates, in progress
+
+RED: `select_jobs` and `require_transfer_gate` imports failed as expected
+(2 failed / 9 passed). Required implementation: paired semantic/downstream seeds
+0–3; exactly 48 matched and 24 focused crossed models, no factorial expansion;
+original fidelity plus short training/evaluation smoke before full training.
+Complete runs may be reused only with matching signatures and exact frozen
+embeddings. Interrupted downstream runs restart the original deterministic
+learning loop; the frozen trainer has no mid-epoch state-resume contract.
+
+M5–M8 GREEN: **11 passed (3.35 s)**. Four short downstream transfers executed
+(human, V3.1-B, 2356-feature source-only, human→random). Exact frozen embedding,
+zero padding, restored checkpoints, finite original human-task predictions and
+unedited original graph/item probes all passed. Full regression at this gate:
+**213 passed (35.55 s)**. Only then launched48 matched fits, eight single-thread
+workers, unchanged400-epoch protocol. Crosses remain blocked until all48 restore.
+
+M7–M9 RED: missing `human_evaluation`/`human_reporting` imports (3 failed /
+11 passed). GREEN: **14 passed (4.08 s)**. Reused original human prediction,
+CV, bootstrap, choice/preference, reliability and representational evaluation
+functions. Every wrapper item carries semantic/context sources, both paired
+seed identities and Stage1/Stage2 checkpoint hashes. Synthetic phenomena remain
+separate from observed humans. Fixed raw matrices and shared original hub have
+one realization; seed broadcasts only support conditional paired contrasts.
+
+M9–M10 RED: missing summary-inventory helper (2 failed /14 passed). GREEN:
+**16 passed (7.97 s)** after adding explicit incomplete inventory records,
+duplicate-seed rejection and no-imputation source-cross grids. Report generation
+was exercised before cohort completion and correctly returned `complete:false`;
+it did not portray planned models as trained. New report directory contains audit
+and baseline validation immediately; final figures wait for real evaluations.
+
+Direct tables are saved for all72 available semantic checkpoints plus the shared
+original293 table and12 fixed feature matrices, in full/common views as valid.
+All2917 original pair items and54888 observations retained per evaluated view.
+Preliminary descriptive nine-domain mean correlations (not pooled Pearson):
+human hub .458, random hub .004, V2 .471, fixed-B calibrated .472, source-only
+.480, original saved293 .539. These are not final ISC-CI results or selection
+criteria; the domain-specific item/seed bootstrap remains the inferential output.
+
+Task-dependent RSA runs use all registered checkpoints, report inactive/undefined
+classes, retain taxonomy IDs and verify actual controlled-representation changes
+between task cues. Added the prior literal Analysis2 ten-seed reference as an
+explicit separate provenance-linked record: .376614/.524012 released,
+.367799/.507822 historical10; prior historical4 discrepancy remains recorded.
+Equal-task finite off-diagonal point RSA is a different estimator and is never
+presented as exact reproduction of those bootstrap numbers.
+
+Current execution: matched training and direct2000-draw uncertainty in separate
+processes. New CLI supports dry-run, resume, evaluation-only, filtered approved
+crosses, paired seed selection and full staged execution. `HUMAN_COMPARISONS.md`
+documents exact commands, restart-versus-resume semantics and external-test rules.
+
+Additional coverage audit: V3.1-A raw features define1665/2917 similarity pairs,
+V3.1-B2700, V3.1-C2326; V3 A2011/B2205/C2235. Human, random, V2 and the three
+active V4 matrices cover all2917. Hubs cover all2917. Therefore the available-pair
+raw-versus-hub differences are not automatically coverage-matched effects.
+Added a separately labeled common-defined-pair sensitivity comparison, refitting
+both measurement mappings with original CV code on the shared valid items only;
+item tables retain missing rows and are saved before paired bootstrap. RED:
+missing common-defined helper (1failed/16passed); GREEN:17passed(6.52s).
+
+Full regression after report helpers:218passed(73.24s under concurrent CPU load).
+Added evidence-mutation checks (18passed), combined-baseline item-copy validation
+(RED missing helper; GREEN19passed), and a fail-before-training context-matrix
+mutation guard (RED missing helper). Baseline copy integration initially found
+~2.34e-7 prediction differences: per-task float32 CSV text versus concatenated
+float64 text, not changed model predictions. Kept the **existing1e-5 original
+item tolerance**, with human observations/CV values checked separately at1e-12;
+original fidelity gate and protected CSVs were not modified. Exact per-file
+hashes and both checkpoint/protocol signatures are also verified. This is not
+a tolerance change to rescue scientific replication.
+
+Transfer context/source mutation guard GREEN:20tests passed(7.31s); verifies
+current matrix file hashes against frozen registry before training, plus current
+annotation/taxonomy provenance before restoring encoders. Full regression:
+**222 passed(41.33s)**, all316 protected historical files still unchanged.
+Baseline combined-item integration verified all**89,704** original item predictions
+against hash-verified per-model item/trial outputs and source checkpoint signatures.
+No baseline gate file or protected prediction was rewritten.
+
+All**48 matched downstream fits completed**, each400epochs/3200updates, with
+restored frozen embeddings and exact source/output identities. Launched only the
+approved**24 focused crosses**, after restoring every matched checkpoint.
+Pinned the twelve-source study inventory independently of the older global
+factorial configuration so future changes cannot silently expand this study.
+Direct uncertainty summaries cover53 predictor/view conditions; all paired
+raw/hub common-defined sensitivity outputs are being computed without tuning.
+
+M7 coverage RED: missing complete-item validation helper (1failed/20passed).
+GREEN:21passed(6.28s), rejecting missing/duplicate items, changed human judgments
+and incomplete task/dataset inventories. Additional RED caught a real reporting
+denominator mistake: coverage repeated the total task observations per domain.
+Fixed to use original Domain/Dataset/Phenomenon-specific counts; GREEN:
+**22 passed(6.20s)**. No prediction, human judgment or scoring function changed.
+
+Verified all**111 saved Stage1 fits** again against their original manifests and
+exact saved representations. All**72 new downstream scientific fits completed**:
+48matched +24focusedcrosses, each400epochs/3200updates. Four fresh original-semantic
+baseline fits are additional; four released references are loaded, not retrained.
+Five short diagnostic fits are excluded from scientific model counts.
+Direct summaries53 predictor/view conditions and26 common-defined paired
+contrasts completed, using2000draws; missing raw-feature coverage is not imputed.
+Final all72 human-task evaluation is now running with original scorer/code and
+fixed LCAseed. Completed per-model caches are hash-verified before reuse.
+
+### Final Completion and Verification
+
+Completed all**80 downstream evaluations**:72new matched/crossed models,
+four fresh original-semantic reconstructions and four released references.
+Each has all**11,213** original item predictions (including7000 explicitly
+synthetic phenomena), with original trial-level observations also retained.
+Coverage tests verify every item ID, unchanged human judgments, dataset-specific
+observation denominators and finite full-model predictions. No missing items
+were imputed. Combined item predictions total897,040 across80 models, not
+897,040 independent human participants/observations.
+
+Final uncertainty:2340 summary rows over20 conditions, **28** prespecified
+paired contrasts /1512 metric rows,2000 draws each. Some small-dataset resamples
+have undefined correlations; finite draws are reported (minimum1992/2000),
+never replaced by zero. Direct raw/hub/original-reference analyses retain
+53 predictor/view conditions and26 common-defined reference contrasts.
+All80 representational evaluations use the same original frozen query set.
+Geometry–behavior associations additionally report ten-LLM-only sensitivity,
+with related-condition and uncorrected-permutation caveats.
+
+Descriptive means of separate dataset correlations (not pooled Pearson):
+new human similarity.511/induction.540; released.557/.522;
+matched V2.454/.563; calibrated fixed-B V4.446/.543; V3.1-B.284/.328.
+With human contexts, V2 semantics.526/.568 and V4 semantics.495/.581.
+Random semantics/human contexts.131/.261 versus human semantics/random
+contexts.477/.515. These means do not establish equivalence or additive causality.
+Fixed-B V4 versus V3.1-B has positive similarity intervals in five domains,
+and positive induction intervals for Bhatia1/Bhatia3/Han2; remaining intervals
+include zero. All domain results, including lack of improvement, remain saved.
+
+Important negative result: new human nonmonotonicity preference is about.30,
+versus about.80 for the released original; matched calibrated V4 is about.41.
+The original-semantic reconstruction preserves the original preference, while
+new learned encoders do not. Calibrated V4 thematic preference is about.20,
+also inconsistent with observed human preferences. Direction and magnitude of
+context effects remain separate; high direction is not magnitude replication.
+The final report explicitly concludes partial external validity, not full
+paper-wide human equivalence. No result changed training/annotations/thresholds.
+
+Completion-isolation caveat: active fixed-B matrices have175 features, whereas
+the source-only control is ensemble2356. Their contrast also changes inventory;
+it cannot isolate completion alone. The matched completed ensemble controls
+remain deferred as required, not silently added to improve interpretation.
+
+Final report generated successfully with `complete:true`:
+`reports/semantic_retraining_human_behavior_20261103/RESULTS.md`, plus audit,
+original-baseline validation, task RSA, one20-condition combined table and
+**five figures** inSVG/PDF/300dpiPNG. All five PNGs visually reviewed; all PDFs
+rendered successfully with nonblank pixel checks and searchable text. Final PDF
+renders match the inspected figure versions. QA record:
+`artifacts/semantic_retraining_human_behavior_20261103/qa/final_verification.json`.
+
+Final regression: **224 passed(36.13s)**. `git diff --check` clean. All**111**
+saved Stage1 fits verified unchanged, all**316** protected historical sources
+unchanged, all**56** final report outputs and adapter code hashes verified.
+Study includes76 new full400-epoch scientific fits (72cohort+4reconstructions),
+four loaded released references, and five excluded short diagnostic fits.
+Everything remains local/uncommitted; no cluster jobs, model-API calls, Stage1
+retraining or GitHub push occurred in this implementation.
+
+## Encoder Mechanism Diagnostics - November 2026
+
+PRD: `PRD_ISC_encoder_diff.md`. New output/report namespace:
+`semantic_retraining_encoder_diagnostics_20261103`. Earlier checkpoints, datasets,
+protocols and figures remain read-only. Phases1-3 must finish before training.
+
+Source audit: original `analysis.calc_argument_strength`, notebook Part1 cells12/15,
+frozen `behavior.predict_task`, `simulations.score_arguments` and original graph.
+Important PRD correction: **nonmonotonicity uses raw-logit ordering, not LCA**.
+LCA applies to contextual similarity only. No fictitious nonmonotonicity LCA or
+calibrated probability will be added. Native choice is `argument2 > argument1`;
+ties remain False. A common positive scale/offset cannot reverse those rankings.
+
+All80 original nonmonotonicity pairs share the same query; one compares a two-item
+support with a single premise plus zero padding. Context swaps therefore reverse
+the score difference algebraically; a constant shared context necessarily ties.
+These identities test the causal path without assuming independently initialized
+hidden dimensions align. Constant-context choice0 is not reverse preference.
+
+M1 RED: missing encoder diagnostics module (collection error). GREEN: **5passed
+(3.23s)** covering original score parity/padding, missing-object rejection,
+context-swap sign, exact constant ties, additive per-unit readout decomposition,
+scale-invariant deterministic choice and coordinate-permutation invariance.
+Next RED: missing actual contextual-similarity LCA trace helper. Retain exact
+original parameters and stable row/distractor RNG; do not tune to human choices.
+
+Investigator approved **verified-metadata-only** auxiliary control. Only266/293
+objects have valid original metadata crosswalks; remaining27 will not receive
+invented size/category targets. A1 full33 class restoration remains blocked on
+independent assignments, not replaced with guessed labels or new LLM judgments.
+Training decisions and exposure controls will be frozen in a separate decision
+log after the no-training diagnostics, before evaluating any new ablation.
+
+Phase1-3 integration initially failed because original `item_fidelity` requires
+both induction and phenomena data. Passed the complete original task dictionary;
+did not alter fidelity code or tests. Rerun completed all24 existing-model traces,
+all three context modes, exact native LCA replay on41 sets, and common-object
+geometry. LCA-helper RED: missing function; GREEN6passed(2.52s). Endpoint-gate
+anchor control RED: missing second-anchor field; GREEN10focused tests(2.53s).
+Both anchors are exported because fixed-gate terms change sign with the anchor;
+neither is a unique causal attribution.
+
+Read-only results: released nonmonotonicity preference.796875, reconstructed.7875,
+new human.296875; new human disagrees with released on55% of pairs (reconstructed
+16.5625%). All disagreements already occur before deterministic choice; LCA is
+not in this task. Context change norms: released11.35/newhuman11.59; dependent
+changes9.06/8.73, so the new context pathway is active. Shared constant context
+ties all80 queries; native tie=False is explicitly not reverse preference.
+Released saved293 mean activation.3272/cosine.4318 versus new human.5074/.7103.
+No cross-network neurons were aligned or compared as matching coordinates.
+
+Phase4 RED: missing ablation dataset/settings module; GREEN4passed(2.48s),
+verifying unchanged semantic targets, unknown-object exclusion, identity labels,
+matched shuffled-control capacity/marginals/pattern pool, training-only epoch
+controls and blocked33-class restoration. Decision log:
+`ENCODER_DIAGNOSTIC_DECISIONS.md`; immutable machine record frozen only after
+all three no-training manifests passed. Full regression before new fits:
+234passed(35.90s), including original bias/no-bias graph/update parity.
+
+Primary A3 restored biases converged at111-114epochs; verified-only A2 at83-92.
+All16 semantic fits completed. A0 exposure and A2 shuffled-size/category controls
+use each A2 seed's exact training-only epoch count. Naming supervision is retained
+in the shuffled control, so it tests size/category alignment beyond identity,
+not all auxiliary information. Only266 verified metadata objects get auxiliary
+patterns; no targets invented for27 others. Other changes/capacity/gradient and
+convergence differences remain explicit in the decision log and per-seed tables.
+
+All16 fresh downstream models completed original400epochs/3200updates, unchanged
+human385 contexts and frozen transferred hubs. New report/uncertainty helpers
+RED missing imports(2failed/6passed), GREEN12focused(4.95s). Full regression:
+**236passed(50.65s)** under training load. All original source/checkpoint namespaces
+remain read-only; new external behavioral evaluation now running, no combinations
+or outcome-dependent settings selected.
+
+Primary external evaluation completed on every original task, with all item/trial
+predictions retained. Descriptive means across the separate similarity/induction
+datasets (not pooled correlations) are:
+
+| Condition | Similarity | Induction | Nonmonotonicity | Thematic |
+| --- | ---: | ---: | ---: | ---: |
+| Released | .5573 | .5216 | .7969 | .9138 |
+| A0 current human | .5107 | .5403 | .2969 | .7672 |
+| A3 original biases | .5258 | .5551 | .2125 | .7629 |
+| A2 verified auxiliary | .5041 | .5600 | .3000 | .7716 |
+| A0 semantic-exposure control | .5109 | .5380 | .2781 | .7284 |
+| A2 shuffled size/category | .5056 | .5650 | .3031 | .7457 |
+| A4 existing fixed30, secondary | .5302 | .5523 | .3719 | .7198 |
+
+Paired 2,000-draw item/seed nonmonotonicity differences: A3 minus A0 = -.0844
+[-.1750, .0187]; A2 minus A0 = .0031 [-.0970, .1125]; A2 minus shuffled = -.0031
+[-.0844, .0781]. Neither tested restoration recovers the original effect; zero
+inside an interval is not equivalence. A3 minus released = -.5844 [-.7687, -.3875],
+A2 minus released = -.4969 [-.6875, -.2969]. No behavioral outcomes altered training.
+
+Coverage sensitivity: 75/80 original nonmonotonicity items have every object role
+in the verified metadata mapping. On these items A2 preference is .290, versus
+released .790. The auxiliary null restoration is not restricted to the five
+items with missing mappings. All 80 remain in the primary test. Coverage test
+checks both arguments' complete object roles, not only primary premises.
+
+Secondary geometry-driven A4 decision was saved separately before its behavior
+existed. Four historical fixed30 encoders have low/original-like activation and
+cosine statistics; their inputs, taxonomy, task/pair assignments and architecture
+were verified identical to converged A0. Reused all four, not a best seed, then
+trained four fresh downstream models with the unchanged 400-epoch protocol.
+No additional semantic fit or combinatorial sweep. Existing fixed30 encoders are
+still nonconverged; learning rate and stopping/budget change together. Their .3719
+nonmonotonicity preference shows that original-like global activation/cosine
+statistics alone are insufficient for the original behavior. It does not isolate
+learning rate from convergence or establish necessity of an original component.
+
+Independent support-count diagnostic froze its rule before computation using
+the prior 1,317 supports and 293 queries, excluding in-support queries. No human
+ratings or nonmonotonicity outcomes fit the offset. Released singleton-minus-pair
+bias is -.662, new human -1.376. Centering diagnostic preferences are .919 and
+.581 respectively: generic count bias contributes to the functional description
+but leaves a substantial difference in item-specific contextual scoring. These
+are non-native sensitivity scores, not changed primary performance, calibrated
+probabilities or a recovered benchmark. Model weights remain unchanged.
+
+Mechanistic conclusion: context inference is responsive; the directional failure
+already exists in same-query context-conditioned integration/readout. There is
+no nonmonotonicity LCA to recalibrate. Both endpoint-gate decompositions are
+retained because neither supplies unique causal attribution. Stage 1 task-context
+and context-dependent weights never transfer into the fresh downstream network;
+only hubs do. Stage 1 task RSA therefore cannot itself establish downstream
+contextual fidelity. Bias, partial auxiliary and historical-schedule restorations
+did not individually recover the original pattern. Full taxonomy assignments,
+full inventory/features, remaining optimization factors and interactions remain
+unresolved, not declared absent. A1 remains blocked; no invented labels.
+
+Final QA: **241 passed (36.07s)** for the complete validation tests. New focused
+tests include frozen-source mutation rejection, actual-LCA pre/post ranking
+categories, full-role coverage, optimization-reference source equivalence, and
+independent out-of-support count-baseline arithmetic. Earlier RED/GREEN milestones
+remain recorded above; tests do not weaken source definitions to pass.
+Final report contains four SVG/PDF/300-dpi PNG figures and 143 hashed outputs,
+with item/seed uncertainty and all negative results. PDF renders were inspected
+and checked for searchable text/nonblank pixels using PyMuPDF because Poppler
+is unavailable. The A4 row is explicitly secondary, A1 is visibly unrun.
+Prior-artifact verification covers 3,432 unchanged files, plus original human
+source/protocol/checkpoint hashes. New fit inventory is 16 semantic models and
+20 downstream models, all four seeds per condition; controls retain their actual
+convergence status. QA records are in the new artifact `qa/` directory.
+
+Commands and output inventory: `ENCODER_DIAGNOSTICS.md`. Scientific decision log:
+`ENCODER_DIAGNOSTIC_DECISIONS.md`. Everything remains local/uncommitted; no GitHub
+push, new LLM judgments, cluster submissions, prior-result overwrites or
+behavior-driven feature/threshold edits occurred. Next substantive experiment
+requires independent label review or a separately justified new protocol, not
+automatic combinations selected for behavioral recovery.
+
+## Original Pipeline Source Audit - November 3, 2026
+
+Investigator requested a read-only audit, not further experiments. Deliverable:
+`ORIGINAL_PIPELINE_AUDIT.md`. Only the audit document and this scratchpad are
+edited. No scientific code/configuration edits, training, model forward passes,
+behavioral predictions, simulations, new labels or regression-test execution.
+Existing regression tests include scientific fits/simulations, so their prior
+results were inspected rather than rerun under this restriction.
+
+Inspected original ISC revision `4ecc76d4817fb927d2ad79dfbe1ff44ea72affc0`
+and original ISC-CI revision `29e1c672215b8cbe3dc6bfbfd1d414fbf8915d14`.
+Tracked upstream files are unchanged. The locally modified sibling false-memory
+repository is not the authoritative original. GitHub retrieval was incomplete;
+the audit pins the available local commits, not an unverified current remote HEAD.
+Source/file/function/line references and code excerpts cover the complete
+parser -> targets -> ISC -> hub transfer -> episode/loss -> context -> score path.
+
+New finding from static checkpoint provenance, without constructing models:
+all 293 released real embedding rows match `sigmoid(W_object.T+b_object)` rows
+from original `csc_model_0.torch`, each with one match at tolerance 1e-6 and worst
+coordinate error 1.1920928955078125e-7. All 266 approved crosswalk indices agree.
+Other original seeds differ by about .987-.995 maximum coordinate error on those
+verified rows. The four released downstream checkpoints share a bit-identical
+294x64 table, tensor-byte SHA256
+`7335d1b67174e0360a1498b7b9a4c269d96ad47e03c24e20dc3ca0d49eb2243d`,
+with an exact zero padding row. This strengthens source provenance beyond the
+previous common-266 RDM correspondence. It is not evidence for four independent
+original semantic seeds or proof of the missing historical launcher invocation.
+
+Those 293 real rows reference only 280 distinct original model-0 objects:
+13 source rows are reused. The saved real table independently contains exactly
+13 bit-identical pairs and 280 distinct vectors. The audit lists all shared pairs
+and source indices.
+Examples include stove/oven, suit/bathing suit, bowl/bow and knuckle dusters/dagger.
+Some are possible intentional synonyms; others require semantic review. Tensor
+identity does not independently verify category metadata or authorize changes to
+the approved crosswalk/auxiliary labels. All existing mappings remain unchanged.
+The existing 75-item all-roles-verified sensitivity still shows .790 versus .2933,
+so only problematic stimulus-name mappings cannot explain the complete gap;
+global effects of reused rows on downstream training remain unresolved.
+
+Confirmed upstream errors are distinguished from intentional design changes:
+last-ID parsing discards attached-semicolon positives and creates 1,532 historical
+zero-target rows; current corrected targets are investigator-approved. The
+released CI sampler references undefined `ft_names`; current uniform column
+sampling repairs runnable code without changing the intended policy. An original
+metric reverses BCE argument order but is not the backpropagated loss. No newly
+introduced padding/normalization/scoring discrepancy was found in the active
+human -> human path. Original CI launcher/embedding-freezing code is absent,
+so tensor identity and original-table reconstruction do not prove every old
+optimizer operation. Saved 400-epoch/3,200-update logs outweigh contradictory
+100-epoch/1,024-batch metadata fields when interpreting the actual release.
+
+Computational synthesis: original semantic pretraining is 350 objects / 2,541
+semantic +355 auxiliary outputs /36 tasks, not the new 293/385-feature objective.
+New human labels have 32 reconstructed IDs but only 29 active task classes and
+3,372 positive object-task pairs, versus 7,057 original rows. Shared sigmoid/ReLU
+graphs and BCE formulas do not make those semantic objectives identical. Only
+object hubs transfer; Stage 1 context/dependent weights do not.
+
+For every original nonmonotonicity pair, argument1=[a,b]->q and argument2=[a,0]->q.
+Both pipelines average two slots, so the input difference is -h(b)/2, including
+the hub mean -mu/2. Original and current fit losses separately average two support
+slots and 293 query slots, then add them with .5 feature-loss weight. Singleton
+support targets are [1,0], pair targets [1,1]; each support cell's coefficient is
+146.5 times one query cell's coefficient, including the unmasked negative dummy.
+This is a shared count-sensitive learning route, not a new implementation bug,
+and does not force a particular score sign.
+
+Already saved results support both stronger generic singleton disadvantage and
+weaker task-specific departure in new human models. The released mean margin
++1.0209 versus generic offset -.6618 leaves +1.683 descriptive departure; new
+human -1.0531 versus -1.3760 leaves +.323. These are differences of probe/item means,
+not unique causal percentages. Biases, partial auxiliaries and historical schedule
+did not individually restore the effect; full feature/task/target differences
+and interactions remain unresolved. Do not claim one bug as the proven cause.
+
+Smallest recommended, **unrun**, no-retraining test: replace only the singleton
+context-path zero slot with each model's own mean real embedding. Keep pair/query
+representations, weights and primary native outputs unchanged. This removes the
+common-mean count increment before context/integration gates while retaining the
+added object's residual content. All existing seeds/items; prespecified probe
+control; no behavioral tuning. Treat it as an OOD mechanistic counterfactual,
+not a benchmark fix. It can test the proximal mean/count contribution, but cannot
+uniquely identify which historical pretraining change produced the hub structure.
+
+Protected current code/config/test/entry-point and experiment/report manifests:
+460 files, sorted path/content snapshot SHA256
+`636d85f573631738b62b16ec7d46a74fdc5e0e111fbf870c5e5d037ca79bc493`.
+No scientific artifact was regenerated. Next action is independent review of
+the audit and approval of a bounded diagnostic, not automatic retraining.
+
+## Mean-Neutral Padding Intervention - November 3, 2026
+
+Investigator approved exactly the context-input intervention in audit section 8.
+New artifact/report namespace: `semantic_retraining_mean_neutral_padding_20261103`.
+No training, new feature judgments, thresholds, architecture changes or further
+experiments. Preserve the stored zero row, pair contexts, query hubs and weights.
+Use all six diagnostic conditions/four seeds, all 80 original nonmonotonicity
+items, and the existing 293 singleton/1,024 pair support probes. Probe queries
+are the fixed 293 real objects, with in-support queries excluded from summaries;
+do not manufacture probe argument pairs or human preference rates.
+
+TDD M1 RED: new tests failed collection because `mean_neutral_padding` did not
+exist. GREEN: 6 passed (2.86s), covering each model's mean without padding, native
+score equality, unchanged pair scores/query embeddings/parameter tensors/file
+hash, exact conditional decomposition, invalid support/padding rejection and
+paired seed/item gap arithmetic. M2 RED: missing `summarize_probes` (1 failed,
+7 passed, 2.50s); added paired seed plus separate singleton/pair-support bootstrap.
+M3 RED: missing report entry point (1 failed, 8 passed, 2.52s); GREEN after report
+implementation: 9 passed (2.69s). Refactored/Black-formatted without scientific
+definition changes.
+
+Numerical regression RED: test with 67 supports and 64-dimensional embeddings
+found pair logits differed by up to 4.47e-8 when all probe contexts were computed
+at once instead of the original 32-support chunking (1 failed, 9 passed, 3.86s).
+Kept exact parity requirements, not looser tolerances: compute both native and
+intervened context traces in the original 32-support chunks. No pair intervention
+is introduced. New output stores actual chunk-matched context paths.
+
+Uncertainty reuses the existing 2,000-draw scalar crossed item/seed bootstrap.
+Intervention contrasts and released-minus-new-human gap changes use paired
+draws, not subtraction of separate confidence limits. Hidden coordinates remain
+model-specific. Reports explicitly label the intervention OOD and the decomposition
+conditional on its path, not unique causal percentages. Checkpoint/source hashes
+and prior artifacts are snapshotted before the authorized run.
+
+Chunk-matched GREEN: **10 passed (3.48s)**. Full regression after implementation:
+**251 passed (37.97s)**. The complete authorized run finished all 24 existing
+checkpoints, 1,920 original seed/item predictions and 31,608 probe support/seed
+rows. Native scorer maximum error is exactly 0; old saved text margins differ
+by at most 3.620758057820695e-7 with every native choice identical. Decomposition
+error is 0. Pair contexts/logits, query hubs, stored padding, all weights and
+checkpoint file hashes remained unchanged. Prior-artifact snapshot verified
+4,334 unchanged files, including the earlier diagnostic outputs and figures.
+
+Primary result: released preference .796875 -> .965625; new human .296875 ->
+.943750. Released-minus-new gap .5000 [.3031,.6720] -> .021875 [-.028125,.071875].
+Paired gap change -.478125 [-.64375,-.2875]. Raw-margin gap 2.0739 -> -.3228;
+neutral margin gap interval [-.7190,.0779], not evidence of formal equivalence.
+New human margin decomposes as 2.7058 +(-3.7589) = -1.0531, versus released
+2.3830 +(-1.3621) = 1.0209. This input-level mean/count intervention explains
+most of the observed reversal along this specified path, not a unique causal
+percentage or proof of improved native human validity.
+
+Other preferences native -> neutral: reconstructed original .7875 -> .971875;
+V2/human .378125 -> .921875; calibrated fixed-B V4/human .359375 -> .878125;
+random/human .475 -> .884375. All conditions/seeds and negative controls retained.
+New human context/dependent change norms 9.9086/6.6981, released7.9096/5.3911;
+context gate switches .0634/.0740 and dependent gate switches .0826/.0851.
+All scalar measures have 2,000-draw item/seed intervals in the summary tables.
+
+Separate probe: native singleton-minus-pair offset changes from -.6618 to +1.5901
+for released, -1.3760 to +2.1467 for new human, and -.2858 to +1.4688 for random.
+The intervention therefore creates a broad singleton advantage, not simply zero
+count bias. Near-ceiling human-task preference and random-control preference
+must not be interpreted as recovered semantic selectivity. Neutralization removes
+the mean increment but not all count cues: singleton residual variance can differ
+from pair variance, and nonlinear readout can respond to this. Remaining effects
+combine residual content and distribution-sensitive integration, not pure content
+alone. No extra experiment was launched to resolve this limitation.
+
+Authored results-specific synthesis: `MEAN_NEUTRAL_PADDING_RESULTS.md` in this
+documentation directory. Machine-generated detailed report with the same filename
+is in the new versioned report directory, with two SVG/PDF/300-dpi PNG figures,
+source tables, per-condition intervals, paired effects and released/new gaps.
+Both PDFs rendered with searchable text and nonblank pixel checks, and were
+visually inspected. No historical artifacts or scientific settings were modified.
+
+Reproduction (completed fits are read and verified, never retrained):
+
+```bash
+python ISC-CI_LLM_validation/run_isc_mean_neutral_padding.py
+python ISC-CI_LLM_validation/run_isc_mean_neutral_padding.py --report-only
+python -m pytest -q ISC-CI_LLM_validation/tests/test_mean_neutral_padding.py
+```
+
+This completes the requested intervention. No architecture replacement, added
+labels, new tuning or automatic follow-on experiments are authorized.
+
+## Upstream-Faithful Reconstruction - November 22, 2026
+
+Investigator explicitly requested rebuilding original ISC -> ISC-CI as faithfully
+as possible, validating original results first, then aligning current-data/Qwen
+training. New output/report namespace `semantic_retraining_upstream_faithful_20261122`.
+This is a new authorized study, not a continuation of unrequested mean-padding
+experiments. Original zero padding and native scoring remain unchanged.
+
+Literal reference: ten fresh native ISC constructor/train-method fits, original
+350 objects/2,896 outputs/36 tasks, biasesTrue, Adam.05, batch64, fixed30. Execute
+unedited source definition bodies, retaining original metrics and historical
+last-ID dropping for the reference only. Compare every original input/target row
+to the existing adapter. Four fresh downstream models use these freshly trained
+hubs, not released semantic initialization. Transfer uses the fixed numerical
+source-row mapping, not a cross-network hidden-coordinate match.
+
+Adaptation restores original biases/initialization, schedule and verified-only
+size/category/naming while retaining frozen293 matrices, corrected full targets,
+provisional Qwen32 assignments and266 metadata mappings. These differences remain
+explicit; no missing33 labels or extra metadata invented. Default adapted pilot
+is human, four seeds. Other existing conditions require explicit selection after
+both original-reference gates pass. Do not widen gates or tune to human outcomes.
+
+TDD RED: missing `upstream_faithful` module (collection error). GREEN6passed(4.76s)
+for native source/metric/optimizer update parity, literal original row/empty-target
+counts, numeric transfer mapping including duplicated source rows, fixed original
+settings, verified-only auxiliary targets and failed-reference blocking. Added
+exact native CICO-vs-current update parity and existing-entrypoint routing tests.
+Routing RED: unrecognized --profile (1failed/7passed,3.12s). Implemented explicit
+profile dispatch while retaining legacy behavior without it. GREEN8passed(2.96s).
+Full regression:259passed(57.32s). Black refactoring retained all tests.
+
+Original RSA dependency check found installed Numba0.62.1 with incompatible
+llvmlite0.44. Network-restricted pip initially failed; approved download installed
+llvmlite0.45.1 only under `/private/tmp/iscci-original-rsa-deps`. Selected via
+PYTHONPATH, without changing global environment. Verified imports and preserved
+the actual original bootstrap rather than replacing it with another statistic.
+
+All ten native original ISC fits completed (approximately15-23s each). Original
+released/fresh Analysis2 replication now runs with the unedited filtering and
+10,000 draws. Subsequent stages remain gated. Pipeline/source decisions were
+frozen before these new results. Documentation: `UPSTREAM_FAITHFUL_PIPELINE.md`.
+
+Source-fidelity correction: released ISC-CI downstream seeds all share semantic
+model0. A new RED test caught that the draft fresh reference instead paired each
+downstream seed with a different fresh semantic seed. This must not be called a
+literal original reference. Version2 fixes the binding at fresh semantic0 across
+all four downstream seeds. It uses a NEW output namespace ending `_20261122_v2`.
+The original model0 index is a source hierarchy convention, not a recovered
+historical RNG seed and not a choice based on model behavior.
+
+The draft's four downstream fits were already training by the time this correction
+landed. They finished400epochs, but the original source-signature check then
+blocked the draft BEFORE behavioral evaluation or adaptation. Retain those four
+as excluded engineering diagnostics, not experimental evidence or a model search.
+Original version1 source/config copies were archived before correction; the ten
+valid native ISC fits and unchanged Analysis2 draws are hash-verified and adopted
+into version2 without repeating fits or selecting seeds. Version1 RSA passed:
+released .376618/.523999; fresh native ten .367443/.507949. Tolerance unchanged .05.
+
+Binding GREEN:9passed(4.83s), including direct test that downstream seeds0-3 all
+request fresh semantic0. Version2 reference/behavioral gates run separately;
+adaptation remains blocked until those pass. No labels, mean-padding intervention,
+historical artifact or behavioral threshold changed.
+
+Strict shared-semantic0 reference completed400epochs for all four downstream
+seeds. Core ISC gate passed (.367443/.507949 versus released .376618/.523999),
+but the end-to-end gate failed3 of33 required statistics: Vehicles similarity,
+Weapons similarity and asymmetry R-squared. Native nonmonotonicity preference
+was .59375 versus released .796875; thematic .6336 versus .9138. All original
+scorer checks passed. No adapted human/LLM models were trained, and gates/settings
+were not relaxed. This is partial replication, not complete behavioral fidelity.
+
+Next bounded check before any additional fit: inspect existing released ISC
+checkpoint0's training-target consistency against the literal legacy targets
+and approved full-ID targets using existing prediction_metrics/original_dataset.
+This is training-data/source forensics, not another behavioral experiment or
+selection based on human outcomes. Do not automatically switch the reference
+targets or train a corrected branch from this check; report what it establishes.
+
+Training-target forensic result, released ISC checkpoint0: literal-legacy BCE
+.000076, positive recall .998747; corrected-full-ID BCE .003044, recall .844035.
+This supports released-weight compatibility with the literal loader, not a
+previously unrecognized corrected-target source. No further fit or behavioral
+simulation was launched from the check. Results saved separately in the new
+namespace's `qa/released_training_target_consistency.csv`; weights unchanged.
+
+Software completion: canonical entrypoint now accepts `--profile upstream-faithful`.
+Its default portable configuration has no draft-fit dependency; explicit local
+cached-native config reproduces the reported results. Legacy invocations retain
+their old dispatch. A RED test verified the previous default did not supply the
+portable config (1failed/11passed,2.70s); the wrapper now supplies it only when
+the caller has not explicitly selected a config. A separate test confirms a
+failed reference gate starts zero adapted jobs. Full final regression:
+**263 passed (29.17s)**. No historical core training/scoring implementation changed.
+
+The new profile is implemented and source-tested, but its scientific reference
+is NOT fully validated: three downstream failures remain, and all adapted human
+and LLM training is deliberately blocked. No gate widening, semantic-seed search,
+mean-padding substitution or human-outcome-based label changes occurred. The
+released statistical envelope covers downstream variation with one semantic
+solution, not the full variability of independently retrained ISC hubs; that is
+a limitation to investigate in a separately specified study, not a reason to
+silently change this gate after seeing failures.
+
+Final integrity verification (2026-11-22): all 4,545 protected prior files match
+their initial hashes; all ten adopted native manifests and source manifests
+verify; all four strict downstream manifests verify and use semantic seed0.
+Each saved 294x64 embedding table exactly equals the mapped fresh semantic0
+sigmoid hubs plus a zero row. All eight per-model prediction manifests and the
+report manifest verify. Original RSA arrays retain four 10,000x12 draw arrays.
+Failed-reference guard still rejects adaptation. No adapted models exist in
+the new namespace; excluded draft fits have no behavioral evaluation directory.
+Saved machine-readable evidence:
+`artifacts/semantic_retraining_upstream_faithful_20261122_v2/qa/final_verification.json`.
+Software/artifact integrity passed; scientific end-to-end replication did not.
+`git diff --check` is clean. Full final regression remains 263 passed (29.17s).
+
+Completed local report reproduction (no fitting):
+
+```bash
+PYTHONPATH=/private/tmp/iscci-original-rsa-deps \
+MPLCONFIGDIR=/private/tmp/iscci-semantic-mpl \
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+/Users/mg9965/.pyenv/versions/3.11.8/bin/python3 \
+  ISC-CI_LLM_validation/run_semantic_retraining.py \
+  --profile upstream-faithful \
+  --config ISC-CI_LLM_validation/configs/upstream_faithful.json \
+  --stage report
+```
+
+Do not interpret the portable fresh configuration as an already completed second
+run. Do not start adapted fits, relax gates, or search semantic seeds to repair
+the three failures. Remaining scientific discrepancy is explicit in RESULTS.md.
+
+## 2026-11-22: Pipeline Diff and ISC-Only Scope Correction
+
+Investigator asked for a deeper source/pipeline diff and whether to replace the
+accumulated infrastructure with the upstream pipeline. Subsequently clarified:
+the correction is **ISC only, not ISC-CI**. The earlier focus on downstream
+nonmonotonicity/gate failures was too broad. Native ISC core RSA already passed;
+that does not verify every original ISC control/behavioral simulation.
+
+No new fits, optimizer updates, labels or behavioral predictions were made in
+this audit. Source comparison plus CPU forward/backward checks on the full
+original inventory found exact input/target parity for7,057rows/2,896outputs,
+exact initialized parameters, and exact gradients on the first64training rows.
+Before the scope clarification,4,096 downstream episodes across four seeds
+also matched native sampling/RNG state exactly; native/current downstream loss
+gradients matched. Those downstream checks are not ISC success criteria.
+Evidence: `artifacts/upstream_pipeline_diff_20261122/computational_parity.json`.
+All79 inspected saved checkpoint hashes remained unchanged.
+
+Static checkpoint inspection found MPS serialization for original ISCcheckpoint0
+and the released downstream checkpoints. Our new native fits use CPU. Original
+ISC's sequential global RNG stream and checkpoint index0 do not identify a
+historical RNG seed. Backend/RNG provenance remains incomplete, not a confirmed
+cause of a failed ISC result. No backend ablation was launched.
+
+Saved-hub geometry (within-model cosine RDMs, no unit-coordinate alignment):
+fresh0 vs released0 Spearman .750611 on the mapped293object subset, compared to
+.670318-.733921 for released0 vs the other nine released encoders. This is
+consistent with ordinary representational variability, not proof of every
+task-specific result. All190 pairwise comparisons were saved without selecting
+or fitting models. Other audit CSVs summarize saved training logs and per-model
+scalar activation statistics; those files do not contain new fits.
+
+ISC-specific operational findings: default `run_semantic_retraining.py` still
+routes to legacy without an explicit profile; the native reference restores
+original training but current-data adaptation still uses the custom trainer and
+requires downstream gates. New-data defaults/old completed385feature fits differ
+from original350/2,896output/36task training in inventories, auxiliary supervision,
+task grouping, biases, learning rate, stopping and target correction. The original
+reference has its own original numeric labels; Qwen32 labels belong to adaptation.
+
+Recommendation recorded, NOT implemented during this audit: a small ISC-only
+runner calling pinned native constructor/train for both original data and an
+explicit new-data adapter; retain reporting/provenance outside it. Preserve the
+legacy scientific artifacts and frozen gates, and define any new ISC-only gate
+separately. No repository-wide rewrite or automatic ISC-CI follow-on.
+Detailed file/line evidence: `ISC_TRAINING_PIPELINE_DIFF.md`. WORKFLOW now marks
+this corrected scope and the remaining operational coupling explicitly.
+
+## 2026-11-22: Native ISC-Only Implementation and Execution
+
+Investigator authorized simplifying ISC, retaining original-human replication
+first, then existing automated feature spaces/Qwen task assignments. Clarified
+that "full dataset" means the complete original350-object human reference and
+the intended automated inventories, not replacing that reference with385human
+features. Explicit response: keep full V4 ensembles deferred. No downstream
+experiment or new annotation run was requested or launched.
+
+Implemented `semantic_retraining/native_isc.py` and an ISC-only saved-result
+reporter. The shared scientific engine calls the unmodified original constructor
+and `.train`; original biases/init, Adam.05, batch64, fixed30. The original
+reference reads native data with36numeric task IDs, independently of Qwen or
+current matrices. No downstream behavioral gate is used in the new profile.
+Historical joint-study gates remain untouched. The root entry point now defaults
+to native ISC; explicit legacy/upstream-faithful profiles retain older meanings.
+Both historical Slurm launchers explicitly select legacy. Archive index and
+compatibility launcher live in `ISC-CI_LLM_validation/archive/isc_legacy/`.
+Old modules/data remain at original paths to preserve hashed provenance/loaders;
+no large data was duplicated or moved into a misleading replacement location.
+
+Adapter: complete matrix-native semantic targets under frozen Qwen32grouping,
+plus original-style size/category/naming supervision (35task inputs). Size and
+category use266verified metadata mappings only. Naming uses all293known object
+identities, requiring no guessed metadata or translation mapping. This last point
+differs explicitly from the older partial-metadata ablation, which restricted
+all three auxiliary tasks to266objects. It was specified before the new fits,
+not selected from behavior. No missing33rd semantic-class assignments invented.
+
+Coverage audited all12enabled matrices against the hash-pinned R2 archive and
+exact descriptions/taxonomy/prompt/model revision. All2,751unique descriptions
+are available; every enabled feature has a task assignment. Three V4source-only
+descriptions retain uncertainty. Full V4ensembles remain deferred. No Qwen calls
+or coverage-driven cluster rerun needed. Completeness is not human verification;
+prior targeted confident-label review concerns remain disclosed. Explicit
+`--allow-unreviewed` is required for exploratory current-data fits. Missing labels
+block training even with that flag. New small portable metadata bundle restores
+the existing verified crosswalk without overwriting conflicts/regenerating data.
+
+TDD evidence:
+- RED: native module absent (collection error,1.11s). GREEN:8passed(1.51s).
+- RED: original-reference independence/all-object naming tests (2failed,
+  7passed,1.42s). GREEN:9passed(2.16s).
+- RED: actual optimized-loss diagnostic absent (1failed,9passed,1.29s), then
+  GREEN in24focused tests(3.20s).
+- RED: finite-pair RDM helper absent (1failed,11passed,1.87s); implementation
+  preserves/counts undefined cosine pairs without changing objects/training data.
+- Final full suite: **275passed(25.55s)**. Black check and git diff whitespace
+  checks pass. All three affected Slurm scripts pass bash syntax checks.
+
+Executed prepare/reference/replicate/train/report in the new final namespace
+`semantic_retraining_isc_native_20261122_v2`. Ten already completed native
+original fits were hash-verified/adopted unchanged, without re-fitting/selecting
+seeds. Their10,000-draw original RSA results were verified against saved arrays
+and exact per-seed checkpoint hashes: released.376618/.523999; native
+.367443/.507949; frozen absolute.05criterion passes. This is not full-paper
+equivalence. The new report explicitly inventories additional original ISC
+controls/task-learning simulations not newly verified and notebook human-data
+preview cells lacking a supplied predictive scoring implementation.
+
+Trained all48new current-data ISC models (12conditions x4seeds) using the same
+native engine and fixed30schedule, with no downstream model or classifier calls.
+Several smaller V3/V3.1spaces remain underfit (mean positive-target recall about
+.66-.75); epochs were not extended to improve comparisons. Saved actual BCE,
+positive recall and max errors are separate from the upstream reversed-argument
+BCE logger. Four seeds do not mean four randomized feature matrices.
+
+Report saves per-seed raw-matrix/hub cosine-RDM agreement with released/fresh
+original ISC ensembles on266verified common objects, plus mean/SD/count across
+seeds. Never align/average hidden-unit coordinates. Raw matrices repeat across
+seeds; those repeats are not independent matrix replications. Undefined raw
+cosine pairs are counted and omitted only in that metric's correlation. No
+representation agreement is labeled human behavioral accuracy.
+
+Final artifact verification:58complete model manifests/checkpoint/representation
+hashes verify, ten original and48new. All4,545protected previous scientific files
+unchanged. Report hashes valid, all48geometry rows have finite correlations,
+deferred models absent. Machine-readable evidence:
+`artifacts/semantic_retraining_isc_native_20261122_v2/final_verification.json`.
+Initial unversioned native directory contains preparation-only engineering
+evidence, no fitted models; final config uses the `_v2`namespace exclusively.
+
+Reproduction (after frozen input installation; see NATIVE_ISC_WORKFLOW.md):
+
+```bash
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage prepare
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage reference
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage replicate
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage train --allow-unreviewed
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage report
+python -m pytest -q ISC-CI_LLM_validation/tests
+```
+
+Completed fits are hash-verified/skipped. Incomplete native fits restart from
+epoch0; there is no mid-epoch resume claim. New CPU Slurm runner requests2CPUs,
+16GB, no GPUs, defaults to plan, and runs one explicit stage. No jobs were
+submitted and no commit/push was made in this turn.
+
+The report also displays the actual cross-condition geometry table rather than
+only its CSV path: some adapted hub RDM agreements are weak/negative, including
+the adapted385-feature human condition. Good target fit does not imply recovery
+of the original semantic solution. This limitation is separate from the original
+full-human core-RSA pass; no thresholds, task labels or schedule were changed.
+Final report-only regeneration and all58checkpoint/source/report hashes verified.
+
+## 2026-11-22: Full Original ISC Experiment Check
+
+Investigator requested every original ISC experiment before more alternative
+feature-space work, and asked whether small differences were caused by seeds.
+Further clarified to double-check GitHub and the original paper before declaring
+anything absent; documented unavailability is acceptable, but not an unsupported
+claim that the authors never had the files. No new LLM/alternative-feature or
+ISC-CI training was performed during this phase. Previously trained48alternative
+fits remain preserved. Default native train now fails closed at a separate
+full-ISC replication gate, not a downstream gate.
+
+Source verification: fetched complete live GitHub tree, branches, tags, history
+and initial tree via API. Current remoteSHA exactly matches pinned4ecc76d;
+one main branch, no tags, two commits; initialcommit contains README only.
+Inspected every notebook code/output cell, Python functions, all dataset/model
+families and compiled-cache symbol strings. Downloaded Princeton's125-page
+revised ISC manuscript; inspected relevant methods/results/appendix links and
+visually rendered its training-method page. Its data links point to this same
+repository. Publisher text was inaccessible, so manuscript/final-journal version
+identity is NOT assumed. Raw API responses and manuscriptPDF saved in the study.
+
+Implemented source-replay runner `run_isc_paper_replication.py`, frozen protocol
+and separate figures. Output namespace:
+`artifacts/semantic_retraining_isc_paper_20261122`.
+Original definitions execute without optional plotting imports. Pandas2
+compatibility only explicitly requests numeric columns in original grouped means.
+Original bias, parser, loss, sampling, transfer and metric behavior are not
+silently corrected. Temporary pingouin0.5.5/pandas_flavor0.7.0 installed under
+`/private/tmp/iscci-paper-deps`; compatible llvmlite uses existing temporary path.
+No global environment changes.
+
+TDD RED: missing isc_paper module (collection error,.95s). GREEN6passed(2.75s):
+live original parameters remain trainable after original transfer, numeric-only
+compatibility, exact-name coverage flags, classical MDS distance recovery,
+full-paper fail-closed gate and default CLI blocks before launching adaptation.
+Final full regression **281passed(26.06s)**. Black/whitespace checks clean.
+
+Ran62primary jobs:10released comparison-checkpoint evaluations,10new30-epoch
+comparison fits,40blocked/interleaved task-learning fits (released/fresh semantic0
+sources x2conditions x10seeds), and2literal .18behavior fits. Reused the existing
+ten primary native semantic fits for representation evaluation. Separately
+replayed the supplied isc_model-0-bhvsim checkpoint with no fitting:1,140trials,
+mean MAE .17846923 matches notebook output. Saved trial identity mapping and
+per-item probabilities; did not manufacture71noisy trajectories.
+
+Original ANOVA/data reanalysis: executed cells31-37and44 with original datasets,
+exclusions/logRT/scoring. All72checked numeric fields agree with saved tables
+within1e-5 (max4.9068e-7). Paired-test printed outputs for cells33and37 match
+exactly. Includes response-set blocking control. This is reanalysis of provided
+data, not regeneration of its noisy71-model table. The noise-capable forward
+function exists, but the exact71-run call/noise calibration/RNG recipe was not
+found. No noise parameter was fitted to human outcomes.
+
+Core RSA remains .376618/.523999 released vs .367443/.507949 fresh; old gate
+passes but is insufficient for full replication. Feature size covariance
+.5583/.1087 matches .56/.11. Size geometry .274/.459 released, .303/.473 fresh.
+Cross-task RSA .6003 released vs .6983 fresh: positive structure recovers but is
+not numerical identity. Original hierarchy is near-perfect/recovered. MDS/PC1
+reconstructions do not reproduce all manuscript numbers, even on released model
+weights; no alternative geometry recipe was chosen after seeing outcomes.
+Human Round Things axes give size r .690/.915 and AUC .968/.758; supplied axes
+are nearly principal-axis rotated, so a trivial axis correction is not an answer.
+Original raw kernel embedding fitting is not regenerated from absent trial data.
+
+Substantive complement-control mismatch: released .594/.657 (tail .324), fresh
+literal30 .182/.367 (tail .014). Before further fitting, recorded the notebook's
+specific ambiguity: cell0 declares10comparisonepochs, cell15omits that argument,
+loader defaults30. Ran exactly that one source-grounded10epoch alternative in
+`comparison_declared10`, all10prespecified seeds; retained30as primary. Result
+.952/.952, tail .481: qualitative null but not matching released geometry.
+Training-only diagnostics across all10seeds find positive recall .800 released,
+.997 fresh30, .550 declared10 on the supplied targets. Thus the10epoch null is
+NOT a matched-learning replication, and neither exact original epochs nor the
+unique source of control mismatch is established. No epoch/seed search followed.
+
+Transfer/freezing discrepancy confirmed: original load_old_model_weights sets
+requires_grad on state-dict tensors, not live parameters. All10non-task tensor
+groups change during literal control fits, despite the manuscript's frozen-weight
+description. The inspected released behavioral checkpoint also differs from base0
+in non-task weights; that alone cannot identify historical initialization.
+Manuscript bias/stopping/category descriptions also differ from default release.
+Inspected both available -nobias checkpoints as a named, manuscript-motivated
+diagnostic; output biases are not fixed -2, only two models exist, and results do
+not resolve all discrepancies. Did not replace the default ten-model reference.
+
+Triplets: paper methods recover scoring, but CSV has170/234correct, not stated178.
+Initial strict normalization flagged42names. Ten resolve by explicit separator
+formatting only;32remain unmapped. Saved164/234mechanically mapped predictions
+with completeness flags, all234observation rows retained; no semantic guessing
+or behavior-driven alias selection. Initial42-name audit is preserved; final
+`triplet_mapping_audit.json` and final docs explain refined32-name status.
+No complete Experiment1 regeneration or participant-resampling claim is made.
+
+Seed explanation: original indices are not known RNG seeds. Our fresh seeds0-9
+are recorded; historical global NumPy/Torch stream, versions and initial states
+are not. Original MPS storage provenance differs from current CPU. Bootstrap
+draws contribute separate variability; SizeOrthogonalityMetric also consumes the
+NumPy stream during task learning. These are plausible causes of small differences,
+not a blanket explanation for the larger control/provenance discrepancies.
+
+Three source-reanalysis figures generated and visually inspected. No hidden-unit
+coordinates aligned/averaged across networks. Per-model distances/angles/draws,
+item scores, ANOVA tables, paired tests and mapping/source evidence saved.
+Final integrity check:4,545protected older files and all58prior native checkpoint
+hashes unchanged;62primary job manifests and10diagnostic manifests verified;
+all72table fields and paired text parity pass. Full-paper gate remains false and
+live default alternative-training command exits before fitting as intended.
+Evidence: `final_verification.json` and `output_manifest.json` in the new study.
+
+## 2026-11-22: Scoped ISC Discrepancy Remediation v2
+
+Investigator requests fixing controllable discrepancies and permitting practical
+replication with documented unrecoverable limits. ISC only; no ISC-CI updates,
+new labels, behavioral parameter fitting or alteration of older scientific files.
+Created `ISC_DISCREPANCY_LEDGER.md` and explicit versioned config/alias crosswalk.
+
+Before new fitting: keep source-biased main reference and literal historical
+targets. Comparison matched to main biases=True,30epochs,.05Adam,batch64,10seeds.
+Task-only control copies whole16D size bias/column33, freezes all pretrained
+weights, and optimizes16weights per cue only. A5 five epochs with independently
+seeded metrics and RNG isolation. E3 retains source.975strength and.18training
+MAE target, with200epoch safety cap/20epoch training-only plateau guard. No human
+outcomes used to choose these settings. Ten independent task seeds per released/
+fresh base0. Seventy reference-only fit jobs; no automatic alternative training.
+
+Curated32lexical aliases independently of model predictions, checked against
+source categories. Enumerate all four prybar/sweatshirt mappings; broad/narrow
+qualifiers explicitly remain reconstruction assumptions. All234trials retained.
+
+TDD evidence: initial new-test collection failed because `isc_remediation` did
+not exist (RED); implemented isolated helper and aliases. GREEN:4tests passed
+in4.22s, including one-step frozen-parameter integrity, original size-activation
+parity, complete mapping/ambiguity checks, explicit bias/schedule and unchanged
+NumPy training RNG. Refactored formatting with Black before protocol freezing.
+The old full-paper failure is preserved; a practical decision will be separate.
+
+Completed all70reference-only repair jobs:10matched-bias comparison fits,
+40A5task-only fits,20E3task-only fits. Every initialization error<=1e-6; all
+pretrained parameter tensors unchanged bitwise in task-only jobs. No additional
+feature-space fits, Qwen labels or downstream ISC-CI experiments.
+
+Results: core RSA unchanged (.376618/.523999released versus.367443/.507949fresh).
+Full triplets across individual models:released.65214-.65256,fresh.63675-.63761;
+ensemble.65812/.64530. Four mapping sensitivities retained, not pooled as seeds.
+Final structural crosswalk audit:only variant3one-to-one (prybar=crowbar2,
+sweat shirt=sweater2);other variants alias names across trials but no trial
+collapses options. Structurally prefer3,not selected for agreement. Explicit
+post-run identity check, not preregistration or recovered author provenance.
+Released weights also miss saved.7265/paper.7607; not a uniquely fresh-training
+failure and not near-human similarity validation.
+
+Matched-bias complement geometry.38420/.61829(mean tail.00585),still unlike
+released.59417/.65723. Frozen task-only A5 largely unchanged;E3plateaus at
+.257323released-base/.257927fresh-base;0/20reach.18. Local sigmoid derivatives
+in the two initialization bases average.000576/.003553. Saturation plus fixed
+direct hub-output path plausibly constrain control, but freeze/transfer/RNG
+repairs co-occur; no unique cause or necessity claim. No compensatory search.
+
+Practical investigator-authorized decision:ready for native feature-space/core
+representation comparisons with limitations,NOT all-paper behavioral/control
+replication. Preserved old full-paper false gate. New explicit
+`--accept-documented-isc-limitations` checks hashed scoped review and all70model
+outputs before permitting training;default full-paper guard remains strict.
+No new alternative fitting invoked. Native batch script does not silently opt in.
+
+Additional TDD:report tests initially failed missing module;scoped-review tests
+failed2times before implementation;identity-collision test failed missing helper.
+GREEN after fixes:289tests passed30.77s before the final collision test; final
+suite outcome recorded below. Black refactoring completed before report sealing.
+Live stale-review verification correctly refused a changed report source during
+regeneration;subsequent complete review verified successfully.
+
+Reproduction (supply compatible original-analysis dependencies):
+
+```bash
+export PYTHONPATH=ISC-CI_LLM_validation:/private/tmp/iscci-paper-deps:/private/tmp/iscci-original-rsa-deps
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export MPLCONFIGDIR=/private/tmp/iscci-semantic-mpl
+/Users/mg9965/.pyenv/versions/3.11.8/bin/python3 -m semantic_retraining.isc_remediation --stage all --workers 4
+/Users/mg9965/.pyenv/versions/3.11.8/bin/python3 -m semantic_retraining.isc_remediation_report
+/Users/mg9965/.pyenv/versions/3.11.8/bin/python3 -m pytest -q ISC-CI_LLM_validation/tests
+```
+
+Results/docs: `ISC_PRACTICAL_REPLICATION_RESULTS.md`,
+`ISC_DISCREPANCY_LEDGER.md`, and
+`artifacts/semantic_retraining_isc_remediation_v2_20261122/` under validation.
+All4,545prior protected files,58native checkpoints and299prior paper-manifest
+outputs verified unchanged. Historical paper final-verification records the old
+dispatcher hash;current dispatcher intentionally adds explicit scoped opt-in,
+recorded separately rather than rewriting historical verification. No commit/push.
+
+Final GREEN:290tests passed in30.32s, including identity-collision reporting.
+`git diff --check` passed. Final versioned report regeneration and integrity
+record preserve prior sources/results;scoped acceptance remains opt-in only.
+
+## 2026-11-22: Four-Part Isolated Original-ISC Audit
+
+User explicitly requested all four remaining checks before moving forward:
+original repository in isolation; direct numerical parity; independent scoring;
+publication/artifact-version provenance. ISC only. New utilities and evidence
+live under validation; no existing scientific module/config/label changed.
+
+Important correction to our earlier audit: original notebook cell29DOES contain
+the noise generator:71evaluations of one behavioral checkpoint, noise1.2for
+error and1.175for choices. The notebook bytes match the previously pinned hash;
+this was our inspection error, not a newly available author script. Original
+claims that noise magnitudes/generator were missing and references to71trained
+models are superseded. Only historical RNG, exporting checkpoint and.18/.20
+linkage remain uncertain. Corrected repo reports/ledger with an explicit erratum;
+old numerical artifacts and source-report code remain preserved for provenance.
+
+Environment: genuinely isolated venv (system-site packages false), Python-I,
+Torch2.8.0/NumPy2.2.6/pandas2.3.2/SciPy1.16.1/Numba0.62.1/llvmlite0.45.1,
+Plotly5.24.1/pingouin0.5.5. Full freeze/sys.path saved. Network dependency install
+required escalation; no working/global packages changed. V1holds environment,
+publication evidence and initial independent scorer output. V2is scientific
+execution namespace, adding forced CPUutilsbackend when MPSis available outside
+sandbox. V1preparation was superseded before any notebook execution; no v1
+notebook result overwritten. Actual MPSis available outside sandbox; notebook
+kernels ran with local socket/GPU permission, not a mocked MPSbackend.
+
+Literal source scientific cells ran unmodified through32;cell33fails modern
+pandas grouped text averaging. Complete27-code-cell CPUreplay passes with
+documented compatibility only:CPUstorage mapping/explicit MPSconstructor toCPU,
+utilsCPUdevice choice and pandas1numeric-only means. Extra seed/thread prelude
+and observer cells are disclosed. Original.py/data/model files all unchanged;
+neither notebook silently fell back to training replacement checkpoints.
+
+Direct-import parity:344exactchecks,zero maximum error, covering every
+7057x2896main/14114x2896comparison target/input, initial tensors, three minibatch
+logit/loss/gradient/Adam-update/state comparisons, and an identical full epoch.
+This is a direct check of our actual original-target adapter and ASTdefinition
+loading against ordinary module imports, not just a new math implementation.
+
+Independent scoring (no old model/evaluation imports):all20592prior trace
+choices match;maxmargin difference9.99e-16. Raw checkpoint hub arrays agree
+exactly with saved native hubs. Recount savedCSV170/234;no transcription error.
+Two nobias states and unused main indices10-19also inspected as named provenance
+diagnostics,notselected by human accuracy;none exactly recovers archived
+ircosPred. Nearest single among primary/nobias families differs on44choices.
+All4mappingvariants retained;only3globallyone-to-one. Agent's new test file was
+moved from root tests into validation/tests; formatting-only refactor followed
+GREEN and final scorer runs use the formatted code in v2outputs. Earlier v1
+scorer artifact hashes retained,not rewritten;source-hash formatting change is
+not misrepresented as unchanged code.
+
+Isolated checkpoint replay:RSA MPS.376607/.524046,CPU.376642/.524007;
+sizegeometry.27400/.45838;complement.59592/.65770,tail.32767;taskRSA.600246;
+behavior checkpoint MAE.178469227/.178469233. Source A5blocked within.21->.08,
+across.40->1.20,interleaved.21->.16/.40->.33. Literal update-all-weights behavior
+is retained;not evidence that the repaired frozen-only mechanism recovered.
+
+Executed actual cell29new data and redirected only cell31's input path for
+original31-33analysis. RTinteraction archive.03522(p.00334),MPS.05258(p.000239),
+CPU.04879(p.000808);choice-error interaction.09479/.11775/.09113,allp<1e-12.
+Each table80940rows=71noisyrepeats*1140trials. Existing8modelANOVA tables compare
+exactly with prior numericCSVoutputs. Important:cell31normallyreloads archival
+CSVand ignores newly generated cell29data;our audit explicitly analyses both.
+No new noise magnitude fitted to behavior. Regression test asserts original
+cell29recipe and absence of training calls,preventing repeated missing-code claim.
+
+Fresh original-loader run:10main+10comparison models,30epochs,CPU,one sequential
+globalTorch/NumPystreamseed20261122as original loader style. No adapter imports.
+CoreRSA.365409/.507743,comparisonwithin.149843/across.229125,meantail.04226;
+triplet individual means.64359-.64402,ensemble155/234=.66239. Thus mainRSAclose,
+fresh complement null remains different even outside our infrastructure. No
+parameter/epoch/seed search. Fresh Numbabootstrap RNGretains source default;
+saved draws recorded,not a promise of exact MCdigits.40literalA5fits across
+two notebook runs plus20freshmain/comparison fits;4short parity model updates
+are diagnostic only. No alternative-feature/Qwen/ISC-CIrun followed.
+
+Publication audit:all78liveGit-tree files match local (60checkpoint files).
+OSFprimary file revisions1-3downloaded;PrincetonPDFexactrevision3;allthree
+state178/234. Final journalDOI/issue verified but fullPDF/supplement403blocked;
+cannot claim final-numerical verification. User asked asynchronously to attach
+finalarticle if available;not blocking other checks. Authors not contacted.
+Detailed family/figure crosswalk and exact URLs in ISC_PUBLICATION_PROVENANCE_CHECK.md.
+
+TDD: new audit/noise tests initially REDmissingmodules;GREENafter implementation.
+Independent scorer18tests plus2audit/2noiseregression tests. Entire validation
+suite312passed in30.49s. Models and prior scientific artifacts preserved;new
+evidence documents corrected interpretation rather than rewriting history.
+Ledger correction intentionally makes previous scoped-review hash stale;live
+guard must fail closed,no automatic reauthorization.
+
+Reproduction and primary conclusions:ISC_CLEANROOM_AUDIT.md. Commands after
+installing the pinned environment (completed runs refuse overwrite):
+
+```bash
+PY=ISC-CI_LLM_validation/artifacts/isc_cleanroom_20261122_v1/venv/bin/python
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export MPLCONFIGDIR=/private/tmp/iscci-semantic-mpl
+"$PY" -I ISC-CI_LLM_validation/isc_cleanroom_audit.py --stage prepare
+"$PY" -I ISC-CI_LLM_validation/isc_cleanroom_audit.py --stage parity
+"$PY" -I ISC-CI_LLM_validation/isc_cleanroom_audit.py --stage literal
+"$PY" -I ISC-CI_LLM_validation/isc_cleanroom_audit.py --stage cpu_replay
+"$PY" -I ISC-CI_LLM_validation/isc_cleanroom_audit.py --stage fresh
+"$PY" -I ISC-CI_LLM_validation/isc_cleanroom_noise_reanalysis.py
+/Users/mg9965/.pyenv/versions/3.11.8/bin/python3 ISC-CI_LLM_validation/isc_cleanroom_independent_scoring.py --extra-group 'isolated_cpu=ISC-CI_LLM_validation/artifacts/isc_cleanroom_20261122_v2/fresh/csc_model_*.torch' --expected-extra-count 10 --output ISC-CI_LLM_validation/artifacts/isc_cleanroom_20261122_v2/isolated_fresh_scoring
+```
+
+Run original notebook stages with MPS/local Jupyter socket access;isolated CPU
+training/parity need no GPU. No git commit/push or cluster job in this audit.
+
+Final verification passed:4,545protected previous files,58native checkpoints,
+299prior paper outputs and248prior remediation outputs unchanged. Alloriginal
+modules/data and both supplied-checkpoint copies unchanged;zero silentfallback
+retraining. Newprotocol/source hashes,20freshcheckpoint output hashes,344zero-
+error parity checks,27successful CPUcode cells and expected lone literalcell33
+compatibility error verified. Older scoped guard was tested live and correctly
+refused the now-stale ledger hash. No old practical-review artifact refreshed.
+New`final_verification.json`,`summary.json`,`output_manifest.json` in v2record
+these checks. `git diff --check` and Black --check for all six newutility/test
+files passed. No remaining required execsession or notebook kernel work.
+
+## 2026-11-22: Primary Original-Trainer Workflow and Archive
+
+Investigator explicitly requests cleanup and one faithful original-ISC training
+path. Implemented `isc_training.py`, `configs/isc_training.json`, pinned
+`requirements-isc.txt`, current README and `ISC_TRAINING.md`. Default
+`run_semantic_retraining.py` routes here; historical native is explicit via
+`--profile archived-native`. Legacy/joint profiles remain opt-in. No ISC-CI
+training or behavioral stages are imported/called by the primary path.
+
+Direct imports of unmodified upstream models/data/analysis/utils, verified by
+immutable-release hashes. Original constructor/initialization/Adam.05/BCE loss/
+batch64/fixed30train method;64/16/128hidden sizes. No replacement network or
+gradient code. Original-human350objects/36tasks/2896outputs/7057rows use original
+numeric tasks and literal loader. No Qwen requirement for original reference.
+Existing frozen full-feature data adapter serves293-object/Qwen32+3auxiliary
+conditions with verified-only266-object size/category metadata and293known names.
+The approved parser correction remains explicit for new data only.
+
+User accepts released-code reference despite documented full-paper provenance
+limits. Primary feature training therefore checks its own source/checkpoint-
+bound core-RSA reference (existing.05tolerance), not stale practical/full-paper
+gates or repaired controls. It still rejects missing/mismatched data and requires
+`--allow-unreviewed` for Qwen annotations. Enabled12conditions/fourseeds;full
+V4ensembles remain deferred. No new labels generated.
+
+Actual archive cleanup: `archive_isc_history.py --apply` moved25historical
+artifact/report directories,about5.5GiB, into `archive/isc_history_20261122/`. Relative
+links at every old path preserve file lookup and recorded hashes. No tracked
+input matrices, upstream source, label bundle, original ISC-CI figures or clean-
+room evidence/environment moved. A319KBcompressed snapshot contains77pre-cleanup
+source/config/doc files plusSHAinventory. Frozen modules stay in place for
+historical root/hash compatibility and reused pure data helpers. New writes to
+archived output paths remain blocked. Per-file relocation manifest records
+every move/hash. New archive outputs/reports and localvenv remain gitignored;
+the source snapshot/index/relocation metadata are ordinary repository files.
+
+TDD RED: primary and archive test modules initially could not import missing
+implementations. Added direct-class/update parity, independent reference prep,
+resumability corruption checks, frozen cohorts and archive-link/conflict tests.
+A further REDtest caught `all --seed0`skipping reference evaluation; fixed before
+scientific preparation. GREEN:9newtests pass. Retained original historical
+training tests in `test_isc_training.py`; new tests live separately in
+`test_isc_primary_training.py`. Historical route tests now explicitly select
+archived-native. Archive protection correctly rejected historical tests trying
+to write at default archived directories; their fixtures now copy old settings
+to temporary new outputs, without modifying any frozen implementation.
+
+Fullsuite:321passed in35.66s. Original update parity and historical tests remain
+covered. Black checks and shell syntax checks pass. New dedicated `.venv`
+installed pinned dependencies; no global or frozen clean-room environment edits.
+
+Executed new primary CLI end-to-end:ten original-human seeds0-9 actually trained
+for30epochs,3330updates each. All ten match the corresponding previously
+verified native checkpoints bit-for-bit (maxparameterdifference0). New original
+Analysis2RSA10000draws:released.3766531449/.5240198419,fresh.3674819536/
+.5079639542,coregatepasses. This is not full-paper behavioral equivalence.
+No coordinate alignment/averaging; source similarity matrices are averaged.
+
+Prepared all12enabled matrices and annotation inventories:allcomplete,zero
+missinglabels. Trained adaptedhumanseed0:293objects,683outputs,35tasks,
+4197rows,1980updates,30epochs. Weights also match prior nativehumanseed0exactly.
+Truefinal BCE.000205186,positive recall.998874,maxerror.976370:fixedbudget,not
+an asserted convergence criterion. Reportcontains11models. Reinvoking the same
+humanseed command verified hashes and skipped fitting. Other47feature-space
+fits were not automatically launched;allmodel source/target/protocol hashes are
+recorded in the new `artifacts/isc_training_20261122_v1/` namespace.
+
+Reproduction from projectroot:
+
+```bash
+PY=ISC-CI_LLM_validation/.venv/bin/python
+"$PY" ISC-CI_LLM_validation/run_semantic_retraining.py --stage reference
+"$PY" ISC-CI_LLM_validation/run_semantic_retraining.py --stage train --allow-unreviewed
+"$PY" ISC-CI_LLM_validation/run_semantic_retraining.py --stage report
+```
+
+`run_native_isc.sh` still requests2CPUs/16GB/noGPU; now supportsSEED/OUTPUT_DIR
+and the primary stages. Original4x80GB V4judgment scripts unchanged. Next-step
+fullfeature training is explicit; no commit/push or cluster submission here.
+
+Final integrity:6,051archived files (5,916,150,333bytes),all25compatibility links,
+all77snapshot members and41frozen compatibility modules verified. All4,545older
+protected scientific files and58old native checkpoint files retain hashes.
+All11new model weight sets match verified native counterparts bit-for-bit;core
+gate and current input hashes pass. Label coverage12/12complete. Saved
+`environment_freeze.json`,`final_verification.json`,`output_manifest.json` in
+the new primary output. Shell syntax, Black and git diff whitespace checks pass.
+
+Readable final summary: `ISC_PAPER_REPLICATION.md` in this docs directory; it
+supplements the initial generated source-replay report with refined mapping,
+control-schedule and training-fit diagnostics. No claim that all experiments
+replicated. No commits/push or cluster jobs in this phase.
+
+## 2026-11-22: Completed Cohort Independent Recheck
+
+User requested an honest correctness recheck and inspection of the now-completed
+Qwen-labeled cohort. All 48 adapted fits (12 conditions, four seeds each) and ten
+original-human references are complete. Earlier 11-model progress notes above
+describe the prior snapshot, not the current cohort.
+
+Added a standalone read-only verifier, `summarize_isc_training.py`. It independently
+constructs every adapted object/task input and full masked target from frozen
+matrices, archived Qwen classifications and verified source auxiliary metadata.
+All 12 conditions agree exactly with the production adapter, including example
+order. A separate tensor forward recomputes losses, errors and semantic recall;
+all match saved metrics. All 58 checkpoint hashes, finite values, dimensions and
+saved hubs pass; state tensors also match the prior native fits bit-for-bit.
+This tests computational consistency, not independent human review of Qwen labels.
+
+TDD RED: the new test module initially failed because the summary implementation
+did not exist. GREEN: three tests cover independent target construction, exact
+forward parity and finite-pair geometry without missing-value imputation. Full
+updated suite: 324 passed in 34.43s. No training code/configuration, checkpoint,
+label, threshold or previous scientific artifact was changed in this recheck.
+
+New versioned report:
+`ISC-CI_LLM_validation/reports/isc_training_completed_20261122_v1/RESULTS.md`.
+Companions retain per-seed metrics, condition mean/SD/count, independent input
+audit, zero-feature object names, provenance and output hashes.
+
+Key findings: semantic positive training recall is 99.96% adapted human, 99.69%
+V2, 67.69-81.35% V3.1, 73.41-78.06% V3, 95.00% V4 locked, 99.97% V4 calibrated,
+99.54% V4 ensemble source-only and 99.94% random. These are in-sample measures,
+not human behavioral accuracy. V3/V3.1 have 13-65 objects with no retained semantic
+features; task-label completeness is not object-feature coverage. Their raw RDM
+correlations omit undefined zero-vector pairs, with counts recorded explicitly.
+
+Raw RDM recovery versus reduced Leuven is strongest for V2 (.821), then fixed-B
+V4 (.750/.762). Hub RDM recovery versus released ISC on 266 verified identities
+is weak throughout adapted conditions: V4 calibrated .151 +/- .056; V2 .048 +/-
+.165; adapted human -.093 +/- .025. Original full-human references yield .795
++/- .029. The reduced-human discrepancy prevents attributing this gap simply to
+LLM feature quality. Random's positive .096 hub correlation is not evidence of
+better human prediction. No hidden coordinates were aligned or averaged.
+
+Fixed 30 epochs give only 630-840 updates for V3/V3.1, versus 3,060 for V2 and
+3,330 for the original reference. The 825 auxiliary examples also form a larger
+share of small datasets. Along with task grouping, inventory, full-target parsing
+correction and partial metadata, these are candidate mechanisms, not isolated
+causal explanations. No new schedule or feature selection was fitted here.
+Full completed V4 ensembles remain deferred; the 2356-feature source-only model
+is not an inventory-matched comparison with the 175-feature fixed-B models.
+
+Honesty correction retained: our earlier claim that original notebook cell29
+omitted the 71-repeat noisy generator was false. It has been corrected in the
+clean-room audit. Original core RSA is close (.36748/.50796 versus released
+.37665/.52402), but this is not proof of complete paper behavioral replication.
+
+Reproduce the read-only summary in a new directory (existing reports refuse
+overwrite):
+
+```bash
+ISC-CI_LLM_validation/.venv/bin/python ISC-CI_LLM_validation/summarize_isc_training.py \
+  --output-dir ISC-CI_LLM_validation/reports/isc_training_completed_<new_version>
+```
+
+No new ISC-CI or human behavioral experiments, retraining, cluster submission,
+commit or push in this inspection.
+
 ## 2026-11-22: Stage 1 Dataset Confound and Correction Plan
 
 User correctly identified that adapted human 293x385 is a Stage 2 inventory, not
@@ -1091,3 +2607,2255 @@ After input review and passing smoke, generation:
 `sbatch --array=0-3%1 --export=ALL,COLLECTION_STAGE=generate run_stage1_collection.sh`.
 V2 submission, candidate classification, shard retries, CPUfinalization and
 download/archive verification commands are in `STAGE1_COLLECTION.md`.
+
+## 2026-11-23: Ported Luna API Collection and Executed Paid Smoke
+
+User requested porting API infrastructure from Desktop/abstract-task-feature-space
+to this repository to collect the same V2/V3 feature tasks without a GPU queue.
+Asked for a new project spending limit; user explicitly authorized **$25 total**,
+including smoke and retries. No old project's $50/$100/$200 authorizations were
+reused. Full Stage1 object/feature gates and V4 deferral remain unchanged.
+
+Added `leuven_expansion/luna_collection.py`, `hosted_support/`, hosted config,
+tests and `LUNA_COLLECTION.md`. Ported generic payload/response handling, literal
+credential loading, provider token counts and the transactional Journal from the
+source project, with source commit/file hashes in PORT_PROVENANCE.json. No source
+project files were changed, no .env/key copied, no runtime import from its path.
+Only the named credential was loaded in explicit live child processes, with no
+shell evaluation, key logging or key persistence. Raw HTTP response bodies retain
+scientific evidence; error bodies that might echo a credential are not logged.
+
+Official model/pricing pages checked2026-11-23:gpt-6-luna,Responses,structured
+outputs,lowreasoning;standardinput/output$.10/$.50permillion. Conservatively
+account allinputat$.125maxbasiccachewriterate,ignorecachediscounts;reasoning
+alreadyincludedinoutput. Dollarfigures are conservative accounted upper cost,
+not provider-invoice reconciliation. Service tier default, no tools/store/region.
+Actual requested/returned alias and provider IDs retained; no immutable weight
+snapshot claimed. Temperature/seed are not sent. Old Qwen seeds are bookkeeping,
+not a claim of paired RNG parity. Output envelope700forgeneration/judging,
+2048forclassification is documented as a hosted condition change.
+
+The new namespace is`artifacts/isc_stage1_luna_collection_20261123_v1/`; all
+hosted versions in this checkout share`artifacts/isc_stage1_luna_budget/` and
+the immutable25cap. Budget reservations are transactional before paid dispatch.
+Transport has no hidden SDK retry/cache. Exact logical-call replay is free;
+independent repetitions and identical adjudicator slots remain distinct calls.
+Unknown outcomes/usage retain reservations and globally halt rather than retry.
+Known invalid JSON/schema can retry once with a separate recorded attempt.
+Saved receipt/settlement crashes can be reconciled locally without network calls.
+Smoke/production IDs are explicitly separate. Stage1collection source unchanged.
+
+Reused original prompts/validators/V2 resolver and preserved all350objects and
+2541originalfeaturetasks. Production blocked on26identityreviews;V2additionally
+needsall2541verifieddescriptions and fullbudget authorization. Its configured
+first-pass maximum-output envelope alone is$933.8175,so fullV2cannotbe promised
+under25; this is not an estimate of actual expenditure. Fullgeneration's output
+envelope is14.70beforeinput/retries/classification; cap may stop incomplete runs.
+Raw source-only zero means unmentioned, not an adjudicatednegative. Finalizers
+requirefullcoverage, preserve singletonfeatures and emit six350-row raw count/
+source-only matrices; semantic consolidation/review remains separate. No training
+is authorized by collection/finalization or the reconstructed33tasktaxonomy.
+
+TDD RED:missingmodule; later tests identified missing fullV2budget blocking,
+smoke/production scope collision and unhandled postreceipt settlement crash.
+Fixed before live execution. GREEN:15newtests passed in5.06s; combined old/new
+collection32passed in7.45s. Tests cover budget/reservations, distinct paid sample
+slots,unknown/no-usage/model mismatch holds, bounded invalid retries, literal
+secrets handling, smoke isolation/replay, receipt recovery, and full350-object
+rare-feature retention using42000synthetic finalized units, not paid generation.
+
+Actual live operations, explicitly under25authorization:
+- Read-only Models GET confirmed exactgpt-6-luna availability.
+- Isolated smoke completed18responses(3objects x6promptconditions),6V2cells,
+  and2tasklabels, across40paidcalls including a3-adjudicatorpanel.
+- Conservatively accounted$0.004283;remaining$24.995717;0unknownreservations.
+- A second invocation skipped all25units,kept40calls,andcostdidnotincrease.
+- Tasklabels:wings->Outsidepart6; cookedinpot->Associatedobject32. Examples:
+  bee/buzzes-wings-honey-sting,monkey/tail-climbing,apple/crunchy-sweet-fruit.
+  This is transport/schema confirmation,not human annotation/behavioral validity.
+
+Evidence:SMOKE_RESULTS.md,smoke_preview.csv,smoke_result.json,identity.json,
+rawreceipts,per-stageSQLite and sharedbudgetledger. No production API run,
+model training,behavioral experiment,cluster submission,commit or push occurred.
+
+Regression:239root tests passed;1unchanged pre-existing V4launcher assertion
+expectsarray%4whileHEADhasnocap. SeparateISCvalidation324passed in30.20s.
+Black/gitdiffchecks pass.185previousscientific/source/checkpoint hashes and
+8priorreportoutputs unchanged; all6ported source infrastructure files retain
+their original hashes in the other repository. No credentials are in new files.
+
+Reproduction (explicit live flag/key loading; offline stages do not call APIs):
+
+```bash
+python -m leuven_expansion.luna_collection --stage prepare
+python -m leuven_expansion.luna_collection --stage plan --task generate
+python -m leuven_expansion.luna_collection --stage smoke --live \
+  --env-file /path/to/abstract-task-feature-space/.env
+python -m leuven_expansion.luna_collection --stage status
+```
+
+Do not delete/copy-reset the shared budget ledger to resume on another host.
+See LUNA_COLLECTION.md for finalizers, recovery/export and all limitations.
+
+## 2026-11-23: Fully Automated Luna Collection and Total-$50 Amendment
+
+New user authorization supersedes the v1 scientific review gates and raises the
+project **total** cap from25to50, including every prior charge. No paid production,
+new feature labels, model training or human behavioral experiments were executed
+in this implementation turn. Existing Qwen conditions and previous results stay
+unchanged; full V4 ensembles remain outside this collection.
+
+First completed the source/identity audit in AUTOMATED_OBJECT_SCOPE_AUDIT.md.
+The26reviewflags belong to the350-to-293crosswalk, not missing original objects.
+V3/V3.1freegeneration requires no such mapping. New canonical records copy only
+originalID/index/name/category/size for all350rows; no identity_reviewed field or
+manual manifest is consulted. A metadata-only automated resolver retains original
+IDs/names plus inferred meaning/confidence/evidence/alternatives/uncertainty.
+Category/interpretation clarifications are separately recorded for ambiguous
+trials. Literal names are never silently replaced, including weapon-category bowl.
+Known-invalid resolver output falls back to uncertain source metadata. No human
+feature values, applicability memberships or behavioral outcomes enter resolution.
+
+Implemented leuven_expansion/luna_automated.py and luna_automated_training.py,
+new automated prompts/config, and luna_dictionary_audit.py. Reuses original six
+generation prompts,20responses/object, original validators/materializer, R2JSON
+classification contract, source-grounded33-class collection taxonomy and existing
+transactional/API infrastructure. Luna settings remain unchanged from hostedv1;
+temperature/seedunsupported, storedseeds bookkeepingonly; no pairedQwenRNG or
+immutableweights claim. Optional disambiguation context changes are disclosed.
+
+One production command resolves350objects, generates42000responses, classifies
+all unique exact-phrase candidates, automatically adjudicates uncertain/out-of-
+inventory labels, runsQC and publishes six validated source-only matrices. No
+cutoff, embeddingmerge or manualconsolidation is applied. Initial/adjudicated
+labels, disagreements, both explanations, provisional/out-of-inventory status
+and failed-adjudication provenance survive. They remain automated, never human-
+validated. A failed adjudication retains the provisional initial label rather
+than inventing a new one or requiring review.
+
+QC independently checks saved raw responses against every binary/count matrix
+cell, all350IDs/order, all2100object/conditiongroups x20unique responses, feature
+IDs/catalog, classification records, stageprotocols, completedDBhashes and exported
+filehashes. Missing responses do not become zeros. An unmentionedfeature in a
+complete source-only matrix is not an adjudicatednegative. Uncertainty is reported,
+not a manual gate. Structural incompleteness still prevents training. Semantic
+contradictions are not verified or silently repaired by this lexical QC.
+
+Explicit train command checks the complete handoff and directly calls hash-pinned
+original ISCModel.train:350inputs,33semantic+3auxiliarytasks,355auxiliaryoutputs,
+biasedsigmoid64/16/128,Adam.05,meanBCEWithLogits,batch64,30epochs,seeds0..3.
+Uses the previously approved full-feature target adapter on positive object-task
+pairs, not the original terminal-ID parsing bug; this distinction is explicit.
+All1050original auxiliary patterns were compared directly against original
+data.load_leuven and match, including insects->other. Originaltrainer/source
+is unchanged; checkpoints/hubs are only created by an explicit later command.
+
+Budget amendment20261123_user_total50 executed locally in-place, exclusive
+transaction, append-only authorizationevent. Existing40jobs,rawresponses and
+$0.004283 conservative settledspend preserved;zeroreserved;remaining49.995717.
+Orderedbefore/afterjobhash identical:
+30cb9249b9f547fb06548435e1f7aeb2324a0ac4d74d037bc4910b702f4d8c02.
+Exactlyoneamendmentevent. Pre-amendmentSQLitebackupSHA:
+54dc8b6b21c30630c4215e2383ee7ec631e1bc43a7a633a721fe35a1679fe1cf.
+Old25policy/smokedata not overwritten. Archived v1source before sharedcode edits:
+artifacts/isc_stage1_luna_collection_20261123_v1/source_snapshot_before_automation.tar.gz
+SHA4df7eec56aeb41f55453c118453a70480f68ad05d78d713e3d3b601d28ef1f6f.
+
+Forecastcostadditional6.5673125USD(expected),834.0192USD(strictworst);expected
+cumulative6.5715955includingprior. Componentbreakdowns in cost_forecast.json and
+LUNA_AUTOMATED.md. Expected assumes30000unique features,20%adjudication,2%retry
+allowance, using only18generationobservations and1two-featureclassificationbatch.
+Resolvercostassumed. Notaguarantee. Worst420000uniquefeatures,alladjudicated,
+max16000input/maxoutput/twoattempts. Worstisnotfunded;preflightreports that
+without reducing scientificsettings. Transactionalreserves stillhard-stop at50.
+Inputaccounted.125/M,output.50/M, cacheignored, reasoningnotdoublecounted.
+
+Resumption reuses completedlogicalunits and already-paidinvalidreceipts; atmost
+twoknown-responseattempts. Unknownprovideroutcomes retainliabilityandhaltwithout
+resending. SharedHALT is now a preflight blocker. Financial/provider evidence may
+be needed after unknowncharges: not a scientificannotationgate, and not safely
+bypassable merely to promise unattended progress. Oneledgerhost only.
+
+V2offlineaudit inspected seven releasefiles, CSVheaders,6021numericEXrows and
+36numericpicklearrays. Recovered2541numericIDs/tasks butzeroexplicitdescriptions.
+Newscanner records explicitID/textCSVcandidates/conflicts if supplied; noordinal
+join to1995downstreamdescriptions or guessedfeaturedictionary. FullV2disabled;
+zeroV2judgmentsdispatched. MissingV2dictionarydoesnotblockV3/V3.1.
+
+TDD RED evidence: missingamendment/automation/training/dictionarymodules; full
+synthetic42000-response test initially accepted a wrong self-hashed matrix;
+adjudicatedlabel initiallyretainedinitialexplanation; preflightinitiallyignored
+sharedHALTfile. GREEN fixes independentraw-to-matrixvalidation, selectedexplanation
+withbothprovenancefields, and financialhaltchecks. Budgettests protectpriorpaid
+andunknownrecords, backup/idempotency and authoritativecapafterreopen. Automated
+bounded-retry/resume test confirms completedunitsmake no additional worker calls.
+
+Verification so far:51focusedtests passed in84.15s,324ISCtests passed in32.67s;
+the subsequently added original-auxiliary parity test is included in a separate
+four-training-test pass(5.50s). Fullrootregression258passed,1pre-existing V4launcher
+failure(88.62s): expectsarray0-31%4whereHEADhas0-31. Unrelatedscriptleftunchanged.
+Finalfocusedre-run and formatting evidence appended below after completion.
+All185previous scientific/source/checkpoint hashes and8historicalreporthashes
+unchanged; all6portedsource files in AbstractTaskFeatureSpace unchanged. Ledger
+still40jobs,exactoriginaljobhash; no new paidcall. No credentials copied/logged.
+
+Reproduction/offline checks (the actual revisedpreflight passes,ready=true,
+no human-review blocker,full350objects/42000responses,cap50andpriorcharges):
+
+```bash
+python -m leuven_expansion.luna_automated --stage prepare
+python -m leuven_expansion.luna_automated --stage amend-budget
+python -m leuven_expansion.luna_automated --stage preflight
+python -m leuven_expansion.luna_automated --stage audit-v2
+```
+
+Production command, provided but **not executed**:
+
+```bash
+python -m leuven_expansion.luna_automated --stage run --live \
+  --env-file /path/to/abstract-task-feature-space/.env
+python -m leuven_expansion.luna_automated --stage train
+```
+
+Collection/resume needs no review. Training stays explicit and refuses incomplete
+data; it makes no APIcalls. SeeLUNA_AUTOMATED.md for scope,limitations,budgetproof
+andallcommands. Newnamespace:artifacts/isc_stage1_luna_automated_20261123_v2.
+
+Final GREEN: **53 focused tests passed in88.77s**, including the new shared-HALT
+preflight test and all1050original-auxiliary pattern comparisons. Blackcheck:
+9new/changedPythonfiles unchanged;gitdiff--check clean. Revisedpreflight also
+passes using the default `python` interpreter directly, with no paidcalls.
+Source/ledgerpreservation rechecked:185scientificfiles,8priorreportoutputs and
+6portedupstreamfiles unchanged;40ledgerjobs and1authorizedamendment.
+
+Exact focused offline test command used (PYTHONPATH supplies this checkout's
+existing scientific dependency environment; no dependency installation or API):
+
+```bash
+env PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-auto-pycache \
+  PYTHONPATH=ISC-CI_LLM_validation:ISC-CI_LLM_validation/.venv/lib/python3.11/site-packages:/private/tmp/iscci-paper-deps:/private/tmp/iscci-original-rsa-deps \
+  MPLCONFIGDIR=/private/tmp/iscci-primary-mpl \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  python -m pytest -q tests/test_luna_automated.py \
+    tests/test_luna_automated_training.py tests/test_luna_dictionary_audit.py \
+    tests/test_luna_budget_amendment.py tests/test_luna_collection.py \
+    tests/test_stage1_collection.py
+```
+
+The same environment with `python -m pytest -q ISC-CI_LLM_validation/tests`
+produced324passes. Fullroot`python -m pytest -q tests` produced258passes plus
+the alreadydocumented unrelated V4arrayassertion before the final two added
+safety/parity tests; both additions pass in the final focused53-test run.
+
+## 2026-11-23: Missing jsonschema in the Launch Environment
+
+User reported `ModuleNotFoundError: No module named 'jsonschema'`. The validator
+is imported by generate_features at module startup, before any API calls. The
+reported startup failure therefore incurs no paid calls. The launch interpreter
+may differ from the environment used for the prior offline checks.
+
+Documented same-interpreter installation/verification in LUNA_AUTOMATED.md:
+`python -m pip install jsonschema`, then print `sys.executable` and
+`jsonschema.__file__`, then rerun preflight and the unchanged production command.
+No scientific code, frozen protocol, results, budget or ledger changed. Avoided
+adding a startup-code fix that would unnecessarily invalidate resumable protocols.
+
+## 2026-11-23: Complete Root Virtual Environment and Requirements
+
+User requested installation rather than repairing missing dependencies one at a
+time. Audited the root `.venv`: Python 3.14, jsonschema and its dependencies only;
+`import pandas` failed (RED). The separate historical validation environment uses
+Python 3.11 and the existing ISC stack is pinned for that environment.
+
+Preserved the old root environment at `.venv-python314-backup-20261123/` (ignored
+by Git) and created a fresh root `.venv` with Python 3.11.8. Did not modify
+`ISC-CI_LLM_validation/.venv` or change any scientific/source/protocol files.
+Added `requirements.txt` -> `requirements-luna.txt`, which reuses all original
+`ISC-CI_LLM_validation/requirements-isc.txt` pins and adds jsonschema==4.26.0.
+The complete classifier import graph reaches torch through shared validation
+helpers, so a pandas/jsonschema-only environment is insufficient.
+
+Installed packages into the root environment using its own Python/pip; downloads
+required network access but made no model API calls. Scientific versions remain
+torch2.8.0,numpy2.2.6,pandas2.3.2,scipy1.16.1,scikit-learn1.7.1,numba0.62.1,
+llvmlite0.45.1,plotly5.24.1,pytest8.4.1. JSONschema4.26.0 matches the old root
+environment's validator version. Updated the runbook with full environment setup.
+
+GREEN, from root `.venv` with PYTHONPATH/PYTHONHOME explicitly removed:
+- All nine primary runtime packages import successfully from the new environment.
+- `.venv/bin/python -m pip check`: no broken requirements.
+- Luna preflight: ready=true, no blockers, cap50,40priorcalls,settled0.004283,
+  remaining49.995717; no new paidcall and no model training.
+- Focused collection/classification/budget/training-adapter suite: **53passed in
+  83.92s**. No third-party packages were borrowed through PYTHONPATH or `/tmp`.
+- `git diff --check`: clean.
+
+Reproduction:
+
+```bash
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip check
+.venv/bin/python -m leuven_expansion.luna_automated --stage preflight
+env -u PYTHONPATH -u PYTHONHOME \
+  PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-venv-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_automated.py \
+    tests/test_luna_automated_training.py tests/test_luna_dictionary_audit.py \
+    tests/test_luna_budget_amendment.py tests/test_luna_collection.py \
+    tests/test_stage1_collection.py
+```
+
+Activate with `source .venv/bin/activate`, or use `.venv/bin/python` explicitly
+for collection. Existing collection code/configs/settings/hashes remain unchanged,
+so this dependency-only repair does not invalidate saved collection protocols.
+
+## 2026-11-23: Runtime-Only Luna Throughput and Safe Resume
+
+User authorized a throughput upgrade after read-only inspection of their running
+production job. The agent did not stop/restart that job or issue paid model calls.
+At the timing snapshot,4067/42000generationresponses were stored. Recent250paid
+receipts covered150providercreationseconds(1.66responses/s),meanserverprocessing
+1.865s,allfinish_reasonstop,noerrorsinthatsample. Those250requests represented
+only14distinct token-count payloads. Fourworkers limit concurrent latency hiding;
+the existing per-call HostedClient construction also discarded its count cache.
+Estimated remaininggeneration6.35h atobservedrate vs2.63h at4/s; this excludes
+classification/QC and is a target, not a measured speedup or completion promise.
+
+Implemented **new** leuven_expansion/luna_throughput.py without changing any
+frozen module, config, prompt, model/training code or saved scientific artifact.
+This process-local adapter forwards16workers to the original stage runner and
+shares provider token counts keyed by exactpayload+settings. Concurrent misses
+are coalesced; returned counts are defensivecopies; failures are not retained;
+completed entries are evicted at8192target. Generation/classification responses
+are NEVER cached. Independent samples retain distinct originalscope/unit/slot
+IDs, requestpayloads and modelcalls. Original4requests/sadmissionpacing, budgets,
+retries, usagechecks, actualpaidreceiptaccounting, and scientificsettings stay intact.
+The on-disk config deliberately still hasworkers4; actual override16 is recorded
+separately in append-only runtime_sessions started/finished records with wrapper
+SHA, originalprotocolhashes, rate/worker settings, cachecounts and exitstatus.
+No silent scientific-protocol migration or new output/ledger is required.
+
+Newlauncher verifies every saved stage protocol exactly, checks active stage
+locks, and locks its own runtime controller. It forwards to originalmain rather
+than duplicating generation/classification/financial logic. Original shared
+objects are restored on context exit within this process. Existing unknown/sent
+provider liabilities or financialholds are not cleared or automaticallyretried.
+Budgetstays50total, not50additional. Source/condition changes still require a
+new scientific version; scheduling-only runtime metadata do not alter unit IDs.
+
+Read-only actual-run protocol verification succeeded for:
+- generate:ddbb7087ffbc87b400d2b43789799d7277865508f76cef7d43eb7129c6b11575
+- resolve:81fb21fe20f84afea0b3d3bf79cb853267b00b79adaf55ddbb5301a94b377f93
+
+Stop audit: the current original ThreadPoolExecutor context calls shutdown with
+wait=True. A **single Ctrl+C followed by waiting for shell exit** drains submitted
+workers. Their paidreceiptssettle even if interruptedmain does not write every
+unit row. Resume skips completeunits and replays paidcomplete orphanreceipts
+without HTTP or extra charge. Do not forcekill/repeatedlyinterrupt/start a second
+process during shutdown. If a real timeout/crash leaves an unknownoutcome, the
+existing financialhold remains mandatory rather than risking duplicate charges.
+
+The newlauncher catchesSIGINT/SIGTERM cooperatively, sets a stop flag, stops
+admitting units, joins submitted work and returns130. Stopping admission raises
+a dedicated BaseException rather than returning a truncated generator that could
+be mistaken for a complete stage. Receipts can still be ahead of unit rows;
+the original at-most-once replay logic handles that tail on resume. A stopped
+partial stream never becomes an ostensibly complete training matrix.
+
+TDD RED: new throughput tests failed import before the module existed. GREEN:
+initial10tests passed in2.00s. Added active-stage-lock, CLI-stop/audit and cache-
+eviction coverage. Finalcombined **66passed in81.71s**, comprising13newtests plus
+53existingLuna/collection/trainingadapter tests. Includes20independent generation
+dispatches sharing1providercount; paidnative-to-fast receiptparity; graceful
+drain followed by10totalunits/10totalpaidcalls (no duplicatecharges); unchanged
+protocol/config; distinct model/payload cachekeys; unknownholds; capenforcement;
+signal restoration and append-only runtimeprovenance. All transports are fakes.
+No paid speed benchmark, threshold change, retraining or label generation by
+the agent. User's already-running process continued independently.
+
+Runbook LUNA_AUTOMATED.md updated. Helpworks; Blackformatted newmodule/tests;
+gitdiff--check clean. Never rerun preflight/resume concurrently with the livejob:
+the newlauncher intentionally rejects an active stage lock.
+
+Offline reproduction:
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-throughput-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_throughput.py \
+    tests/test_luna_automated.py tests/test_luna_automated_training.py \
+    tests/test_luna_dictionary_audit.py tests/test_luna_budget_amendment.py \
+    tests/test_luna_collection.py tests/test_stage1_collection.py
+```
+After stopping the current process **once and waiting for its full exit**:
+
+```bash
+.venv/bin/python -m leuven_expansion.luna_throughput --stage preflight --workers 16
+.venv/bin/python -m leuven_expansion.luna_throughput --stage run --workers 16 --live \
+  --env-file /path/to/abstract-task-feature-space/.env
+```
+
+Use the same outputdirectory/ledger/credentials as the existing job. No setup,
+budgetreset, artifactdeletion, scientificapproval, or newoutputversion is needed.
+
+Final preservation verification: all185protectedscientific/source/checkpoint
+hashes and8historicalreporthashes unchanged. Both live resolve/generate protocol
+hashes still match. Blackcheck leaves both newPythonfiles unchanged; diffcheck
+clean. No financial ledger edits or paid calls were performed by the agent.
+
+## 2026-11-23: Diagnosed One Timeout and Authorized Conservative Replacement
+
+User reported RunHalted after generateprogress15200. Read-only inspection found
+exactly one unknown call, not quota exhaustion or a parsing failure:
+requestd11418d92e727711489678f01e83226524ddb57fbb3cf739f7afdb72384d7190,
+automated:generate:ISC0123:v3.1:A:10:attempt0 (bat), TimeoutError with no returned
+responseID/body/usage. Inputbound574/outputbound700; originalmaximumpossible
+charge0.00042175. The generic "no requests sent" message describes later work
+blocked by the halt, not loss of the preceding paid responses.
+
+ActualunitDBcontained15227done rows. Ledgercontained15242completedgeneration
+receipts, including15valid successful responses not yet inserted as unit rows
+during shutdown. These15replay locally at no charge. Stopped ledger15633jobs:
+15632complete,1unknown;settled1.48082175,reserved0.00042175,remaining48.5187565,
+cap50. Originalscript/drain did not lose paidresponseevidence. The fast run's
+cache recorded10528hits/556misses, consistent with removing redundant counts.
+
+Asked explicitly whether to retain the whole possible charge and allow one labeled
+replacement, disclosing that both calls could be charged if the first completed
+remotely. User answered **"Keep the reservation and allow a labeled replacement
+(recommended)"**. This authorizes the specific timeout, not release of its charge,
+an increase in budget, a silent original-ID retry, or unlimited further attempts.
+
+Implemented leuven_expansion/luna_timeout_recovery.py and updated only the
+operational luna_throughput.py adapter (runtimeversion2). Frozen scientific
+modules/configs/prompts and savedunit/receipt data remain unchanged. Recovery
+validates idlelocks, exactsourceprotocols, originalsavedreceipt/outputscope,
+unknownTimeoutError with no usage, originalattempt0, and no other unresolved or
+fatal calls. Creates a ledgerbackup, then an exclusivetransaction changes only
+the originaljob's state to **abandoned_reserved**, with coststillNULL and full
+bound retained. Appends timeout_recoveries authorization/event with hashes.
+All otherjobrows, targetrequest/response/bound/cost, capandpriorcharges preserved.
+Archives only the matching HALT after validation. Failedtransactions roll back.
+
+The updated runtime routes the authorized unit into **attempt1**, its last
+existing retry slot, using the identical completeAPIpayload. It never sends the
+originalIDagain. Both bounded worker-loop attempts map to thatsamepaidreplacement
+receipt, so a knowninvalid replacement cannot generate an attempt2. A replacement
+timeout leaves its own liability held and stops again; no thirdattempt is allowed.
+Replacementunitmetadata includes timeout_replacement_of_request_id,
+replacement_request_id, original_charge_status, original_reserved_usd. Original
+and replacement IDs are joined by the persisted authorization event. Neither
+unknown content nor missingresponses are invented or converted into zero targets.
+
+TDD RED: missingrecoverymodule; initially missing payload-parity enforcement;
+initially missing route-record-to-originalpayload consistency guard. GREEN:
+**77targetedtests passed in91.44s**, after76passed in96.91s before the final
+consistencytest. Includes originalchargepreservation/cap, backup/idempotency,
+onepaidreplacementthenfreereplay, scientificpayloadparity, unrelatedholdrefusal,
+third-attemptprevention, transactionrollback, and preservedbudgetblocking. All
+transports are fake; no paidreplacement or productionrestart was run by the agent.
+Blackcheck3files unchanged; gitdiff--check clean.
+
+Applied the **local, non-provider** recovery after tests passed:
+
+```bash
+.venv/bin/python -m leuven_expansion.luna_timeout_recovery \
+  --request-id d11418d92e727711489678f01e83226524ddb57fbb3cf739f7afdb72384d7190 \
+  --authorize-replacement
+.venv/bin/python -m leuven_expansion.luna_throughput --stage preflight --workers 16
+```
+
+Actualpreflightnowpasses:readytrue,noblockers;cap50,njobs15633,settled1.48082175,
+reserved0.00042175,remaining48.5187565;states15632complete+1abandoned_reserved.
+Only matchingHALTarchived, not deletedwithout evidence. Newrequestnotdispatched.
+Originalunknownproviderbilling remains **unknown**, not magically reconciled.
+
+Recovery event/backup/HALTarchive live under
+artifacts/isc_stage1_luna_budget/timeout_recoveries/d11418d92e727711489678f01e83226524ddb57fbb3cf739f7afdb72384d7190/.
+LedgerbackupSHA:bada79ce5d2e7f6dbf8f2b8af2a7c793ffbe8c852ced1defe92f41a34a4c1e8b.
+All-jobrowsbeforeSHA:d7cd8988db403ebdd40eb91b737c7825ef88ca19ea87dbb2b98979e2407bc306.
+AfterSHA:6b7605a0368f862f4eb96b59efcc219983b6430aa51982f66e204c5c37f59dec.
+Otherjobrows unchangedSHA:c064046506480586826ab24a193d0dbae446d7b2afeb95f8c0a0592e469b5a1f.
+ReplacementlocalrequestID:3be9bfa10428f122101bc515090a81191abb87c1e11db88cc5dc194e0eee4628.
+
+Resume the same throughputproductioncommand/output/ledger. It skips15227saved
+unitrows, replays15valid paidtailreceipts, and collects the authorized replacement
+plus remaining work. Do not use the legacy runner to dispatch this exception or
+manually clear future HALT/unknown records. Runbook updated with full policy and
+reproduction; no newscientificexperiment, featurejudgment or modeltraining here.
+
+Offline regression command:
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-recovery-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_timeout_recovery.py \
+    tests/test_luna_throughput.py tests/test_luna_automated.py \
+    tests/test_luna_automated_training.py tests/test_luna_dictionary_audit.py \
+    tests/test_luna_budget_amendment.py tests/test_luna_collection.py \
+    tests/test_stage1_collection.py
+```
+
+## 2026-11-23: Automatic Bounded Timeout Recovery Across All Collection Stages
+
+User reported another RunHalted after completed4900/skipped0. This counter was
+**classify_initial batches**, not regeneratedobjectresponses. All42000generation
+units were complete, with350resolvedobjects and finalizedsixsource-onlymatrices.
+ActualclassificationDBhad4923donebatches;15additionalpaidcompletedbatches were
+savedoutsideunitrows duringdrain and were validatedoffline for freereplay.
+
+Rootcause: TimeoutError on initialclassificationbatch
+automated:classify_initial:d93dca5f08292587bef06c6680afc4e5d3f3d38608eaa242ad0f1c18197c648c:attempt0.
+Localrequest9a827094b75854c39ff1cf349f38f3c060d3f9f1b1c9ac64335bab2aa7bd18dc;
+no returnedresponseID/body/usage; fullpossiblecharge0.00147775reserved. Not quota
+exhaustion or a change to the data. Stoppedledger47331jobs,settled8.422746625,
+reserved0.0018995 (including the priorgenerationhold),remaining41.575353875,cap50.
+
+Asked whether to extend reserve-and-replace to allstages, explicitly disclosing
+possiblepaymentforbothcalls and unchanged50cap. User answered **"Apply bounded
+recovery automatically across stages (recommended)"**. This is operational
+authorization, not scientificannotation or permission to change features/settings.
+
+Added leuven_expansion/luna_automatic_recovery.py and immutable scope-specific
+policy. Updated throughputadapter to runtimeversion3. The originalmanualrecovery
+module and allfrozen scientificmodules/configs remain unchanged. Policy covers
+resolve/generate/classify_initial/adjudicate, only unknown first-attemptTimeoutError
+with noresponse/usage and matching savedreceipt. Retains every original bound with
+costNULL, authorizes atmostone identical-payloadreplacement in existingattempt1,
+neverattempt2, keepscap50. Non-timeoutfatalcalls, sent/overrun states, source/scope
+mismatches and second-attempttimeouts stillblock. Limit32pipelineattempts per
+invocation prevents endless controllercycling without changing per-unit settings.
+
+Simultaneouseligibleunknowns are quarantined in **one exclusive transaction with
+one sharedbackup**; allotherjobrows/request/response/costfields checkedunchanged.
+Anyvalidationfailure rollsbackall targetstates and leavesHALTintact. Recovery
+records reuse the persistedrouting schema, carrying stage/policy/sourcehashes and
+original/replacementIDs. A postcommit/prearchive interruption can finish locally
+only against the exactposttransactionjobhash and policy. No providercalls for
+policyinstallation/accountingrepair; no uncertaincharge released.
+
+The throughputlauncher reads the approved policy beforepaidrun, recovers eligible
+pendingtimeouts, clears only its in-processroutecache, and calls the unchanged
+pipeline/checkpointloader again. On a latereligiblehalt it drains submittedcalls
+and repeats automatically, with savedunitrows and paidtailreceipts reused. Old
+innerRunHalteddiagnostics can print before automatic_timeout_recoveries records;
+the outercontroller now resumes only under this explicitpolicy. Known scientific
+errors without an eligible timeout do not trigger another paidpipelineattempt.
+
+TDD RED:10newtests initiallyfailedmissingpolicyAPIs; an addedtamperedapprovaltest
+initiallyfailedbecause missingrecord was not rejected. GREEN: **91targetedtests
+passed in86.77s**, includingall77priorcases plus14newcases. Coversallfourstages,
+sharedbatchbackup, batchrollback, interruptedarchivecompletion, scopedimmutable
+policy, requiredapproval, sent/non-timeoutrefusal, in-processautomaticrestart,
+routecacherefresh, and replacementtimeoutrefusingathirdattempt. Alltransportsfake.
+Blackcheck3files unchanged; gitdiff--check clean. No paidproductionrestart,
+classificationreplacement, newlabels or modeltraining executed by the agent.
+
+Aftertests, executedthelocal authorizedpolicyinstallation/currentrecovery:
+
+```bash
+.venv/bin/python -m leuven_expansion.luna_automatic_recovery \
+  --enable-automatic --recover-pending
+.venv/bin/python -m leuven_expansion.luna_throughput --stage preflight --workers 16
+```
+
+Actualpreflightpasses:readytrue,noblockers;47331jobsunchanged,47329complete+
+2abandoned_reserved;settled8.422746625,reserved0.0018995,remaining41.575353875,cap50.
+Onlythecurrentclassificationrowstatechanged; everyothercolumn/row preserved.
+Replacementrequestnotdispatched. Originaltimeoutbilling remainsunknown,fullyheld.
+
+Policy:artifacts/isc_stage1_luna_budget/timeout_recovery_policies/0231d9564032851a5aaa1af7221822baa63560de83083eb9cd01c83f1c98973a.json.
+ClassificationreplacementID:e504aa5e466a5670131f91ed0db82562682eca2a52fb9e03d2b7e32ad60096c9.
+SharedbackupSHA:2b503dd4c6b8bb5d509155a636bdf215061c3d7dcf96336bd6bab85ae2701c0a.
+Beforejobhash:cbea3ff4e630f038b69aea5b9b016c0a13617c9b29e2dec942ad3ea4a22a718c.
+Afterjobhash:8d4c0d8175e7c3314d47727a9f79c1042989ce03d361a279bd38ee199df724cb.
+Otherjobhash:2838a3907c9188ca74e125b1a347708a7a8b75e696a8cfde4de0d5bf0519c92a.
+
+Offline actualpayload reconstruction confirmed replacementclassificationprompt,
+taxonomy/features/schema/model/outputlimit match the originaltimed-outAPIpayload
+exactly. Validatedall15savedpaidtailbatches through the unchangedclassifierparser
+using replay-onlyclients. Allthreeexistingresolve/generate/classify_initial
+scientificprotocols stillmatch. No API calls were made for these checks.
+
+Runbook LUNA_AUTOMATED.md updated. Resume **the same** throughputproductioncommand;
+it skipsfinishedgeneration and resumesclassification. Futureeligibletimeouts no
+longer need per-incidentapproval. Unqualifiedfailures and exhaustedbudget still
+stop without inventingmissingvalues, changingthresholds or silentlyrebilling IDs.
+
+Offline regression:
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-auto-recovery-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_auto_timeout_policy.py \
+    tests/test_luna_timeout_recovery.py tests/test_luna_throughput.py \
+    tests/test_luna_automated.py tests/test_luna_automated_training.py \
+    tests/test_luna_dictionary_audit.py tests/test_luna_budget_amendment.py \
+    tests/test_luna_collection.py tests/test_stage1_collection.py
+```
+
+## 2026-11-24: Exhausted Classification and Approved Singleton Fallback
+
+User reported classificationprogress12899with1failedunit, followed by16timeouts
+and refusal to exceedattempt1. Read-only diagnosis: all42000generationresponses
+remaincomplete;12960classificationbatchesdone and1errorunit. The16unknowncalls
+were15attempt0timeouts plus1attempt1timeout. The latter's attempt0 response
+contained8labels but only5distinctIDs and was rejected correctly. Anotherbatch
+returned8labels with4distinctIDs, then8labels with1distinctID. The raw outputs
+could not be safely remapped to features by position/explanation. First-timeout
+policy correctly refused to silently issue a thirdordinarybatchattempt.
+
+Theblockedbatchkeywas
+0d8e3bf7c13cb2a0f0c88b0c0318f2d73c62ee920cb467d12a3bb6920402f4a4,
+withattempt1request3bcccd3286b1d5381071b4196bfc81426f7daa475e3b0226621f7957e7624c57.
+Thetwice-invalidbatchkeywas
+a9fd498b99b6eb1f699436d815828f9f96791b9c8af1151de6b6579d469890f4.
+Beforeaction:55378ledgerjobs,55360complete,2priorabandonedreserved,16unknown;
+settled15.5169595,reserved0.02553025,remaining34.45751025,cap50.
+
+Asked explicitly to permit a bounded single-feature fallback for exhausted
+classification batches, preserving text/taxonomy/model and allcharges under50,
+rather than guessing how duplicatedIDs map to labels. User answered **"Allow
+bounded single-feature fallback (recommended)"**. This authorizes16singletoncalls
+for the two current8-featurebatches, plus the same bounded rule for future
+exhausted classification batches, not unlimited retry or relabelingvalidresults.
+
+Added luna_classification_fallback.py with immutable scopedpolicy; updated only
+operational automaticrecovery/throughputmodules(runtimeversion4). Original
+scientificconfig, prompts, parser, taxonomy and ISCtraining code unchanged.
+Fallback verifies both ordinaryslots exist and no validbatchresponse is usable,
+including matching savedreceipts/features. It invokes the original classifier
+or adjudicator with one feature (and its own initiallabel foradjudication),
+retaining featuretext/model/taxonomy/tokenenvelope. SingleIDschema avoids the
+observed8-wayIDcopyingambiguity. Batchcontext **does change**, explicitly marked
+singleton_fallback/batch_context_changed; this is not identical-batchparity or
+humanannotation. Labels and uncertainty are from fresh validatedmodelresponses.
+
+Each feature has one deterministic singleton:<stage>:<batch>:<feature>:once
+namespace. Completedcalls replay for free across partialfailures/restarts.
+Originalboundedwrapperretries cannot buy another singleton. A failedsingleton
+stops rather than receiving another paidattempt. No priorlabels, validresponses
+or failedrawreceipts are overwritten. Priorfailedunitrowevidence is snapshotted
+before ordinarycheckpointlogic replaces an errorrow with successfulaggregate.
+Only batch-levelprovenance is added, preserving the uniform per-labelCSVcontract.
+Future newlyexhaustedbatches are handled within the currentstage without manual
+restart. Knownvalid priorbatches replay instead of being reclassified.
+
+For the exceptionalattempt1timeout, its fullcharge is retained asabandonedreserved
+and an auditable singleton_timeout_holds event records the separateapproval.
+It is **not** mapped to another batchcall. The15ordinaryfirsttimeouts still get
+their existingone-replacementroute. Mixedgroups shareonebackup/transaction,
+with allotherrows and all bound/cost/request/responsefields unchanged. No possible
+charge released and no thirdordinarybatchcall authorized.
+
+TDD RED: missingfallbackmodule; a newexhaustiontest initially showed stagefailure
+instead of immediatefallback. GREEN: **98targetedtests passed in110.20s** plus
+strengthened valid-prior-receipt testpassed in3.36s. Coverage: singleton1-to-1IDs,
+originalclassifierreuse, uncertainty, no duplicatepaidcalls, requiredapproval,
+attempt1holdexception, validpriorreplay, unknownsingletonstop, liveexhaustion
+fallback and unchangedcapenforcement. Alltransportsfake. Blackcheck4files and
+gitdiff--check clean.185protectedscientific/source/checkpoint hashes and8prior
+reporthashes unchanged. All3originalstageprotocolhashes stillmatch.
+
+Aftertests, enabledthepolicy and prepared thecurrentholds **locally**, no model
+APIcalls, newfeaturelabels, productionrestart or ISCtraining:
+
+```bash
+.venv/bin/python -m leuven_expansion.luna_classification_fallback --enable
+.venv/bin/python -m leuven_expansion.luna_automatic_recovery --recover-pending
+.venv/bin/python -m leuven_expansion.luna_throughput --stage preflight --workers 16
+```
+
+Actualpreflightpasses. Ledgerstill55378jobs;55360complete+18abandonedreserved;
+settled15.5169595,reserved0.02553025,remaining34.45751025,cap50. Backupcomparison
+confirmed exactly16rowstatechanges, everyothercolumn unchanged. MatchingHALT
+archived; replacement/singletoncalls are still pending. The knowninvalidbatch
+was checkedeligible offline. No invoiceoutcome was invented or reset.
+
+Policy:artifacts/isc_stage1_luna_budget/classification_fallback_policies/0231d9564032851a5aaa1af7221822baa63560de83083eb9cd01c83f1c98973a.json.
+Runbookupdated. Resume thesame throughputcommand, sameoutput/ledger. Generation
+and successfulclassification remain preserved; newlabels are collected only
+when the userstarts the productioncommand. BadIDs are never silentlyrewritten
+or used as trainingtargets; incomplete matrices still fail the ISChandoff.
+
+Regression reproduction:
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-singleton-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_classification_fallback.py \
+    tests/test_luna_auto_timeout_policy.py tests/test_luna_timeout_recovery.py \
+    tests/test_luna_throughput.py tests/test_luna_automated.py \
+    tests/test_luna_automated_training.py tests/test_luna_dictionary_audit.py \
+    tests/test_luna_budget_amendment.py tests/test_luna_collection.py \
+    tests/test_stage1_collection.py
+```
+
+## 2026-11-24: Read-Only Storage-Failure Diagnosis and Progress Check
+
+User asked why collection keeps stopping and how close it is to finishing.
+Latestfailure is a localcommit problem in addition to prior API/ID issues: a
+complete providerreceipt exists but its ledgerwrite did not commit. Ledger has1sentrow,
+18abandonedreserved,56747complete;56766jobstotal. OutstandinglocalID:
+c72702f6175d3719cb24f0f0350fdf4a09324506e51f59f868b4c0660cf86497,
+classify_initial:1c3695d8b38c63d762315bc640f1853cac3a2314d5046c93a119f21cd7d19108:attempt0.
+Diskreceipt contains providerresponseID, actualusage, fatalfalse and accounted
+cost0.0009385 vsreservedbound0.001482. Exactrequestidentitychecked. Replay-only
+validation rejected the content with Unknown or duplicate feature ID, so the
+receipt recovers **payment evidence**, not a usable classification answer. No
+APIcall is needed to settle this already-paid receipt; validlabels still require
+the remaining ordinaryattempt or approvedsingletonfallback. No ledgerrow,
+spendingrecord or halt was changed here.
+
+UnitDBalso has1errorrow carrying **disk I/O error**; that unit has no matching
+paidattemptreceipt in the ledger. Both unitDB and budgetDB pass PRAGMAquick_check.
+Localdiskfree856.06GB, so this is not evidence of lowlocaldiskspace. Livefiles
+are inside Box CloudStorage: file-provider/sync interaction is a plausible
+contributor, **not proven as the specific cause** from available logs. The saved
+receipt/ledgercommit split and automatic-handler refusal are confirmed. Current
+automatic recovery deliberately handlesunknownTimeoutError, not a sentcall with
+knownusage; it correctly did not buy a replacement for this recoverableanswer.
+
+Progress from actualfiles, not stale100-unitprogresslines:
+- Generation42000/42000complete; resolution350/350complete.
+- Catalog142222uniquefeatures; initialclassification17778batchesrequired.
+- Initialclassification14148donebatches,113184validatedfeaturelabels (~79.6%).
+  Remaining3630batches/29038features;1uniterror plus pending work remain.
+- Adjudicationnotstarted;44678alreadyclassifiedfeatures flaggeduncertain/out-of-
+  inventory => at least5585adjudicationbatches, plus flags from remainingfeatures.
+- Recent250completedpaidcalls imply~1.586responses/sec. Remaininginitiallabeling
+  ~38minutes atthatrate; adjudication and finalQC make overallremainingtimehours,
+  not minutes. No guarantee for unmeasuredadjudicationlatency or futurefailures.
+- Settled16.671927375,reserved0.02701225,remaining33.301060375,cap50unchanged.
+
+Recommendation before anotherrestart: reconcile the saved providerreceipt locally,
+then isolate activeSQLite/outputstate in persistentnon-syncedlocalstorage and
+publishverifiedidle snapshots toBox. Preserveoneauthoritativespendingledger,
+everylogicalrequestID, allsavedresults and frozenprotocolhashes; do not naively
+fork the ledger into twowritablecopies. No relocation or codechanges performed
+in this question/diagnosis turn. The prior retryfixes did not resolve the
+underlying storagefragility, and this risk should have been flagged earlier.
+
+## 2026-11-24: Repair Saved-Receipt Settlement and Isolate Active Storage
+
+User authorized fixing the diagnosed interruption. No paid production calls,
+label collection, model training, scientific config edits or historical result
+overwrites were performed. The response with duplicate feature IDs remains an
+invalid classifier response; recovering its charge does not create eight labels.
+
+Operational implementation:
+- Added `luna_receipt_recovery.py`: independently checks the saved response's
+  exact logical request/ID, model, raw text/metadata, actual usage, token bounds,
+  quoted reservation and recomputed upper cost. Only known, nonfatal `sent`
+  responses settle. Backup precedes an exclusive transaction updating the job
+  and appending `receipt_reconciliations`. No provider calls are possible here.
+  Other unknown, sent-without-evidence, fatal or mismatched cases remain blocked.
+- Throughput runtime v5 reconciles these receipts before timeout handling and
+  preflight; an interrupted known settlement can resume within the same bounded
+  invocation. Existing timeout and singleton authorization limits are unchanged.
+- Added `luna_local_storage.py`: moved both active directories by same-volume
+  rename into persistent non-synced Application Support storage. The old Box
+  paths are symlinks to the same files, not independent ledger copies. The move
+  holds controller/stage/SQLite locks and checks ledger integrity and unchanged
+  bytes. An immutable prepared record supports interrupted-cutover recovery.
+- Physical run root:
+  `/Users/mg9965/Library/Application Support/ISC-CI_Luna/isc_stage1_luna_automated_20261123_v2/`.
+  Its two children retain the original run and budget directory names. The Box
+  migration record is `artifacts/luna_local_storage_migration.json`.
+- Automatic and singleton policies retain their exact original bytes/hashes and
+  original logical ledger identity, resolved via `local_storage_identity.json`.
+  No frozen source module or scientific protocol was edited.
+- On return from production, the wrapper snapshots the quiescent local run and
+  budget to a new Box `.tar.gz` plus SHA-256 manifest. Snapshot failure warns but
+  does not discard local state or resend requests. Snapshots are backups, never
+  parallel live ledgers. The snapshot guard checks BOTH output and ledger
+  identity, preventing a different temporary run from snapshotting shared state.
+
+Actual repair evidence:
+- Offline preflight `ready=true`, blockers `[]`, provider calls `0`.
+- Reconciled only request
+  `c72702f6175d3719cb24f0f0350fdf4a09324506e51f59f868b4c0660cf86497`,
+  cost `$0.0009385`; its former `$0.001482` reservation is replaced by that known
+  cost, not released as though the request were free.
+- Before/after row-by-row comparison: exactly that job changed; all 56,766 jobs,
+  other rows, requests/bounds and metadata preserved. Ledger `quick_check=ok`.
+- After: cap `$50`, settled `$16.672865875`, reserved `$0.02553025`, available
+  `$33.301603875`; 56,748 complete and 18 abandoned-but-still-reserved jobs.
+  There are no unresolved `sent` rows. No uncertain timeout charge was released.
+- Frozen protocol hashes unchanged: resolve
+  `81fb21fe20f84afea0b3d3bf79cb853267b00b79adaf55ddbb5301a94b377f93`,
+  generate `ddbb7087ffbc87b400d2b43789799d7277865508f76cef7d43eb7129c6b11575`,
+  initial classification
+  `c67c2a7ea1ff301d9d04597b78d66ad58150eb6850e9e7695f5c8d38314f14d7`.
+- Generation DB still
+  `a696b027352c1e5c75e5d214b33df5390183dee97a5216d366b976640b7ff682`.
+  All 185 protected source/checkpoint files and eight prior report artifacts
+  still match the existing completed-ISC verification manifests.
+- Created Box backup
+  `artifacts/luna_snapshots/20261124T162712_465d3535.tar.gz`, SHA-256
+  `2192cae4ec0b64ea2665170cfddeffc54650eb1f5f0496e746403ce74e057ae8`.
+  Independently streamed its actual generation DB and ledger payloads and matched
+  both against the authoritative current file hashes (no missing target entries).
+- Preflight forecast: expected remaining `$6.5673125`; worst-case envelope
+  `$834.0192`, NOT fully funded. The forecast is not a completion guarantee; the
+  unchanged transactional $50 cap will stop requests before overspending.
+
+TDD evidence: initial new tests RED at import (missing recovery/storage modules).
+GREEN: ten then fourteen new tests passed; original focused regression group
+passed 55 tests; full Luna suite initially passed 112 in 111.20 seconds.
+Added same-invocation recovery coverage. A separate snapshot-boundary test then
+failed RED because an unrelated output could trigger a shared-ledger backup;
+restricted the guard to the registered physical run. A temporary extra backup
+created during that test was removed; authoritative data were never modified by
+it. Final full-suite result recorded below after the final run.
+
+Reproduction (offline; root Python 3.11 venv):
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-storage-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_storage_recovery.py \
+    tests/test_luna_classification_fallback.py tests/test_luna_auto_timeout_policy.py \
+    tests/test_luna_timeout_recovery.py tests/test_luna_throughput.py \
+    tests/test_luna_automated.py tests/test_luna_automated_training.py \
+    tests/test_luna_dictionary_audit.py tests/test_luna_budget_amendment.py \
+    tests/test_luna_collection.py tests/test_stage1_collection.py
+.venv/bin/python -m leuven_expansion.luna_throughput --stage preflight --workers 16
+.venv/bin/python -m leuven_expansion.luna_local_storage --stage snapshot
+```
+
+Resume uses the investigator's existing `luna_throughput --stage run --workers 16
+--live --env-file <existing .env>` command. Do not initialize a new output or
+ledger, delete the symlinks, or run a second extracted backup concurrently.
+Generation remains 42,000/42,000; initial classification and adjudication still
+need production work. Storage isolation addresses the confirmed local write
+failure path; Box interference remains plausible rather than proven. Provider
+identity/accounting problems and exhausted authorized retries still halt safely.
+
+Final GREEN: **114 passed in 112.38 seconds** using the full command above.
+Refactoring consolidated logical ledger identity and exact local-run snapshot
+selection without touching frozen scientific modules. Repeated the real offline
+preflight after the final code changes: `ready=true`, no blockers, no second
+reconciliation event, unchanged 56,766 jobs and identical budget totals. Zero paid
+API calls were initiated in this repair turn. Collection remains stopped until
+the investigator resumes the existing production command.
+
+## 2026-11-24: Separately Approved Bounded HTTP 520 Recovery
+
+After the Wi-Fi interruption, the next launch correctly recovered all 16
+first-attempt timeouts. It then made more progress and encountered a DIFFERENT
+unknown outcome: HTTPError status 520. The original timeout-only approval did
+not authorize this case, so repeated launches correctly refused recovery. This
+was not evidence that completed features had been discarded or a new SQLite
+storage failure. No assumption is made that HTTP 520 proves a free rejection
+or identifies which remote system failed.
+
+Blocked request:
+`87b8423ee8e4a5761a280a637a1e32a41b5b2a0dc5adce22a3e1191ca0dd2326`,
+`automated:classify_initial:663891c96c210e45e5709fcf8cca8418e48f7e046edf701249451c57ffe0253f:attempt0`.
+Saved receipt: fatal HTTPError/520, unknown cost, no raw model response, text,
+metadata or usage. Original maximum possible charge `$0.001480375`.
+Before recovery: 59,539 jobs, 59,504 complete, 34 abandoned_reserved, one unknown.
+Initial classification: 16,606 done batches, one error; 17,778 total required.
+Adjudication had not started. The 42,000 generation responses remain preserved.
+
+Explicit user approval, recorded through the question/reply tool:
+**"Allow bounded HTTP 520 recovery (recommended)"**. The question specified that
+the full original possible charge stays reserved, a replacement can also be
+charged, and the shared $50 total cap remains. This is NOT authorization for all
+HTTP/transport errors, unlimited attempts or new semantic review.
+
+Implementation is restricted to operational modules:
+- `luna_automatic_recovery.py`: separate immutable, scope/ledger-bound HTTP 520
+  policy. Original timeout policy bytes are unchanged. Strict first-attempt,
+  slot-zero, approved model/stage/request checks; no known response/text/usage or
+  cost, no quota/rejection flags, and exact saved receipt matching. HTTP 520's
+  dispatch-uncertainty HALT is accepted only with qualifying gateway evidence.
+- Reuses the existing idle checks, exclusive transaction, full ledger backup,
+  unrelated-row hash checks, authorization sidecars and interrupted-archive
+  recovery. The original job becomes abandoned_reserved with cost NULL and its
+  full bound intact; the exact original payload routes only to attempt1.
+- Gateway records explicitly carry `recovery_kind=unknown_http520`, status 520
+  and separate approval/hash. Existing timeout table/list/metadata names remain
+  for backward compatibility. The gateway policy is verified on route replay
+  and interrupted-HALT cleanup. No attempt2 batch call is introduced, and a
+  second-attempt HTTP 520 is NOT newly eligible for singleton recovery.
+- `luna_throughput.py`: runtime v6 records the gateway policy hash and tags
+  replacement metadata with the origin error class/status. No frozen prompt,
+  taxonomy, generation, model, training or scientific configuration changed.
+
+TDD: ten new tests failed RED before implementation (`enable_http520_policy`
+missing); the focused combined suite passed 60 tests after implementation.
+A separate policy-removal/replay test then failed RED (missing approval was not
+rechecked on route lookup); factored a shared authorization validator into the
+runtime replay and archive-cleanup paths. Final GREEN: **125 passed in 118.16s**.
+Coverage includes a bounded mocked replacement, replay without a third paid
+call, immutable/scoped approval, other status refusal, known response/usage,
+second attempt, sent state, request mismatch, quota and unrelated HALT refusal.
+No test sent a real provider request.
+
+Actual offline setup performed:
+
+```bash
+.venv/bin/python -m leuven_expansion.luna_automatic_recovery \
+  --enable-http520 --recover-pending
+.venv/bin/python -m leuven_expansion.luna_throughput --stage preflight --workers 16
+```
+
+Recovered exactly the request above, with **zero provider calls**. Policy file:
+`artifacts/isc_stage1_luna_budget/http520_recovery_policies/0231d9564032851a5aaa1af7221822baa63560de83083eb9cd01c83f1c98973a.json`.
+The old HALT is archived rather than deleted without evidence. Offline preflight
+returned `ready=true`, blockers `[]`. After preparation: 59,539 jobs, 59,504
+complete, 35 abandoned_reserved. Cap `$50`, settled `$18.9805855`, reserved
+`$0.050640375`, available `$30.968774125`: accounting totals and job count are
+unchanged by this recovery. The possible original HTTP 520 charge remains held.
+The replacement has not been dispatched. Expected forecast `$6.5673125`; worst
+case `$834.0192` is NOT fully funded; transactional spending protection remains.
+Frozen stage protocols, completed generation hash, 185 protected ISC source/
+checkpoint artifacts and eight previous reports remain unchanged.
+
+Regression reproduction:
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-http520-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_http520_recovery.py \
+    tests/test_luna_storage_recovery.py tests/test_luna_classification_fallback.py \
+    tests/test_luna_auto_timeout_policy.py tests/test_luna_timeout_recovery.py \
+    tests/test_luna_throughput.py tests/test_luna_automated.py \
+    tests/test_luna_automated_training.py tests/test_luna_dictionary_audit.py \
+    tests/test_luna_budget_amendment.py tests/test_luna_collection.py \
+    tests/test_stage1_collection.py
+```
+
+Resume the same investigator command (not automatically launched by the agent):
+
+```bash
+.venv/bin/python -m leuven_expansion.luna_throughput \
+  --stage run --workers 16 --live \
+  --env-file /Users/mg9965/Desktop/abstract-task-feature-space/.env
+```
+
+## 2026-11-24: Last Initial Batch and Serialized Ledger Runtime
+
+Inspected the attached production log at
+`/Users/mg9965/.codex/attachments/5fd2f24b-f347-41ce-8144-f25f9a0bd519/Pasted text.txt`.
+The run finished its scan with **17,777 done / 17,778 required** initial
+classification batches and one `error: disk I/O error`. Exactly **142,214**
+preliminary labels are stored in successful unit results; eight are missing.
+Adjudication has not begun. Both ledger and stage databases pass `quick_check`.
+
+The incomplete batch is
+`9d73af5d8c5e7db75a97487fd52d6ff08f1ff8be1b2f5c5d3491ce01ee75a1a8`.
+Its attempt0 request is
+`7d464b78d5a0f1b1d95b3104745fc5165201fa775421dc6a509a6670825b02ea`:
+state `reserved`, cost NULL, bound `$0.001474875`, no response or disk receipt.
+It did not reach the durable sent state. No reservation was released or new
+request ID created. Resume reuses this existing reservation under the original
+at-most-once dispatch check, rather than buying a replacement for an unknown call.
+
+The earlier saved-receipt recovery worked twice during this run (requests
+`3010bacb51aa842e7ef264a1f80cd3c010534afbd5d0b59e7b8f564f34f1e5a7` and
+`7ff144b772d0dec36a9f18849c081c6f6d8b0dde48ab58a7e1230c8abf7a8bba`).
+It settled known responses offline and resumed, without resending them. The
+remaining ordinary unit error ended the classification scan before publication.
+
+Interpretation of the alarming final QC output, checked against frozen code:
+- `present:0` refers to missing `finalized/classify/task_labels.csv`, not the
+  142,214 saved preliminary labels. No final labels are published while initial
+  classification is incomplete and adjudication has not run.
+- All twelve matrix errors have only `:feature inventory`. The check includes
+  `fields <= present`, where present is the empty final-label set. There are no
+  reported matrix value or object-order errors, and the generated catalog still
+  exactly matches saved responses. These warnings do not demonstrate feature loss.
+- `generation.complete` includes the shared finalized-stage provenance errors,
+  including the absent classification manifest. Its false value is coupled to
+  that missing later artifact despite 42,000 valid, zero invalid/missing responses.
+  The existing training gate correctly remains false. No frozen QC field or
+  scientific stage signature was edited to make this pass artificially.
+
+Crucially, SQLite's actual `PRAGMA database_list` paths already point into local
+Application Support for both databases. The earlier relocation did NOT eliminate
+the repeated I/O errors. The precise OS/SQLite cause remains unproven; simply
+blaming the symlink or Box would exceed the evidence.
+
+Operational hardening implemented as `luna_sqlite_runtime.py`, runtime v7:
+- A process-local serialized, persistent connection per canonical local ledger;
+  WAL journaling, FULL synchronous durability, the existing exclusive cap and
+  dispatch transactions, and no writer lock over network calls. Refuses to put
+  an active WAL ledger directly in CloudStorage. Scientific stage DBs untouched.
+- Up to three local attempts for IOERR/BUSY/LOCKED. After a reserve/finish error,
+  read-back must exactly match request/bound or response/cost before accepting a
+  possibly committed operation. Otherwise only the same local transaction can
+  retry. No API call or new logical request is issued by this layer.
+- A mark_sent failure can retry only if durable state remains `reserved`. A sent
+  or unestablished dispatch state blocks instead of risking a second dispatch.
+  Persistent failures keep holds; corrupt/read-only errors are not retried.
+- Session completion records include the operation, SQLite error code/extended
+  name, message and physical path for future root-cause diagnosis.
+- Added portable standalone backups (DELETE mode, explicit close) to operational
+  timeout/HTTP520 and receipt recovery. Integration tests initially caught that
+  copying WAL headers into an unclosed backup made the read-only backup open
+  fail; normalization fixes this without changing any job rows. Box snapshots
+  checkpoint WAL first and refuse a busy checkpoint, preserving local state.
+
+TDD evidence: new tests first RED at missing module. Eight initial transaction
+tests GREEN. Integrated recovery tests then exposed the standalone WAL-backup
+problem (3 failed / 77 passed); corrected that, then 80 focused tests passed.
+Final full regression: **135 passed in 126.50s**. Two additional before/after
+reserve-commit tests separately passed (2 in 2.11s), for 137 distinct verified
+cases. Tests cover concurrent 100-job accounting, failed commits before/after
+durability, exactly one paid mocked transport across settlement recovery/replay,
+uncertain dispatch refusal, bounded failures, error-code retention, read-only/
+corrupt refusal, and standalone/archived WAL backup restoration. No paid API
+requests were made by the tests or this investigation.
+
+Actual revised offline preflight: `ready=true`, blockers `[]`, zero API calls.
+Ledger is now WAL and passes integrity checking. Before/after budget counts:
+60,751 jobs; 60,715 complete, 35 abandoned_reserved, one reserved. Total cap $50,
+settled `$20.024748`, retained reservations `$0.05211525`, available `$29.92313675`.
+No job or spending hold was added, removed, or reset by preflight. The last eight
+initial labels remain uncollected; production/adjudication were NOT restarted.
+Frozen protocols and generation database hash remain unchanged; the 185
+protected ISC source/checkpoint files and eight historical reports still match.
+
+Reproduce all current regression cases:
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-sqlite-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_sqlite_runtime.py \
+    tests/test_luna_http520_recovery.py tests/test_luna_storage_recovery.py \
+    tests/test_luna_classification_fallback.py tests/test_luna_auto_timeout_policy.py \
+    tests/test_luna_timeout_recovery.py tests/test_luna_throughput.py \
+    tests/test_luna_automated.py tests/test_luna_automated_training.py \
+    tests/test_luna_dictionary_audit.py tests/test_luna_budget_amendment.py \
+    tests/test_luna_collection.py tests/test_stage1_collection.py
+.venv/bin/python -m leuven_expansion.luna_throughput --stage preflight --workers 16
+```
+
+The usual explicit production resume command is unchanged. This is durability
+hardening and improved diagnostic evidence, not proof that the unidentified I/O
+cause has been eliminated. The $50 transaction cap and previous bounds on model
+calls still apply, and no model training starts until complete validated targets.
+
+## 2026-11-24: Authorized Full-Domain ISC Training Launch
+
+Collection completed: all 42,000 generation responses, all 142,222 initial
+classifications and all 7,033 adjudication batches (56,261 flagged features).
+Final QC is training_ready, with zero missing/invalid labels, matrix errors,
+provenance errors or failed adjudications. Six source-only matrices are published.
+Uncertainty and out-of-inventory provenance remain; no human review was invented.
+
+User explicitly requested the next stage and then approved **"Include the matched
+full-human baseline (recommended)"**. Scope is ISC Stage 1 ONLY, not ISC-CI.
+Applicable sources: PRD-isc-creation.md (original ISC mechanism, full BCE and
+TDD), STAGE1_DATASET_CORRECTION_PLAN.md (350 objects, original auxiliaries,
+literal-versus-corrected reference separation), and LUNA_AUTOMATED.md (current
+approved full-domain collection/training protocol). Later 350-object/33+3-task
+directives supersede the old PRD's reduced-293/semantic-only proposal. No existing
+literal original-human reference or previous reduced dataset is overwritten.
+
+The ready handoff originally trained only the six Luna conditions. Added the
+approved matched comparator, `human_stage1_350_original_tasks_fulltargets`, using
+the existing `original_dataset(corrected=True)` helper: 350 objects, 2,541
+semantic + 355 auxiliary outputs, 36 original numeric task IDs, 7,057 original
+ordered patterns, 37,683 semantic positives, 1,050 auxiliary positives and zero
+empty targets. All auxiliary targets and ordering match the Luna adapter. Human
+uses original task annotations, not a Luna reclassification. The existing ten
+literal-release fits remain separate for original-release replication.
+
+New cohort: four seeds (0..3) for that baseline and each of six Luna conditions,
+**28 models total**. Uses the hash-pinned original class, constructor and actual
+ISCModel.train with unchanged sigmoid64/16/128 architecture, biases, Adam .05,
+full-output BCEWithLogits, NumPy-shuffled batches64 and 30 epochs. All models
+start independently; no pretrained human weights are injected into Luna fits.
+Only the data and explicitly documented complete-target correction differ from
+literal release targets. Positive pair/feature counts are disclosed, not balanced
+by tuning learning rate, epochs or human behavioral criteria.
+
+Training controller changes (`luna_automated_training.py`): matched-human branch,
+native learning-curve export, start/completion logging and per-seed elapsed time.
+The original logged BCE uses reversed arguments and is explicitly named that way;
+final_bce remains the actual BCEWithLogits. Native positive recall includes all
+semantic/auxiliary outputs. No native train/optimizer/metric body was rewritten.
+Checkpoints, 350x64 hubs, curves, protocols and complete.json file hashes remain
+in per-condition/per-seed folders. Fixed 30 completion is not called convergence.
+
+TDD RED: two tests failed for missing matched-human dataset and condition-plan
+helpers; separate learning-curve test failed at the missing export helper. GREEN:
+seven training tests passed in 5.66s. Wider regression (including direct original
+trainer update parity and original input adapters) **30 passed in 74.91s**:
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-training-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -m pytest -q tests/test_luna_automated_training.py \
+    tests/test_luna_automated.py \
+    ISC-CI_LLM_validation/tests/test_original_isc_replication.py \
+    ISC-CI_LLM_validation/tests/test_isc_primary_training.py
+```
+
+Offline preflight revalidated every binary/count matrix cell and all frozen
+handoff hashes before launch. The six condition feature/pattern counts:
+
+| Condition | Semantic features | Positive object-task patterns | Updates/seed |
+|---|---:|---:|---:|
+| v3_A | 36,183 | 5,716 | 2,700 |
+| v3_B | 34,376 | 6,007 | 2,820 |
+| v3_C | 30,656 | 5,422 | 2,550 |
+| v3_1_A | 35,177 | 5,933 | 2,790 |
+| v3_1_B | 15,145 | 5,536 | 2,610 |
+| v3_1_C | 31,168 | 5,858 | 2,760 |
+
+Mac has 36 GiB RAM / 12 logical CPUs. Largest dense target is ~0.785 GiB; fits
+run sequentially with Torch/BLAS one thread, preserving the frozen procedure
+and avoiding concurrent dense-target memory pressure. Preflight confirmed all
+185 protected old source/checkpoint files and eight historical reports unchanged.
+Audits saved under `training_preflight/20261124_v1.json` (six Luna conditions)
+and `training_preflight/20261124_matched_human_v1.json` (new human comparator).
+
+Launched at **2026-11-24 16:07:12 America/New_York** (21:07:12 UTC), PID 16242,
+as a detached, durable local CPU process so training does not depend on this chat
+or an API connection. Authoritative run directory remains:
+`~/Library/Application Support/ISC-CI_Luna/isc_stage1_luna_automated_20261123_v2/isc_stage1_luna_automated_20261123_v2/`.
+Existing Box `artifacts/isc_stage1_luna_automated_20261123_v2` alias remains usable.
+
+Launch record, log and immutable source/dependency snapshot:
+`training_launches/20261124T210712/launch.json`, `training.log`,
+`source_snapshot.tar.gz`, `source_snapshot.manifest.json` under that run directory.
+Matrix manifest SHA-256:
+`9949af24b5f18fb39389ec396eade5d3d39e59ae07f7bc2e11c59d09a5c50684`.
+Training adapter SHA-256 at launch:
+`0e16c5f89b5112e7f8b73511d0ac00aeb042ee06ea4c6824fe1e626d0aa7394e`.
+No frozen collection config was edited to grant authorization; explicit user
+request and train command authorize this stage. No API credentials are loaded,
+no paid API calls are made, and no new feature judgments are generated.
+
+Reproduction/resume command (do not start a second copy while training lock held):
+
+```bash
+env -u PYTHONPATH PYTHONPYCACHEPREFIX=/private/tmp/iscci-luna-training-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python -u -m leuven_expansion.luna_automated --stage train
+```
+
+The existing completed-seed checks verify hashes before skipping; an interrupted
+fit with no export can restart deterministically, but a partial model/hub export
+is retained and blocks overwrite. Do not claim all training is complete until
+28 complete.json records and training/summary.json have been verified. External
+human behavioral evaluation and all ISC-CI fits remain later, separate work.
+
+Initial execution verification: all four corrected full-human fits completed,
+with ordinary full-output final BCE `[6.80650337e-05, 8.89923031e-05,
+7.11302418e-05, 7.59739196e-05]` for seeds 0..3. Per-fit elapsed times were
+14.79, 12.96, 12.42 and 12.04 seconds. Independently checked every saved file
+hash, all checkpoint tensors finite, all 31 native metric-history entries, and
+recomputed each 350x64 sigmoid hub directly from that checkpoint's own object
+weights/bias. Hubs match exactly; no coordinates were aligned between networks.
+These are training-integrity checks, not published-behavior replication claims.
+The first Luna fit (v3_A seed0, 36,538 outputs) then started normally. Process
+inspection at 3m27 elapsed showed PID16242 active, ~86% CPU and ~4.5GiB RSS.
+The remaining Luna fits continue sequentially in the durable background job.
+
+## 2026-11-24: Recheck V2 Feature Dictionary Sources
+
+User challenged the assertion that the mapping could not be found in the original
+repository or dataset. Rechecked live original ISC HEAD through GitHub API; it
+matches pinned commit4ecc76d. Inspected the complete relevant data inventory,
+CSV headers and notebook source, the authors' actual 2008 XLS archive, and two
+published/related ISC implementations. No production code, training inputs,
+feature/task assignments, running models or old artifacts were modified.
+
+Important clarification: raw bilingual feature descriptions DO exist. The old
+offline dictionary audit was an explicit-column scan of the ISC repository,
+not a reconstruction from all original worksheets. It supports "no mapping
+recovered by that audit", not "the mapping is unavailable or impossible".
+Thirteen source-category Type-I books contain3178rows,2465trimmed-English and
+2485trimmed-Dutch strings. These do not directly supply2541namednumericcolumns.
+No arbitrary ordering, text inference, semantic merging or IDs were invented.
+
+Recovered a separate named36-task dictionary from the public ISC ablation repo
+andrewnam/isc_ablation_cogsci, pinnedb8c34e6. Its boolean36x350x2896tensor matches
+the literal original ISC data EXACTLY in all36,489,600cells, and differs from
+the approved corrected targets by6007cells, as expected. Both public source
+files are Git-blob andSHA-256 verified. This gives strong provenance for task-ID
+interpretation but is NOT a2541feature-descriptiondictionary. Frozen Luna
+taxonomy/training remain unchanged. An initial failed attempt to stack the old
+pickle's differently-sized arrays was corrected by constructing the tensor from
+explicit numeric feature tasks; no data were altered by that read-only error.
+
+Confirmed why column matching cannot uniquely resolve every name:340original
+featureIDs belong to129identical350-object/task-profilegroups (max14IDs/group).
+Saved their groups and raw bilingual rows as non-authoritative evidence, not V2
+production inputs. Exact original ID/text mapping remains unresolved; need the
+source label vector, annotated matrix, or exporter/preprocessing evidence.
+
+Detailed evidence and source links:
+`docs/iscci_semantic_retraining/STAGE1_FEATURE_DICTIONARY_RECHECK.md`.
+Separate audit directory:
+`ISC-CI_LLM_validation/artifacts/stage1_dictionary_recheck_20261124_v1/`.
+Only temporary parsing dependencies were installed outside either existing venv.
+No paid API calls, budget-ledger changes or V2 collection occurred.
+
+## 2026-11-24: Implement and Run the Requested Python Feature Matcher
+
+Investigator requested testing automated identification rather than stopping at
+the absence of an explicit label file. Added the exact profile-lookup function
+`match_applicability_columns` in `luna_dictionary_audit.py` and a source-workbook
+driver `ISC-CI_LLM_validation/audit_stage1_dictionary_matching.py`. No production
+inputs or currently running ISC protocol were changed. The lookup aligns named
+objects, preserves NaN as unknown, returns all candidates, detects reverse/forward
+ambiguity, and never accepts all-zero evidence as identification. Historical ID
+verification remains false even for a unique reconstruction candidate.
+
+TDD RED:8new cases failed at missing function; GREEN10passed. Added all-zero and
+source-parser tests. Fractional participant count test failed RED (1failed4passed)
+and the parser was corrected to retain unsupported counts as unknown, not silently
+binarize them. GREEN16matcher/workbooktests passed3.54s. Broader regression:
+30passed86.07s, including all11dictionarytests, existing automatic collection and
+seven original-trainer/full-human tests. No test called a model API.
+
+Actual source run:13TypeIworkbooks,2519exact bilingual-pair candidate keys,
+320unambiguous literal object matches. Missing or duplicate raw names for the
+other30canonical objects are explicitly listed, not automatically guessed.
+Default paper majority rule:85uniquepartial-profile candidates,812ambiguous,
+1644unmatched. A separate forensic any-endorsement hypothesis gives1305unique
+partial candidates,953ambiguous,283unmatched. Minimum2and4endorsements yield
+175and67uniquepartial candidates. These are data-lineage hypotheses only, NOT
+threshold changes to the human baseline, LLM judgments or current training.
+They do not uniquely establish how the released .ex matrix was constructed.
+
+Outputs are preserved separately under validation artifacts:
+`stage1_dictionary_matching_20261124_v1/` and
+`stage1_dictionary_matching_20261124_anyvote_v1/`, each with complete candidate
+CSV and summary JSON. Exact source file hashes, per-candidate original task ID,
+raw bilingual descriptions/source rows and object coverage are saved. No complete
+2541-entry historical dictionary is claimed. These results are stronger evidence
+than the earlier narrow explicit-column audit and should have been tested before
+treating the absent label file as an unqualified blocker.
+
+Reproduction commands and interpretation are appended to
+`STAGE1_FEATURE_DICTIONARY_RECHECK.md`. New matcher code is not in the frozen
+collection/training input hash set and is not called by the running trainer.
+No existing data, task labels, model checkpoints or scientific thresholds were
+overwritten, and no paid calls or ledger edits occurred.
+
+Final consistency check: the corrected parser reproduces every saved candidate
+ID list, status and coverage count in both real-data audit directories exactly.
+No audit outputs were overwritten after the fractional-count guard was added.
+
+While this read-only lookup work ran, the previously authorized ISC job completed
+all28fits and published training/summary.json. Independently verified every saved
+checkpoint/representation/curve file hash, all parameter tensors finite, each
+350x64hub exactly equal to the sigmoid of its own saved object weights/bias,
+finite finalBCE and all31native history entries. All28passed. No comparison
+figures, behavioral evaluation, V2 collection or ISC-CI fits were launched.
+
+### 2026-11-24: Full-Domain Luna Stage 1 Comparison Figures
+
+User requested comparison figures using the existing code infrastructure. Scope:
+completed 350-object ISC Stage 1 cohort only, with four corrected original-human
+seeds and six Luna conditions x four seeds. Released ten-seed original ISC and
+preserved ten-seed literal human retrains are separate reference groups. No old
+293-object results may be relabeled as full-domain outcomes; no ISC-CI fitting,
+API collection, V2 collection or V4 work is authorized by this reporting step.
+
+Added a thin reporting adapter reusing checkpoint hub extraction/rank agreement
+from `summarize_isc_training`, original triplet scoring from the independent
+audit, existing frozen four-variant stimulus mappings, `encoder_report`'s
+crossed item/seed bootstrap and `report_results.save_figure` for PNG/PDF/SVG.
+All new outputs go into a new versioned report directory. Protected historical
+sources/reports and every new cohort checkpoint/export are hash checked before
+and after reporting. No hidden-unit coordinates are aligned or averaged; only
+object-distance vectors are averaged across independently initialized networks.
+
+TDD RED: new test module failed collection because the reporting module did
+not exist. First GREEN pass: seven tests passed in 3.73s. The real-data coverage
+guard then caught a mistaken header-inclusive count: the original triplet CSV
+has 234 data rows, not 235. Added a separate RED test (missing original_trials
+function); fixed the coverage helper and all labels. GREEN: eight tests passed
+in 3.65s. Tests cover checkpoint/export exact parity, canonical object identities,
+no hidden-coordinate averaging, leave-one-seed-out references, existing scorer
+parity including ties, item/seed alignment, source hash preservation and exact
+original triplet type coverage (six types x39items).
+
+Plotting dependencies were installed only into
+`/private/tmp/iscci-figure-deps-20261124`, preserving the pinned training venv.
+The first network-restricted pip attempt failed without changing the venv;
+authorized temporary installation succeeded. The repository now has a separate
+`ISC-CI_LLM_validation/requirements-figures.txt` for ordinary reproducible installs.
+
+Reproduction command used on this machine:
+
+```bash
+env PYTHONPATH=/private/tmp/iscci-figure-deps-20261124 \
+  MPLCONFIGDIR=/private/tmp/iscci-mpl-20261124 \
+  PYTHONPYCACHEPREFIX=/private/tmp/iscci-figures-pycache \
+  OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+  .venv/bin/python ISC-CI_LLM_validation/plot_luna_stage1_comparisons.py
+```
+
+Initial destination: `ISC-CI_LLM_validation/reports/luna_stage1_comparison_20261124_v1`.
+Reporting refuses to overwrite that directory. See `LUNA_AUTOMATED.md` for the
+ordinary installation/production command. Verification and numerical results
+are recorded below after rendering and visual QA.
+
+Visual QA of v1 found legends covering two data regions. Added a failing
+external-legend bounding-box test, moved both legends outside the axes and
+retained v1 unchanged. Final report version/default is
+`luna_stage1_comparison_20261124_v2`. This revision also exports a single combined
+condition-summary CSV, explicit raw-triplet tie rates, and a numerical findings
+section with mapping/convergence caveats. No model/data artifacts changed.
+
+Final GREEN/regression: 30passed7.86s across the nine new reporting tests, the
+existing cohort-summary tests and independent original-scoring tests. Four
+additional targeted original-trainer/full-human/recipe/curve tests passed1.25s.
+`git diff --check` clean. All12figure exports (four x PNG/PDF/SVG) were created.
+Visual inspection confirmed the data regions are unobscured. Automated pixel
+checks confirm all four PNGs are nonblank and both dimensions exceed1000px.
+
+Final v2 verification:374preserved input/code hashes and26generated output
+hashes match;28new training rows,48model geometry rows (28new+20reference),
+55RDMvectors x61075pairs, and51480item predictions (234items x4mappingvariants
+x[48models+7rawmatrices]). No duplicates, missing items or nonfinite margins.
+`qa_verification.json` records the checks. Source hashes also cover the185
+protected earlier sources/checkpoints and eight historical report outputs.
+
+Actual-reference parity independently compared the generated released and
+literal-human triplet traces against the saved cleanroom audit:9360rows/group,
+18720total, no choice disagreements, maximum margin discrepancy
+2.0122792321330962e-16 (CSV float roundoff). The old ensemble seed-1 was excluded
+because it is not an independent training seed. This check is saved separately
+as `reference_prediction_parity.json`; the figure manifest remains unchanged.
+
+Selected results (descriptive, not a new replication gate): corrected-human
+individual hubs vs released-reference mean RDM rho=.756,95%seedCI[.751,.761].
+Luna V3.1-B has highest Luna agreement with the corrected-human reference:
+rho=.334[.311,.356]; raw norm recovery rho=.361. Luna V3.1-C has highest Luna
+human-triplet accuracy62.5%-62.6% across mapping variants, versus corrected
+human64.3%-64.4% and released65.2%-65.3%. The stronger geometry condition is
+not the best triplet predictor in this descriptive comparison. These accuracy
+ranges are mapping sensitivity, not CIs; exact item/seed intervals are saved.
+
+Substantial caveats remain explicit: raw Luna source-only feature matrices have
+many exact triplet ties; labels are automated, taxonomy correspondence is not
+historically verified, and several Luna models have limited positive recall at
+the shared30-epoch endpoint despite low per-output BCE. Neither matched
+convergence nor exact paper behavioral replication is established. Heatmap
+correlations of mean RDMs and mean individual-seed correlations are different
+estimators and must not be interchanged. No scientific settings/thresholds were
+changed in response, no retraining or API requests were launched, no budget
+state was written, and earlier reports/checkpoints remain unchanged.
+
+### 2026-11-24: Distinguishing Numeric Features From Task Labels for V2
+
+Investigator asked how original ISC acquired its numeric labels and whether a
+file must exist to support V2. Re-read original `data.py`, the `.ex` records,
+Model Environment paper pages, previous raw-data/matching audits and live public
+GitHub histories. The trainer consumes preassigned feature IDs; it does not
+generate them from property descriptions. Original numeric human task
+assignments exist. The missing piece for original-inventory V2 is the complete
+individual-property text vector, not Qwen classifications or the ability to
+train a numeric matrix.
+
+Direct GitHub connector GET checks confirm two original commits, initial README
+only then upload of preprocessed data/code, with one returned branch (`main`).
+Both full commit trees checked; local checkout is shallow, so `git log` alone
+would not have been sufficient. Current ISC-CI and published ablation file
+inventories also checked. Tags URL rejected; no tags audit claimed. Global
+search returned zero even for a known filename and is not trustworthy negative
+evidence. Source trees/history saved as a new independent artifact:
+`stage1_dictionary_followup_20261124_v1/source_history.json` under validation.
+
+Superseded by the schema correction in the next entry: the following all-sheet
+counts included numeric frequency cells from a sheet missing its English column.
+Additional raw workbook extraction across all participant+sum sheets found
+226row-label differences relative to the sum sheets. Sum-only trimmed counts:
+2465English/2487Dutch/2519bilingual; all-sheets unions2511/2487/2737. These are
+source-version/translation discrepancies, not new scientific features or an
+identified export rule. Prior2485Dutch count was participant-sheet based.
+
+Documented the exact distinction and source-data request in
+`STAGE1_FEATURE_DICTIONARY_RECHECK.md`: ask for the2541output-column descriptions
+and task types or script+input that generated`leuven_rum_nozeroes.ex`.
+Local IDs could be assigned if the correct inventory/types were known; the
+arbitrary integers themselves are not scientifically required. Nevertheless,
+do not relabel raw-row ordering/partial matches as verified historical IDs.
+No code changes, paid calls, judgments, feature/task reassignment, training or
+ledger writes. Existing comparison figures/scientific artifacts untouched.
+
+### 2026-11-24: Expanded Public Repository, OSF, and Publisher Source Search
+
+Investigator requested a deeper search through repositories and references for
+the original2541feature text inventory. Followed author/lab repositories,
+replications, feature-verification work and contributors, the original preprint's
+public OSF relationships/files, public author project listings, Leuven resources,
+and an independent preprocessing repository's publisher-supplement link.
+
+Saved25recursive repository inventories with commit SHAs and relevant files,
+public OSF API responses/pagination, search excerpts, pinned source links,
+download hashes and actual candidate data in a new independent directory:
+`ISC-CI_LLM_validation/artifacts/stage1_public_source_search_20261124_v1/`.
+Complete source trail and conclusions:
+`docs/iscci_semantic_retraining/STAGE1_PUBLIC_SOURCE_SEARCH.md`.
+
+Original preprint `jq7ta_v1` has `data:null` for its attached-node relationship
+and one manuscript PDF in its file listing. Checked Rogers's public review
+supplements and ECoG project workflow; neither is a discovered ISC feature
+export. Author/lab/source inventories are evidence of the inspected material,
+not proof of absence from every public/private or historical source.
+
+Retrieved the original publisher `DeDeyne-BRM-2008b.zip`. All58XLSworkbooks
+match the already held archive byte-for-byte by filename. An initial43count
+matched full paths and missed15identical pairwise-similarity files in renamed
+directories. All15Type-I sum-sheet CSV label sequences also match after empty
+trailing rows are excluded. Independent preprocessing creates local IDs, which
+must not be confused with original ISC numeric identities.
+
+Downloaded another candidate `leuven_full.csv` from Suresh's older repository:
+295objects x2059feature columns,54duplicate English headers,269literal normalized
+object overlaps. Existing exact-profile matching at the stated majority rule
+found41unique partial candidates,376ambiguous IDs,2124unmatched. Other cutoffs
+were forensic-only, with no threshold adoption. One count12remains unknown under
+the four-rater interpretation. No source candidate was promoted to a verified
+historical dictionary. Princeton teaching data is exactly293x385downstreamdata.
+
+Important correction to our previous audit: musical-instrument participant4has
+no English-description column. Its218numeric generation frequencies were cast
+to strings and counted as feature descriptions in the all-sheet follow-up.
+Correct text-only union counts are2465English/2487Dutch/2519bilingual, identical
+to sum-sheet counts. Eight true Dutch spelling/capitalization differences remain,
+not226new text variants. Updated `STAGE1_FEATURE_DICTIONARY_RECHECK.md` and
+marked the older scratchpad passage superseded. Existing scientific matcher
+reads valid sum-sheet labels and its results are unaffected; no training inputs
+ever used the erroneous exploratory counts.
+
+Final offline evidence is `download_checks_v3/audit.json`. The initial v1 audit
+stopped at the overly narrow43-workbook assertion; v2 retains an intermediate
+CSV comparison before ignoring empty rows and marking the unsupported count
+unknown. No earlier audit output was overwritten. Final checks:14source hashes
+preserved,58workbook comparisons,15CSV label checks,10164candidate records all
+explicitly `historical_id_verified=false`.
+
+Verification: existing dictionary/matcher regression tests16passed1.79s;
+`git diff --check` clean. No scientific code/config changes, model calls,
+labels, training, checkpoint changes or budget-ledger writes. The offline driver
+is an audit artifact only. No authors were contacted.
+
+Reproduction (fresh destination required; existing output is never overwritten):
+
+```bash
+.venv/bin/python \
+  ISC-CI_LLM_validation/artifacts/stage1_public_source_search_20261124_v1/audit_downloaded_sources.py \
+  --dependency-dir /private/tmp/iscci_mapping_deps_20261124 \
+  --output-directory /private/tmp/stage1_public_source_recheck_NEW
+
+.venv/bin/python -m pytest -q tests/test_luna_dictionary_audit.py \
+  ISC-CI_LLM_validation/tests/test_stage1_dictionary_matching.py
+```
+
+Complete original description/type mapping remains unrecovered. The decisive
+source request is the ordered column-label vector or input+export script for
+`leuven_rum_nozeroes.ex`, not new human annotation. A new raw-Leuven inventory
+could be separately labeled, but is not silently substituted for original2541V2.
+
+### 2026-12-01: Offline Compact V4 Inventory Experiments
+
+Investigator authorized exploring smaller V4 vocabularies while preserving
+human object geometry, before revising prompts. Added isolated offline audit
+scripts and `iscci_validation/compression.py`. These do not change saved labels,
+cell thresholds, existing training/configuration, checkpoints, or production
+prompts. No API calls, task classification, model training, or human behavioral
+experiments were run. This is the completed293-object ISC-CI dataset, not a
+substitute for the corrected350-object ISC Stage1pipeline.
+
+Final version:
+`ISC-CI_LLM_validation/reports/v4_compression_20261201_v3/RESULTS.md`.
+There are555main evaluations (eight methods across six budgets and five object
+splits, with three subset draws for stochastic methods, plus baselines) and
+90additional discovery-first budget evaluations. Each split has215training and
+78test objects, stratified by the original Category1metadata. Human norms never
+enter the selection functions. Membership-derived selectors see only training
+rows; source discovery/recurrence and frozen global retention remain transductive.
+Thus this is conditional holdout sensitivity, not end-to-end unseen-object
+generalization. No downstream human behavioral outcome was read by these scripts.
+
+TDD evidence: initial new tests failed during import of missing compression
+functions (RED); nine base tests passed after implementation. Added a
+held-out-membership invariance test (RED missing `selection_plan`, then an
+actual `packbits` float-input failure); casting the binary representation
+correctly yielded ten GREEN tests. Original-distance-rank parity is also tested.
+New concise/moderate-pool test failed on missing keys (RED), then passed after
+implementation. The discovery-first rule has a separate test proving completed
+judgment metadata cannot affect candidate ordering. Final13new tests pass.
+Full targeted regression:47passed2.07s, including earlier dictionary/matcher
+and independent original-scoring tests. `git diff --check` clean.
+
+Numerical parity gate initially caught a2.7e-6rho discrepancy from optimized
+cosine arithmetic/ties. Switched to the original SciPy `pdist` calculation;
+full293-object V4-human rho=.821191894287597, matching the frozen prior result.
+Attemptv1is retained as an incomplete parity-gate failure. Attemptv2completed
+the initial six-method numerical sweep but failed plotting because an old
+temporary matplotlib directory had lost its package files. Installed plotting
+dependencies only in `/private/tmp/iscci-compression-deps-20261201`; the venv
+and training requirements are unchanged. Attemptv3adds two explicitly exploratory
+policies after initial inspection and completes all outputs. The375original
+six-method/baseline rows are numerically identical betweenv2andv3.
+
+Held-out split means: completeV4has80699features, human-normrho=.8155,
+within-categoryrho=.5055. Random2500gives.8115/.4991andfull-V4fidelity.9904.
+Moderate prevalence (2%-50%of training objects) sampled2500gives.8207/.5435,
+density.1515versusfull.1712. The mean global gain is only.00519and only1/15
+conditional paired intervals excludes zero positively: no superiority or
+formal equivalence claim. Frequency-only2500gives.8100global but.4439within;
+hard equal-quota balancing performs worse. Concise/repeated sampling shortens
+descriptions to~5.36words but is not proof of atomicity/correctness.
+
+The practically decisive supplemental audit samples from133081raw discovery
+candidates BEFORE looking at completion/retention. Random2500candidates leaves
+1524retained features on average and gives.8115global/.5030within-category;
+random5000leaves3041andgives.8163/.5055. Full reference on those splits is
+.8155/.5055. Candidate2500reduces the initial cross-product98.12%(53.2-fold),
+not a measured wall-clock/token-cost speedup. On350objects this would be875000
+cells before judge multiplicity/retries; that larger domain is not tested.
+Incomplete original candidates remain excluded/disclosed, never filled negative.
+
+Uncertainty: paired200draw object bootstraps for each selected-subset result and
+its gap from fullV4, excluding duplicated source-object self-pairs. Overlapping
+split SDs are descriptive, not independent-run CIs. Full-census refits and
+78-object held-out neighbor scores are explicitly separated. Human norms are
+now a development benchmark for future policy selection; behavioral tasks stay
+external until vocabulary/rules are locked.
+
+Outputs include selected IDs, object splits, all intervals,24readable compact
+feature dictionaries (500/1000/2500permethod), the full retained-description
+catalog, two readable discovery-first2500candidate lists, and four figures
+inPNG/PDF/SVG. All four figures visually inspected; automated nonblank/pixel,
+manifest/hash, finite-pair coverage, row uniqueness, selection accounting,
+and report-table checks are recorded in `qa_verification.json`. All645results
+have full finite-pair coverage and no empty object vectors. Source/checkpoint
+data were not rewritten. No production inventory was silently installed.
+
+Reproduction commands are in the versioned RESULTS.md. Core numerical runtime:
+NumPy2.2.6,pandas2.3.2,SciPy1.16.1. Temporary matplotlib3.10.7/Pillow12.0.0
+dependencies were added only for figures. The generic package-metadata dump can
+see temporary NumPy distributions; it is not the already-loaded core version.
+
+Recommended next decision, not implemented automatically: validate a bounded
+2500-5000candidate discovery-first policy on the350-object domain, rather than
+repeat unlimited completion. Keep a random policy as the transparent control;
+consider moderate-prevalence selection only after empirical applicability is
+available. Future prompts should encourage standalone atomic properties and
+avoid vague disjunctions, source-name references and unanchored comparisons.
+Do not impose frequency-only selection or assume LLMs can infer prevalence.
+Do not claim that preserved feature geometry establishes preserved ISC behavior.
+
+### 2026-12-01: Candidate-First Sampling Against Actual Human Ratings
+
+Investigator authorized testing candidate sampling at the applicability-judging
+bottleneck on the existing dataset. Evaluated three fixed generation-only
+policies before completed-label lookup: random discovery, concise/repeated
+discovery, and square-root recurrence-weighted sampling. Budgets1000/2500/5000,
+three draws each. The first18selections exactly reuse the previous precompletion
+audit; the9newweighted selections use no human ratings or completed labels.
+No production sampler/prompts/thresholds were altered or selected using behavior.
+
+Output: `ISC-CI_LLM_validation/reports/v4_candidate_behavior_20261201_v1/RESULTS.md`.
+This is raw-feature cosine prediction of original human similarity ratings,
+not trained ISC/ISC-CI or a new benchmark. Reused `load_tasks`, `item_table`,
+plural mapping, stable pair clusters, five-fold CV scale mapping, original
+Pearson/Spearman evaluation and human-reliability implementation. Evaluated29runs
+(27candidate draws plus fullV4andrawhuman references),2917items/run,9domains,
+261domain results. Every original participant observation has a matched saved
+prediction. No model/API calls, task labels or scientific source edits.
+
+TDD:3newtests initially failed on missing module (RED), then passed after the
+implementation (GREEN). They check exact raw cosine/unknown handling, immutable
+input arrays, discovery weighting independent of added human/completed fields,
+and paired bootstrap reproducibility/zero identical-prediction gaps. Final
+compression+sampling+independent original-scoring regression34passed2.29s.
+
+Full V4's2917raw item predictions match the saved original raw-level results
+with maximum absolute error1.11e-16. Human ratings are never inputs to selection.
+Per-domain95%paired intervals resample objects200times, not independent pairs,
+and exclude duplicate source-object self comparisons. Existing GroupKFold
+mapping is fit only on training pairs, with unordered reverse pairs grouped.
+Objects may recur across different CVpairs; CVmapping is not refit inside the
+bootstrap. Bootstrap conditions on observed human means and each candidate draw.
+
+Descriptive unweighted nine-domain mean Pearson r: fullV4=.5236; random2500=
+.5116(SD.0181); concise/repeated2500=.5254(SD.0106); softrecurrence2500=.5164
+(SD.0044). At5000: .5205/.5307/.5225,respectively. Rawhuman-norm reference=.5292,
+not a human-trained model or noise ceiling. Concise2500has no positive and one
+negative excluding-zero conditional interval among27domain/draw contrasts;
+no superiority/noninferiority/equivalence claim. All domains are shown, not just
+the average. Quality-pool sampling also retains more features at equal judging
+budget(1751versus1524), so content and retained dimensionality are not isolated.
+
+This is an informative reversal of the earlier metric ranking: random2500has
+slightly better normgeometry than concise2500, while concise predicts actual
+human ratings better descriptively. Geometry alone is not an adequate sampler
+ranking. Behavioral outcomes remain external: no winning sampler or production
+configuration was adopted, and any future outcome-based selection would require
+explicit development/test separation and independent confirmation.
+
+Judging2500rather than133081candidates implies98.12%fewer initial object-feature
+cells;5000implies96.24%fewer. These are not measured APIcost/runtime reductions.
+The experiment is the293-object existing collection, not a350-object validation.
+All84593item predictions and CVpredictions are finite. New figure exported in
+PNG/PDF/SVG and visually reviewed; provenance/parity/pixel/accounting checks are
+in `qa_verification.json`. Prior scientific inputs/outputs remain unchanged.
+
+Reproduce with a fresh directory:
+
+```bash
+env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  MPLCONFIGDIR=/private/tmp/iscci-compression-mpl \
+  .venv/bin/python ISC-CI_LLM_validation/audit_v4_candidate_behavior.py \
+  --output ISC-CI_LLM_validation/reports/v4_candidate_behavior_NEW \
+  --plot-dependency-dir /private/tmp/iscci-compression-deps-20261201
+```
+
+### 2026-12-01: Matched-Vocabulary Completion and Source-Semantics Correction
+
+Investigator authorized compact source-only/completed comparisons. Reused the
+exact27candidate-first selections from the preceding audit. Tested three rules:
+all matched candidates, native>3retention separately, and intersection-retained
+identical vocabularies. No new candidate selection, labels, prompts, training,
+APIcalls or production setting changes. Output:
+`ISC-CI_LLM_validation/reports/v4_matched_completion_20261201_v1/RESULTS.md`.
+Main81paired comparisons yield729domain rows and236277item rows, including
+undefined predictions. All comparisons use common finite human pairs and report
+full-denominator coverage. Native source/completed item parity checked against
+the original saved raw-feature traces. CVmappings and paired200draw object
+bootstraps reuse the existing evaluation conventions.
+
+CRITICAL ERRATUM to our previous source-only interpretation: reading
+`build_v4_matrices.py:240-243` confirms saved source-only is calibrated-positive
+ANDsource-generated. It is **V2-pruned source membership**, not untouched
+generation and not evidence of zero judging cost by itself. This corrects our
+explanation, not the existing scientific values. Main matched experiments use
+that existing condition consistently. Existing historical artifacts remain
+unchanged; the correction and extra controls are in the new report.
+
+At2500candidates, all-candidate matched pruned-source/completed domain-average
+r=.2347/.5131(random),.3888/.5262(concise/repeated),.3588/.5181(softrecurrence).
+Native source retention leaves~49/112/160contexts versus~1524/1751/1530completed;
+source prediction coverage is~45%/83%/96%,respectively. Higher conditional
+correlation must not be confused with covering every original human judgment.
+The1000random case has an undefined domain in one draw; means over available
+domains are not treated as comparable full-task metrics.
+
+An added full-source-vocabulary control holds the exact2356columns fixed in
+both arms, all with100%coverage: V2-pruned source r=.59333, completed r=.46130,
+delta=-.13203. Three of nine unadjusted paired domain intervals exclude zero
+negatively; other domains do not establish a universal negative effect.
+
+The first control attempt failed an assertion that metadata n_source_words>3
+matched the saved source-only inventory. Metadata gives2388features, not2356.
+This failure prompted checking the builder and discovering pruning semantics.
+The authoritative corrected control is `source_supported_control_v2/`.
+It reconstructs true unjudged membership from original source_words without
+inventing any verification judgment. On the same2356columns raw generation
+r=.59228. Selecting all2388features with>=4distinct source objects using only
+generation metadata givesr=.59359and100%prediction coverage. A zero means not
+generated, not verified absent. The cutoff counts objects, not response repeats.
+
+These results identify a vocabulary-by-completion interaction. Completion helps
+small broadly sampled spaces but hurts the full source-supported space on raw
+human similarity prediction. The generation-only source-support approach merits
+independent prospective testing; it was not silently selected/deployed from this
+external benchmark. No trained-model/350-object generalization is established.
+
+TDD:3new matching tests failed on missing module (RED), then passed (GREEN).
+They enforce identical-column/shared-retention behavior, preserve input values,
+reject unknown/misaligned arrays and handle empty shared inventories. Combined
+regression:37passed2.57s. `git diff --check` clean. Two figures exported as
+PNG/PDF/SVG, visually inspected and checked for nonblank pixels. Manifests protect
+all source inputs/outputs; selected-vocabulary equality and item uniqueness are
+verified in `qa_verification.json`.
+
+Reproduction commands are in the new RESULTS.md. Previous results and source
+matrices are untouched; no budget-ledger writes. Future reports must distinguish
+unjudged generation from the historically named pruned source-only condition.
+
+### 2026-12-01: ISC V3-B Compact Training Pilot
+
+Investigator authorized the minimal ISC-only subsampling pilot. Used the existing
+full350-object Luna V3-B generation matrix and automated33-class task labels,
+not the older293-object Qwen data, V3.1 or ISC-CI. Reused V3-B seed0; trained
+only two new seed0models: support>=4distinct source objects (199features) and
+a uniformly selected199-feature control (selection RNG20261201). Original
+feature order and binary applicability values are preserved. No new labels,
+judging, API calls, budget writes or production configuration changes.
+
+Output: `ISC-CI_LLM_validation/reports/isc_v3b_compact_pilot_20261201_v1/`.
+Report: `RESULTS.md`; figure: `figures/pilot_comparison.png` (also PDF/SVG).
+All350object inputs,36task cues,355original auxiliary outputs and1050auxiliary
+patterns retained. Used the unedited original ISC trainer/initializer/optimizer:
+hub64/task16/dependent128,biases,Adam.05,30epochs,batch64,CPU. Reused the same
+approved corrected full-feature target adapter as the existing baseline.
+
+Full/support/random feature counts34376/199/199. Empty semantic-object counts
+0/57/185; compact models retain auxiliary supervision for those objects.
+Support loses13semantic task classes; random loses9. Feature pruning changes
+the semantic-to-auxiliary loss contribution and the number of updates at fixed
+epochs, even though the trainer and its settings remain unchanged.
+
+Human-trained hub-RDM Spearman agreement: full .1286, support -.0125, random
+.0157, human seed0reference .7537. Human reference averages four RDMs, excluding
+own seed for the human row; never aligns or averages hidden coordinates.
+Released-original hub-RDM agreement: .1347/-.0005/.0267/.7478 respectively.
+
+All234original human triplets evaluated with each of four existing frozen
+stimulus-mapping variants. Majority agreement: full62.39%,support64.53-64.96%,
+random56.41-56.84%,human seed0reference66.24%. Paired2000-draw item bootstrap
+support-minus-full95%intervals are[-5.98,+10.68]percentage points (variants0/1)
+and[-5.56,+11.11](variants2/3). These condition on one model seed and do not
+fully account for shared-object dependence. No established improvement.
+Random semantic positive recall is zero at0.5; its representation/behavior
+must not be interpreted as evidence of learned random semantic targets.
+
+Interpretation: mixed diagnostic. Behavioral point estimates improve modestly,
+but learned representation recovery worsens and source-support pruning removes
+99.42%of features. This rule is too aggressive to deploy unchanged. No threshold
+or training setting was retuned against human outcomes, no extra seeds or
+ablations launched, and no claim of faithful geometry recovery is supported.
+
+TDD RED: two new feature-selection tests failed on missing compact_pilot module.
+GREEN: both passed after implementation, enforcing distinct-object support,
+immutable inputs, fixed size-matched sampling and original feature ordering.
+Targeted regression initially17passed1skipped (matplotlib absent in base .venv).
+Rerun with existing isolated plotting dependencies:18passed in3.49s. Test files:
+`ISC-CI_LLM_validation/tests/test_isc_compact_pilot.py`,
+`ISC-CI_LLM_validation/tests/test_luna_stage1_figures.py`,
+`tests/test_luna_automated_training.py`.
+Preloaded base numpy/pandas/scipy before adding temporary plotting path, avoiding
+the incompatible temporary NumPy distribution. No environment files modified.
+
+QA:43source/checkpoint hashes preserved; reused V3-B hub exactly matches saved
+baseline export. All3744condition/mapping/item predictions retained with unique
+keys. Figure visually inspected and nonblank-pixel checked. Results, uncertainty,
+coverage, training fits, feature selections and model-specific exports saved.
+
+Reproduce into a NEW directory (entry point rejects overwrites):
+
+```bash
+env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  MPLCONFIGDIR=/private/tmp/iscci-compression-mpl \
+  .venv/bin/python ISC-CI_LLM_validation/run_isc_compact_pilot.py \
+  --output ISC-CI_LLM_validation/reports/isc_v3b_compact_pilot_NEW \
+  --plot-dependency-dir /private/tmp/iscci-compression-deps-20261201
+```
+
+### 2026-12-01: Coverage-Aware V3-B Heuristics
+
+Investigator requested testing the proposed filtering rules on current data.
+Used full350-object Luna V3-B only. Four rules: unrestricted uniform, <=8word
+uniform, concise coverage, concise coverage with soft recurrence. Conservative
+case/whitespace duplicate removal requires identical task and membership; no
+columns were actually duplicates. Concise pool28379,full34376. Coverage stage
+greedily targets3source features/object and1feature/task; ties are seeded.
+Residual soft weights are1+log(1+distinct source objects). These are transparent
+exploratory operational choices, not human-optimized or paper-mandated rules.
+
+Output: `ISC-CI_LLM_validation/reports/v3b_heuristics_20261201_v1/RESULTS.md`.
+Frozen80samples before loading human reference/outcomes:4rules x budgets
+199/500/1000/2000 x5draws,seeds20261201-20261205. Predeclared four new ISC
+models at1000features,draw0,modelseed0; did not select the best human-performing
+sample. Reused existing full V3-B and human reference models. Same original
+trainer, corrected target adapter,33automated task labels,36cues,355auxoutputs,
+1050auxpatterns,Adam.05,30epochs,batch64. No ISC-CI/newlabels/APIcalls/budgetwrites.
+
+At500features both coverage rules meet all object/task quotas in every draw;
+the coverage stage takes370-377features. At199they still leave24-31empty
+objects and missing tasks, transparently reported. At1000mean raw human-norm
+RDM rho: uniform.0794,concise.0951,coverage.2598,soft.2603,full.2986. Uniform
+scores use only finite pairs; coverage and full cover every pair. Raw triplet
+scores have many ties (full174/234); native tie-to-O2 rule preserved, undefined
+cosines remain missing and are never encoded as zero. Full-denominator scores
+and conditional scores saved separately. Selection ranges are not CIs.
+
+Single-seed trained human-triplet agreement: full62.39%,uniform55.13%,concise
+58.12%,coverage58.12-58.55%,soft57.26-57.69%,humanreference66.24%. All234trials
+and4frozen mappings retained. Hub agreement with human RDM: .1286/-.1480/.2487/
+-.0458/-.0630/.7537 respectively. Concise-only semantic recall at.5 is ZERO;
+its apparently better hub correlation is not evidence of learned semantic
+features. Coverage/soft semantic recall.2699/.2794,full.4855. Coverage rules
+retain every task and object; other1000feature models lose3tasks and14/22objects.
+
+Paired2000draw item bootstrap versusfull includeszero for every rule/variant;
+variant0coverage difference-3.85points,95%CI[-12.39,+5.56]. Conditional on one
+seed; no seed uncertainty or full shared-object dependence modeled. No rule
+establishes better behavioral performance. Fewer patterns/update counts and
+altered semantic/auxiliary output weighting remain inventory-change confounds.
+No production settings or selections revised against outcomes, no more experiments.
+
+TDD RED: initial4selection tests fail missingmodule. GREEN: pass afterimplementing;
+added deduplication and external-selection safeguards. Combined targetedregression
+24passed3.27s,with isolated plotting dependencies. Both figures PNG/PDF/SVG
+visually checked and nonblank-pixel verified. Source/output hashes verified for
+screen14inputs and training44inputs (not necessarily distinct acrossmanifests).
+Old V3-B hub export exactparity. Raw75816andtrained5616uniqueitempredictions saved.
+Existing code/outputs not deleted; compact_pilot gains optional frozen selection
+manifest with inventory/order/reserved-name validation; default oldselector kept.
+
+Reproduction commands in RESULTS.md. Postprocessing/QA command:
+
+```bash
+env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python - <<'PY'
+import numpy,pandas,scipy,sys
+sys.path.insert(0,'/private/tmp/iscci-compression-deps-20261201')
+sys.path.insert(0,'ISC-CI_LLM_validation')
+import summarize_feature_heuristics
+sys.argv=['summarize_feature_heuristics.py','--output',
+ 'ISC-CI_LLM_validation/reports/v3b_heuristics_20261201_v1']
+summarize_feature_heuristics.main()
+PY
+```
+
+### 2026-12-02: Authorized Luna V4 Source-Only V3.1 A/B/C Judging
+
+User requested all three full V3.1 conditions, no subsampling, three-judge
+procedure. Clarified authorization: **$60 ADDITIONAL for this run**. Implemented
+`leuven_expansion/luna_source_judging.py`, reusing unchanged V2 A/B/C prompts,
+`judge_pair`, `resolve_first_pass`, original schema and PaidBackend controls.
+Same Luna model/default sampling/low reasoning as generation collection; three
+prompt variants, not three different model families. No training/new task labels
+or feature completion beyond generated source cells.
+
+A35177features/37980sourcecells,B15145/20993,C31168/35019. Union84643unique
+object-feature pairs;93992condition-specific memberships. Identical pairs share
+one panel and its resolution, with explicit condition membership. Threefirstpass
+calls/pair, conditional threeadjudicators via unchanged existing rules. Original
+350IDs and metadata-disambiguated generation_target retained; no noun substitution.
+
+One existing ledger retained. Before new spending: settled$27.764449375,
+reserved$0.050640375. New totalceiling$87.81508975 = all prior accounted liabilities
+plus$60. Amendment `20261202_user_additional60_v31_ABC` backed up1.5GBledger;
+all68213old jobrows preserved with identical before/afterhash
+`1a790d7adc053f41dd3f789e7835e3976201fc82829f981b473dd114e96927d7`.
+No old reservation released. Budget helper now accepts matching explicit
+monotonic cap authorizations, streams byte-compatible job hashes, and normalizes
+WAL backups to standalone DELETE mode before read-only verification. First
+amend attempt hit WAL-backup read-only error; no cap/rows changed until fixed.
+
+TDD RED: source-only tests initially failed missingmodule. GREEN plus existing
+budget/transport/SQLite regression:39passed4.13s. Tests cover sourcepairunion,
+correct membership and integer/hash mapping, missingdata rejection, threefirst
+pass/conditionalthreeadjudicator calls, fatalbudget propagation, cap preservation,
+streamedhash parity, WALbackup and identity-schema enforcement.
+
+Failedv1smoke retained in
+`artifacts/luna_v4_source_only_v3_1_ABC_20261202_v1/`:21/23done,twoidentityecho
+failures (category parentheses omitted),cost$0.015262625. Did not accept or modify
+their scores. Freshv2response schema constrains already-required target_word and
+feature_id to singleton enums; all prompts, scale and scoring rules unchanged.
+V2 inherits the ORIGINAL cap and authorization; no budget reset or second$60.
+V2smoke23/23complete,111calls,$0.015378125,60.87%adjudication,
+mean624.41input/120.98outputtokens. Extrapolated fullrun$56.5935; tinyconditional
+forecast, not guarantee. Combinedsmokecost$0.03064075 included in$60allowance.
+
+Currentoutput `artifacts/luna_v4_source_only_v3_1_ABC_20261202_v2/` contains
+frozenprotocol/sourcehashes/units/testevidence/preflight/smokeforecast. LiveSQLite
+andreceipts remain outsideBox alongside the original authoritative localledger.
+Fullcollection launched2026-12-02 as a detached localprocess; launchmanifest
+recordsPID68468,command andtimestamp. THIS IS LAUNCHED, NOT COMPLETED.
+Hardcap checked transactionally before every request; unknownliabilities held.
+Missing sourcecells blockfinalization. Collection automatically finalizes only
+when every sourcepair has a saved valid score; it never auto-trains models.
+
+Finalexports include fullwidth ordinalwithNaNforungeneratedcells,locked>0 and
+originalcalibratedsourcepruned matrices. Existing>=1calibration reused, notrefit.
+Binarysourceimplicitzeros are NOT verifiednegatives. Provisionaladjudications
+retain auditflags without manualannotation gate. Fullfeatureinventories/350objects
+are not silently dropped based on positive support.
+
+Commands and status locations: `docs/iscci_semantic_retraining/LUNA_SOURCE_ONLY_V4.md`.
+Oldgeneration config remains historically$50; use only the new entrypoint for
+this collection. No previous result, scientific prompt, originaltraining procedure
+or taskclassification was altered. `git diff --check` clean.
+
+Launch verification: detached process alive; production SQLite contained66done
+sourcepairs, with active reserved/sent requests and no unknown/overrun states.
+Accounted new spending/reservations at that instant$0.0771045,remaining$59.9228955.
+This is a startup observation, not a final cost or completion statement. Keep
+the local computer awake/online; inspect versioned production.log for progress.
+
+### 2026-12-02: Resume Source Judging After Network Interruption
+
+User requested checking that collection is running and restarting from saved
+progress if stopped. Inspection: production stopped after3548donepairs;11unknown
+networkcalls (6RemoteDisconnected,5TimeoutError),allwithoutresponse/usage.
+Existingstate: settled$30.26549,reserved$0.0556945,remaining$57.49390525 under
+unchanged$87.81508975total/$60additionalallowance. Unknownnewcalls account
+$0.005054125heldupperliability,not released or assumeduncharged.
+
+Implemented separate `leuven_expansion/luna_source_recovery.py`, leaving frozen
+sourcecollectioncode/config/unitprotocols/prompts unchanged. Explicitcurrent
+restartrequest records one labeled replacement per interrupted logicalcall;
+slot-levelrouting preserves every other completed call and exactpayload parity.
+Originalcharges remain fullyreserved; both original/replacement may be charged.
+Backups and perrequest authorization records are retained; state-onlyexpectedhash
+verification ensures no other jobrow changes. Ineligiblefailures and exhausted
+replacementslots cannot clearHALT or triggeranotherattempt. No budgetincrease.
+
+TDD RED: newrecoverytests initiallymissingmodule. GREEN:44passed2.67s combined
+recovery/sourcejudging/budget/transport/SQLite suite. Tests verify retainedcharge,
+payloadstable slotrouting,othercompletedslot replay,wrongclassblocked,capstable,
+and no thirdattempt. Recovery operation performs no paidcalls; productionresume
+uses the same3548completedunitrows and preserved paidreceipts.
+
+Resume command and policy: `docs/iscci_semantic_retraining/LUNA_SOURCE_ONLY_V4.md`.
+Financial recovery/audit is ongoing before the verified production restart;
+do not infer completion from preparation or the saved old PID.
+
+Recovery completed:11requests quarantined with$0.005054125 fullyheld; afterhash
+`8677f0bc75e898f786b19f71d0adf2c97f3041b37025ca6ecfa63fd76172bb9d`
+matches expected state-onlytransitionhash. No APIcalls made by reconciliation.
+ResumedviawrapperPID97516,recorded in `production_resume_20261202.json`.
+Verified productionadvancedfrom3548to3592donepairs; noHALT,14sentrequests,
+remainingnewallowance$57.459108 atverification. OriginallaunchPIDis historical.
+Notcomplete; resumedandactivelyprogressing. Existing44regressiontests rerun.
+
+### 2026-12-03: Status Check and Second Bounded Network Recovery
+
+Status inquiry found25507/84643donepairs(30.13%),59136remaining. Collectorhad
+stoppedononeRemoteDisconnectedcallwithoutresponse/usage,request
+`d556ddbfbf01af6b9cbe95c7508945fe6d8d5d6df7cc2a4a67c4da729d42fa5e`,
+unitISC0120:F7547d80528305f4c2d48e621b4cc6c6f2594fa5e070708c3fce3ae46c7c65457,
+slot5. It is a firstuncertaincall,notanexhaustedreplacement. Existingbounded
+recoveryusedunderstandingrestartauthorization; noscientificcode/config/prompt
+changes. All25507completedunitsretained. Atcheck,newaccounted$17.4210955,
+remaining$42.5789045. Additional$60/projecttotal$87.81508975capsunchanged.
+Reconciliation backsupledger,holdsfullunknowncharge,recordsoneexactpayload
+replacement andarchivesmatchingHALT only afterstate-onlyhashverification.
+No paidcall sent byreconciliation itself; verifiedrestartrecord follows.
+
+Recovery succeeded:one$0.000460125unknownchargefullyheld; actualafterhash
+`1c7e16e5f626765297b951e43f57649f334a498262f3f6724b584b368e4a2130`
+equals expected state-onlytransitionhash. New localcollectorPID6384 launched
+2026-12-03,manifest `production_resume_20261203.json`. No capchange, no additional
+scientificcode or testsrequired for this repeatuse of the testedrecoverypolicy.
+
+### 2026-12-03: Explicit Restart After Combined Counting/Network Halt
+
+User explicitly requested restarting. Preserved33340donepairs;8unknowncalls,
+allRemoteDisconnectedwithoutresponse/usage,noneexhaustedreplacement. SharedHALT
+reasonwasProviderinputcountingfailedbeforepaiddispatch,not the usual accounting
+reason. Existingrecovery correctly refused treating this as the old halt.
+Newaccounted$22.577998,remaining$37.422002; capsunchanged.
+
+TDD RED: counting-halt test fails unsupportedcount_probe. GREEN: require successful
+exactproviderinputcount revalidation and frozeninputceiling before allowingthis
+specific halt to be archived. Missing/badproof cannot alterstate or clearHALT.
+All old response/receipt/slot/reservation guards unchanged. Combined regression
+45passed8.79s. No frozen scientific code/config/prompt or model/label changes.
+Recovery audit captures the original halt reason and counting proof; paidnetwork
+liabilities remain fullyheld with one labeledreplacement only. Reconciliation
+and verifiedrestart follow; no completion claim from the preparation step.
+
+Reconciliation succeeded:8networkreservations totaling$0.00368975 fullyheld,
+expected/actualafterhashboth
+`4ae6845d102c8725211ed9b93674a3b4801b463a46076a413f11ed7143f69804`.
+Exactprovidercount recheck589tokensplus256margin=845bound,below16000ceiling;
+proof/backup/originalHALT archived inruntime recoveryrecord. Cap and$37.422002
+remaining unchanged byreconciliation. Production restart launched with a fresh
+timestampedproduction_resume manifest,usingthe testedwrapper and all33340saved
+unitresults; finalprogress verification follows.
+
+Restart verified:PID34418advanced33340to33345donepairs;4requestsactive,noHALT.
+Remainingallowance$37.416572875 atverification. Resumed,notcomplete. Original
+paidresponsesreused andalluncertainchargesremainheld;no capincrease.
+
+### 2026-12-03: Continue After Nine URL-Transport Failures
+
+Explicitusercontinuationrequest. Inspected33997donepairs,9unknownURLErrorcalls
+withoutresponse/usage; alloriginalunitkeys,notexhaustedreplacements. Current
+accountedadditional$23.012242375,remaining$36.987757625. Sharedcapunchanged.
+Unknownnewliability$0.004157625 retainedinfull,not declareduncharged.
+
+TDD RED: newURLErrorhealthchecktest rejectedthisclass evenwithvalidproof.
+GREEN: boundedrecovery admitsURLError onlyafter exactprovidercount/connectivity
+recheckwithininputceiling. Existingwrongerror,receipt,payload,scope,slot,no-third-
+attemptandcapguardsunchanged. Combinedsuite46passed3.36s. No scientificprompt,
+sourceunit signatures, modelconfig, thresholds, labels or training changed.
+Reconciliationandstate-onlyauditprecede paidrestart. Restart willuseprocess-
+scopedcaffeinate-i to preventidlesleepwhilecollectorruns; no persistentOSsetting
+or promiseofuninterruptednetworkaccess. Verifiedprogressrecord follows.
+
+Recovery completed:9requests quarantined,$0.004157625 originaluppercharges held.
+Expected/actualstate-onlyafterhash
+`f681cec07c0a2453e1c6f3b2fcae08341a005c5b41a11564d55600c952c72452`.
+Providerproof731tokens+256margin=987bound; no paidcalls byreconciliation.
+Allpreflightgatespassed. Restartlaunched2026-12-03T19:01:13Z underprocess-scoped
+`caffeinate -i`,PID43403. Timestampedproduction_resumemanifestpreserved. No
+capincrease or replayofcompletedpaidresponses. Notcompleted; verifyforwardprogress.
+
+Verifiedrestart:33997to34008donepairs,33997cachedunitsskipped,requestsactive,
+noHALT;remaining$36.97663125. Collectionrunning,notcomplete. Job-scopedidle-sleep
+preventionactive; manualsleep/network/providerinterruptionsstillpossible.
+
+### 2026-12-03: Bounded Automatic Source-Judging Supervision
+
+User explicitly requested continuing and preventing repeated transient snags.
+Stoppedstate36049/84643donepairs; oneHTTP503call,withoutresponse/usage,
+request8ac2c8bc4e8364033f948155ffd804c55532e6d534a1ee445fb679a207566cc0,
+ISC0168:F0b37627171c5b2ae00b1adc26b089b46265237237b7c126fc443fdabbfe3612b,
+slot5. Newaccounted$24.4068295,remaining$35.5931705; allcapsunchanged.
+
+Implemented `luna_source_supervisor.py` around the frozen scientificcollector.
+Freecounter3attempts/2-4sdelays; automaticnetworkrecoverywith30/60/120/240/300s
+backoff. Atmost20restarts,5consecutiveinterruptionswithoutprogress. Existing
+one-labeledreplacementperuncertainpaidcall,preservedreservation/exactpayload/
+receiptchecks remainmandatory. HTTP502/503/504/520only,withfreshhealthproof.
+No401/auth,invalidresponse,identity/accountingerror,budget,unknownHALT or
+exhaustedreplacementautoretry. Purecountinghaltswithoutunknownpaidcalls require
+exactprovidercountproof,archiveHALT,modifyNOledgerrows. Freshhealthclientsavoid
+cachedcountmasqueradingasconnectivity. No scientificsources/configs/prompts,
+thresholds,labels or trainingsettingschanged. No newbudgetamendment.
+
+TDD RED: supervisor missingmodule; addedtests first. GREEN plus relatedregression
+57passed3.56s. Testscoverbackoff/resume,boundedstalls/restarts,freecountretries,
+invalidscientificresponsesnotretried,authrefusal,transientHTTPwhitelist,
+count-onlyledgerpreservation and existingaccounting/payload/capguards.
+
+Supervisedprocesslaunched2026-12-03T21:04:15Z,PID65698underprocess-scoped
+caffeinate-i; supervisor_launch timestampedmanifest and supervisor_policy.json
+recordcommandandbounds. It initiallyreconcilescurrent503beforepaidcollection.
+Notcomplete; verifiedprogress follows. Observe supervisor_status.json andevents:
+underlyingHALTcanexist DURINGautomaticbackoff/audit withoutthe supervisorbeing
+dead. Do notlaunchanoldermanualcollector while supervisoractive. Existing
+supervisor_lockpreventstwo supervisedcollectors. Currentcommandinworkflowdoc.
+
+Verifiedsupervisedrestart: initialHTTP503requestquarantinedwithitsfullreserved
+chargeheld; supervisorstatesreconciledthenrunning. Completedpairsadvanced36049
+to36211(42.78%),36049cachedunitsskipped,noHALT,7activepaidrequests. Remaining
+newallowance$35.458514375. Lateststatusnotcompletion. Bothfuturebackoffandrecovery
+are now automaticwithinrecordedlimits; seriousfailuresstillstop. No fakeprovider
+failureoradditionalbehavioralexperimentlaunchedtotestliveness.
+
+### 2026-12-03: Supervisor V2 Includes HTTP 500
+
+User askedtocontinueifstopped. Status36439/84643done(43.05%),48204remaining,
+$35.310441remainingallowance. SupervisorstoppedononeunknownHTTP500withno
+response/usage,unitISC0169:Ffad8c16831495f4ebb8b691e6bdaaaeee456f3f99461bb2caaf3d91c04d207e2,
+slot4,request1bd25ff224190901c08c2152a2dc5be65afd7c35df2892c27e2ff8dfff47368d.
+Originalunitnotreplacement: genericno-third-attempterrorwaswhitelistrejection,
+notanexhaustedslot. Added500torestrictedtransientstatuses,stillrequirefresh
+providerproofandretainfullpossiblecharge/oneexactpayloadreplacement.
+
+TDD RED: new500casefailed. GREEN:58passed4.48scombinedrecovery/supervisor/
+sourcejudging/budget/transport/SQLite suite. Versionedoperationalpolicyv2in
+supervisor_policy_v2.json; originalpolicyv1keptunchanged. No frozen scientific
+sources/config/labels/thresholds changed, no capincrease or allowance reset.
+SupervisedrestartPID84909launched2026-12-04T00:24:26Z(Dec3local),underjob-scoped
+caffeinate. Initialautomaticreconciliationprecedescollection; verifiedprogress
+follows. Budgetandseriousaccounting/datafailuresremainterminal.
+
+Verifiedsupervisorv2restart: HTTP500reservationretainedandonecallquarantined;
+supervisorreconciledthenrunning. Itemcountadvanced36439to36463(43.08%),
+noHALT,activepaidrequests,remaining$35.29026075. Notcomplete; same$60allowance,
+cachedpaidresponsesreused. HTTP500nowcoveredbyboundedautomaticrecovery.
+
+### 2026-12-05: Source-Only V4 A/B/C Collection Completed
+
+Verified84643/84643uniquesourcepairsdone,zeropending/errorunits,supervisorcomplete
+2026-12-05T23:00:52Z(18:00local),andfinalizedmanifestcomplete. No activeHALT,
+sent/unknown/overrunliabilities. Existingabandonedreservationsremainheld;none
+releasedtoforcecompletion. Additionalaccountedcostincludingheldpossiblecharges
+$56.3585275;remaining$3.6414725underuser's$60additionalallowance.
+
+All10finalizedoutputhashesandallfrozeninputhashesverifiedread-only. Finaldirectory:
+`artifacts/luna_v4_source_only_v3_1_ABC_20261202_v2/finalized/`.
+Sourceordinalsandlocked/calibratedsourceprunedmatricesforA/B/Cexported;all350
+objectsretained,zeroemptycalibratedobjectsineachcondition. Calibratedpositive
+sourcecellsA36399/37980,B20494/20993,C34285/35019. Fullfeatureinventoriesremain
+35177/15145/31168respectively. ThesearecollectionQCcounts,notbehavioralvalidation.
+62resolutionsretainneeds_human_audit/provisionalflags;notclaimedverifiedground
+truthandnomanualreviewrequiredtocompletetheautomatedcollection. Ungenerated
+cellsremainunjudged,notverifiedabsent. No modeltrainingorbehavioralexperiment
+automaticallylaunched. Collectionandfinalizationcomplete,nottrainingcomplete.
+
+### 2026-12-05: Source-Only V4 ISC Training and Automatic Comparisons Started
+
+User authorized ISCtraining aftercompletedjudging,thenhuman/othermodelcomparisons.
+Implemented `semantic_retraining/source_v4.py` / `run_source_v4_isc.py`, reusing
+original hash-pinned ISCModel.train, native.dataset, approved full-target adapter,
+nativelearningcurves, checkpoint loaders, originalscorer and bootstrap utilities.
+No scientificupstreamcode or existingreporthelpers changed; noAPI or ISC-CI.
+
+Sixnewconditions A/B/C x locked/calibrated,4seeds0-3 =24models. Existing350object
+human4seeds,sixLunaV3/V3.1conditions4each,releasedISC10 andliteralhuman10 are
+reused(48oldcheckpoints),notretrained. Frozen30epochs,batch64,Adam.05,biases,
+hub64/task16/dependent128,36tasks,355originalauxoutputs/1050patterns. Fullfeature
+inventoriesretained35177/15145/31168; nofeaturefiltering or thresholdrefitting.
+All350objects/all33semantictaskscoveredinall6matrices. All62provisionaljudgment
+flagsandexistingautomatedtaskclassificationsretained,notclaimedhumanverified.
+
+Newtrainingoutput:
+`ISC-CI_LLM_validation/artifacts/luna_v4_source_isc_20261205_v1/`.
+Automaticcomparisonoutput:
+`ISC-CI_LLM_validation/reports/luna_v4_source_isc_20261205_v1/`.
+Chainwillproduce4figuresPNG/PDF/SVG, per-seedraw/hubgeometry,234originalhuman
+tripletswithall4frozenmappings,completeitempredictions,pairedsourceparent/human/
+thresholdcontrasts andexploratorygeometry-behaviorrelationships. Nohiddencoordinate
+averaging,nomappingsfit/evaluatedonsamehumanitems. Crosseditem/seedbootstrapand
+fixed-censusseedRDMintervalsreuseexistingutilities. Oldpredictionparitygate1e-12
+plus exactchoiceparity protectsreusedbaselines. Old293-objectV2/V4notmixedinto
+matched350objectStage1analysis; originalpapercontrol/noisymappinggapsremain.
+No automaticISC-CIoradditionalcontrol-learningexperiment.
+
+TDD RED: missingnewmodule. GREEN:paired/index/source-only/label/binary/registry
+tests. Firstactualpreparecaughtoldmanifestsymlink-resolvedexternalpaths; fixed
+preservationlogicwithoutchanginginputs. Errorarchivedasprepare_path_error.
+Combinedtargetedregression21passed3.00swithisolatedplotdependencies; initial
+baseenvironmentrun19passed1skip beforeenablingplotdeps. Frozenupstream/auxiliary/
+checkpoint-hub/scorer/plot tests included. `git diff --check` clean.
+
+Joblaunched2026-12-06T03:56:58Z(Dec5local),PID29721underjob-scopedcaffeinate.
+Verifiedstatus:trainingv4_source_v3_1_A_locked,seed0,5762patterns,35532outputs.
+Actualnativelearninghasstarted; NOTalltrained/evaluatedyet. launch.json and
+status.json recordprogress; comparestagewillrunautomaticallyafter24checkpoints.
+No paidbudgetledgerwrites or newgeneration/classification/judging calls.
+Workflowcommands: `docs/iscci_semantic_retraining/LUNA_SOURCE_V4_ISC.md`.
+
+V1diagnosticfailurecaughtbeforefirstcheckpointexport: originalnativeinput is a
+two-elementlist(objects,tasks),butpost-trainingdiagnostic mistakenly slicedthe
+listasifitwereabatchtensor. Native30epochtraining itselfcompletedcorrectly;
+newdiagnostics failedshape5762vs64. No prior scientific result overwritten.
+Archivedexactimplementation in v1/source_v4_before_diagnostics_fix.py; v1logs/
+error/protocol retained. Nativeupstreamcodeandtrainingsettingsunchanged.
+
+TDD RED: addedinput-listbatchingtest reproducesrealshapeerror. GREEN: sliceeach
+inputtensorseparately; additionalnativefull-batchBCElossparityat1e-7andweight
+preservationtest. Combinedregression23passed3.17s. Freshversionedtraining/report
+namespace `luna_v4_source_isc_20261205_v2` preservesv1 unchanged. Repreparedand
+launched24-modeltrain/comparechain2026-12-06T04:01:24Z(Dec5local),PID30359.
+Currentpaths inworkflowdoc. Completionnotyetclaimed; firstcheckpointexport
+verificationfollows. No APIcalls,budgetchanges,newlabelsorISC-CItraining.
+
+V2firstcheckpointverified: A_locked seed0completein125.18s; all3exporthashes
+match,allweightsfinite,350x64hubexportexactlymatchesitscheckpoint. Semantic
+recall.36633,auxrecall.71333,trueBCE.000448588(trainingfitnotbehavioralvalidity).
+StatusadvancedtoA_lockedseed1,1of24modelscomplete. Confirmednative training,
+correcteddiagnosticsandcheckpoint/exportpathendtoendbeforeleavingjobrunning.
+Automaticcomparison/figuresqueuedafterall24; no resultclaimsforunruncomparisons.
+
+### 2026-12-06: Source-Only V4 ISC Training and Comparisons Complete
+
+Statuscomplete;all6conditions x4seeds0-3done (24newmodels),48baseline/reference
+modelsreused,total72checkpointscompared. All4figuresexportedPNG/PDF/SVG;summary,
+pairedintervals,perseedmetrics,RDMs,mappingsand79560itempredictionspresent in
+`ISC-CI_LLM_validation/reports/luna_v4_source_isc_20261205_v2/`.
+Oldpredictionspassedexactchoiceparity and1e-12marginparity. Verifiedall26report
+outputhashes. Human-tripletfigurevisuallyinspected: legiblelabels,nonoverlapping
+legendoutsideaxes,allfrozenmappingvariantsdisplayed. No oldresultsoverwritten.
+
+Humantripletagreementmeans acrossseeds,rangeover4mappingvariants:
+V4A_locked60.3-60.5%,A_calib59.8-60.0%; B_locked62.9-63.0%,B_calib63.2%;
+C_locked63.9-64.0%,C_calib60.5-60.6%. Matchedhuman64.3-64.4%,released65.2-65.3%.
+UnjudgedV3.1 A58.7-59.0%,B58.3-58.4%,C62.5-62.6%. B_calibpointgain+4.81-4.91
+points;paired95%CIstillincludeszero (variant0[-1.28,+10.90]points). C_locked
+closehumanpointestimate,notestablishedequivalence. LearnedhumanhubRDMagreement
+doesnotimprove: Aparent.121->.102/.094,B.334->.269/.268,C.191->.179/.182.
+Rawgeometrychangeslittle; geometry/behaviorremainseparate. Do notselectthreshold
+ortrainingsettingsagainsttheseexternalhumanoutcomes.
+
+Notruninthisjob:newISCcontrol-learningExperiments2/3,downstreamISC-CItraining/
+simulations,full350-objectV2,or350-objectLunacross-productV4completion. Prior
+293-objectmodelsnotmixedintothismatchedcohort. Historicalname/noisecorrespondence
+gapsremain; thisdoesnotclaimexactpublisheditempredictionreplication. Nofurther
+models,APIcallsorhuman-drivenfeatureeditsautomaticallylaunched.
+
+### 2026-12-06: Original ISC Control-Learning Comparisons
+
+User now authorized Experiments 2 and 3 on the new feature spaces. Added
+`run_luna_control_learning.py` and `semantic_retraining/luna_control_learning.py`.
+Scope: four existing semantic seeds each for human, six V3/V3.1, six V4, and
+released reference conditions: 56 models, 168 control fits (behavior, blocked,
+interleaved). No new semantic pretraining, judgments, paid calls, or ISC-CI.
+
+Source review confirmed notebook cell29 contains the 71-repeat noisy simulation
+recipe; the earlier missing-generator claim must not be repeated. Literal
+released all-network control updates and partial task-bias transfer are retained
+consistently, not confused with the separately corrected frozen-control ablation.
+Original size-only targets remapped by semantic output width; full-output loss,
+original task examples, .975 distractor, .18 stopping criterion, and five-epoch
+adaptation preserved. The 200-epoch safety cap is not an alternate convergence
+criterion. Reuse original eight-cell human comparisons, exclusions, correct-only
+log RT, ANOVAs, effect contrasts, and separately documented RoundThings geometry.
+
+TDD RED: missing module, pytest collection failed as expected. GREEN: five
+tests passed, including exact native one-epoch weight-update parity and immutable
+base state. Second RED: absent noisy_scores import; GREEN: six new tests plus
+seven existing source-V4 tests, **13 passed in 3.81s**. Tests cover dynamic target
+offsets, native prediction parity, literal transfer quirks, registry coverage,
+original contrast sign, and independent unclipped noise draws.
+
+V1 is preparation only; V2 adds original ANOVAs and human reliability before any
+scientific fits. Preflight verified all 56 checkpoints/source hashes, and the
+reused pingouin 0.5.5 installation imports successfully. V2 frozen protocol and
+source_hashes recorded. Workflow and limitations:
+`docs/iscci_semantic_retraining/LUNA_CONTROL_LEARNING.md`.
+Results are not yet claimed; launch/progress verification follows.
+
+Launched V2 at 2026-12-06T13:28:44Z (08:28 EST), PID72840, detached with
+process-scoped caffeinate. Confirmed live at 100% CPU and observed advancing
+training logs. Verified 14 completed fit records and all their output hashes:
+all 12 human controls plus V3-A seed0 behavior and blocked fits. Human behavior
+fits reached .18 in 19/25/18/18 epochs; V3-A seed0 reached it in 37. These are
+training convergence checks, NOT human-agreement results. Status advanced to
+V3-A seed0 interleaved. All 56 semantic checkpoint hashes and protected source
+hashes remain unchanged. Final human comparisons are chained after all fits.
+
+Additional end-to-end report test used an explicitly synthetic temporary fixture
+and original human preprocessing, exercising ANOVAs, bootstrap, reliability,
+cross-validated mapping error, report preservation and figure exports. Combined
+suite **14 passed in 27.22s**, with 16 upstream pingouin/pandas deprecation
+warnings only. Synthetic outputs are test fixtures, not scientific results.
+`git diff --check` clean. No paid calls or budget-ledger modifications.
+
+### Explicit Threshold Labels in Reader-Facing Reports
+
+Replaced reader-facing V4 "locked"/"calibrated" labels with "Original threshold
+(>0)" / "Stricter threshold (>=1)". Internal identifiers, checkpoints, thresholds,
+statistics and historical report files remain unchanged. Presentation-only
+exports for both latest control-learning and semantic comparisons are in their
+respective `*_threshold_labels_v2` report directories. Reproduction:
+`MPLCONFIGDIR=/private/tmp/iscci-compression-mpl .venv/bin/python ISC-CI_LLM_validation/relabel_threshold_figures.py`.
+Existing exports are intentionally not overwritten on rerun.
+
+TDD RED: missing display-label module; GREEN: explicit threshold labels tested.
+Visual QA of first exports caught Matplotlib restoring formatter text at draw;
+regression RED reproduced it, then GREEN after wrapping Text.set_text only
+within presentation rendering. Two tests passed in 2.68s. V1 presentation copies
+retain that superseded attempt; V2 is current. Used persistent cleanroom plotting
+dependencies after discovering temporary Matplotlib sources had disappeared.
+Visually checked V2 human-agreement and triplet figures: correct labels, no
+overlap. All original report file hashes verified unchanged before and after
+export. Presentation manifests record source and new output hashes. No numerical
+reanalysis, retraining, new judgments or paid calls.
+
+### GitHub Results Publication
+
+User requested publication to main. Confirmed all 168 control fits complete and
+all 56 behavior fits converged; verified all 243 control-report hashes and all
+65 protected source/checkpoint hashes. Added current results index
+`RESULTS_20261206.md`, reader-facing report copies, original numerical reports,
+pending pipeline dependencies/tests/docs, and two LFS reproducibility archives.
+Input archive: 26 files, 39,807,549 bytes; output archive: 892 files, 66,196,800
+bytes. Inventory records every archived relative path, size and SHA256. Excluded
+approximately 3.8 GB of newly trained checkpoint weights, environments, secrets,
+live accounting records and superseded presentation attempts. Original released
+reference weights remain in their separate existing reference-input archive.
+
+Targeted source-pruning, native-training, control-learning and label-rendering
+suite: **32 passed in 11.46s**, 16 upstream deprecation warnings. Verified remote
+main was at the local base before staging; no force push or history rewrite.
+Generated SVG whitespace and frozen-source terminal blank lines are preserved
+rather than invalidating recorded scientific file hashes merely for formatting.
+The pending working-tree source changes were inspected and included together
+with their dependent modules, not left as untracked imports in a results-only
+commit. No scientific outputs, thresholds or weights changed for publication.

@@ -1,0 +1,14 @@
+{
+  "version": "isc-native-only-1",
+  "output_directory": "artifacts/semantic_retraining_isc_native_20261122_v2",
+  "report_directory": "reports/semantic_retraining_isc_native_20261122_v2",
+  "conditions": ["human", "random_human", "v2", "v3_A", "v3_B", "v3_C", "v3_1_A", "v3_1_B", "v3_1_C", "v4_b_locked_v2", "v4_b_calibrated", "v4_ensemble_source_only"],
+  "reference_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "seeds": [0, 1, 2, 3],
+  "taxonomy": "configs/task_taxonomy_32_reconstructed.json",
+  "label_archive": "inputs/semantic_classification_r2_20261103_144630.tar.gz",
+  "label_archive_sha256": "7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34",
+  "crosswalk": "artifacts/semantic_retraining_human_behavior_20261103/direct/object_crosswalk.csv",
+  "reference_cache": "artifacts/semantic_retraining_upstream_faithful_20261122_v2",
+  "reference_cache_protocol_sha256": "8cbfe3d8539905bca9385102d049ce2a43bf681950645f5e9886d70d5b93e54b"
+}

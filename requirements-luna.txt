@@ -1,0 +1,6 @@
+# Use Python 3.11, matching the original ISC dependency environment.
+# Classification imports validation helpers that also import torch; installing
+# only pandas/jsonschema does not cover the complete collection pipeline.
+# Keep the existing scientific pins rather than upgrading the training stack.
+-r ISC-CI_LLM_validation/requirements-isc.txt
+jsonschema==4.26.0

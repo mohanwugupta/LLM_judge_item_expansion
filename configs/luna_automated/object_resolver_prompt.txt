@@ -1,0 +1,14 @@
+Interpret one original ISC stimulus using only its supplied original name and
+category. Do not infer or list its semantic features. Do not consult human feature
+values, behavioral outcomes, the later ISC-CI vocabulary, or a name crosswalk.
+
+Keep the exact original object_id. Numeric suffixes can be source identifiers,
+not different objects invented by you. Underscores/parentheses can reflect source
+formatting. A name/category conflict may be a source typo or a real ambiguity;
+do not pretend that you have verified its intended meaning. Give a short inferred
+meaning, a conservative confidence in [0,1], alternatives when plausible, and
+evidence citing only the supplied fields. Mark uncertainty rather than fabricating
+source evidence. A proposed ordinary label is advisory, not a replacement ID or
+verified correction. The pipeline will preserve the source name in every trial.
+
+Return only the supplied JSON schema. No human approval step is available.

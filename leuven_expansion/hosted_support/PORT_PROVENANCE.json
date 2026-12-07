@@ -1,0 +1,20 @@
+{
+  "source_repository": "abstract-task-feature-space",
+  "source_git_commit": "f8a44e65f2d1336c320ac16e43c030dabb384adf",
+  "import_date": "2026-11-23",
+  "sources_sha256": {
+    "feature_space_pilot/clients.py": "00cf5aa9445909fcca218b36c76dc26f313cd3ff92a158afefa421930af83bc1",
+    "feature_space_pilot/io.py": "036ce5308951d1f6d84ae62c7214fc4b22dbf79a64134d72425276de22632f57",
+    "feature_space_pilot/token_accounting.py": "351555324617d72da95883241a043ec9ce450e5c67e07d3635079cbb4c586b3d",
+    "feature_space_pilot/environment.py": "ccfbb1ba1a4ef0e68ea16fe14612ea8bb53d86f894930e8d678afdb66312dabd",
+    "utility_engineering_replication/budget.py": "8030f9b45690d1b9247adf98dcec7a7a1c69394fcedcb065214ee1cb093160a8",
+    "feature_space_pilot/immediate/execution.py": "16911be7eb999dd2f3e5ec9583a0f7148aa6a1b6a4ab8ffdcd1bbf5261d0da6a"
+  },
+  "adaptations": [
+    "Only generic transport, payload parsing, literal credentials and transaction journal ported; no task experiment code or prior budget authorizations",
+    "Journal canonical import redirected locally",
+    "HostedClient captures response headers; pricing/execution safety belongs to the new project controller",
+    "Token-count adapter restricted to the source provider-count protocol; no copied tokenizer data",
+    "No credentials or source .env copied"
+  ]
+}

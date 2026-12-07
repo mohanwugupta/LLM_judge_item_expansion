@@ -1,0 +1,2 @@
+# Default local environment: Luna collection and its original ISC handoff.
+-r requirements-luna.txt

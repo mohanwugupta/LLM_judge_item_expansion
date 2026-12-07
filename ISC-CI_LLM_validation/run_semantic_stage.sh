@@ -56,4 +56,4 @@ if [ -n "${CONFIG_PATH:-}" ]; then
     ARGS+=(--config "$CONFIG_PATH")
 fi
 # One requested stage only. This launcher is for a CPU training configuration.
-python ISC-CI_LLM_validation/run_semantic_retraining.py "${ARGS[@]}"
+python ISC-CI_LLM_validation/run_semantic_retraining.py --profile legacy "${ARGS[@]}"

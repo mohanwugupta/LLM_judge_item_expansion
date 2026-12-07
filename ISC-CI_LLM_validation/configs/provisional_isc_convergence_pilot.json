@@ -1,0 +1,17 @@
+{
+  "protocol": "isc-32-unreviewed-convergence-pilot-v1",
+  "allow_unreviewed": true,
+  "approval_basis": "Investigator requested training before human task-label verification; the fixed-30 diagnostic did not reach strict convergence.",
+  "archive": "inputs/semantic_classification_r2_20261103_144630.tar.gz",
+  "archive_sha256": "7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34",
+  "output_directory": "artifacts/semantic_retraining_20261103_provisional_convergence_pilot",
+  "report_directory": "reports/semantic_retraining_20261103_provisional_convergence_pilot",
+  "seeds": [0, 1, 2, 3],
+  "epochs": 1000,
+  "batch_size": 64,
+  "learning_rate": 0.01,
+  "max_seconds_per_model": 900,
+  "device": "cpu",
+  "schedule_basis": "Human-reference training-only convergence pilot, using the pre-existing PRD pilot rate 0.01 and 1000-epoch cap; no human behavioral outcomes used. Human seed 0 only.",
+  "review_status": "unreviewed human-feature task assignments; unresolved and assistant review flags retained; no fabricated approvals"
+}

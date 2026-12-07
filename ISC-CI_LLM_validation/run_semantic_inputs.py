@@ -50,6 +50,31 @@ def main():
             result = install_inputs(args.project_root, args.bundle, args.manifest)
         else:
             result = check_inputs(args.project_root, args.manifest)
+        supplement = (
+            args.project_root
+            / "ISC-CI_LLM_validation/configs/original_isc_reference_inputs.json"
+        )
+        standard = project / "ISC-CI_LLM_validation/configs/semantic_frozen_inputs.json"
+        if (
+            not args.build
+            and args.manifest.resolve() == standard.resolve()
+            and supplement.exists()
+        ):
+            extra = (
+                install_inputs(
+                    args.project_root,
+                    args.project_root
+                    / "ISC-CI_LLM_validation/inputs/original_isc_reference_inputs.tar.gz",
+                    supplement,
+                )
+                if args.install
+                else check_inputs(args.project_root, supplement)
+            )
+            result["original_isc_reference"] = extra
+            result["passed"] = result["passed"] and extra["passed"]
+            for key in ["verified", "installed", "files"]:
+                if key in result and key in extra:
+                    result[key] += extra[key]
         print(json.dumps(result, indent=2))
         return 0 if result["passed"] else 2
     except (ValueError, OSError, KeyError) as error:

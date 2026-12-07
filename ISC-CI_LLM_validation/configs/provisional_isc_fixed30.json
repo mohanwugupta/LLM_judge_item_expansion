@@ -1,0 +1,20 @@
+{
+  "protocol": "isc-32-unreviewed-fixed-budget-v1",
+  "allow_unreviewed": true,
+  "approval_basis": "Investigator explicitly requested training before human feature-task verification on 2026-11-03.",
+  "archive": "inputs/semantic_classification_r2_20261103_144630.tar.gz",
+  "archive_sha256": "7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34",
+  "output_directory": "artifacts/semantic_retraining_20261103_provisional_fixed30",
+  "report_directory": "reports/semantic_retraining_20261103_provisional_fixed30",
+  "seeds": [0, 1, 2, 3],
+  "epochs": 30,
+  "batch_size": 64,
+  "learning_rate": 0.05,
+  "max_seconds_per_model": 900,
+  "device": "cpu",
+  "schedule_basis": "Exploratory fixed budget specified by original ISC notebook/load_isc_models: 30 epochs, batch 64, Adam 0.05. Not a converged production schedule; no behavioral results used.",
+  "original_rsa_bootstrap_draws": 10000,
+  "statistical_replication_tolerance": 0.05,
+  "default_workers": 4,
+  "review_status": "unreviewed; retain all Qwen task IDs and uncertainty; human verification afterward; retrain after any assignment change"
+}

@@ -1,0 +1,86 @@
+{
+  "protocol": "isc-stage1-luna-automated-2",
+  "output_directory": "artifacts/isc_stage1_luna_automated_20261123_v2",
+  "budget_ledger": "artifacts/isc_stage1_luna_budget/accounting.sqlite3",
+  "budget_cap_usd": 50,
+  "authorization": {
+    "authorized_by": "user",
+    "date": "2026-11-23",
+    "record": "Increase total project budget from $25 to $50 including money already spent; automate all scientific review stages",
+    "scope": "Original 350-object V3 and V3.1 A/B/C, automated classification/adjudication and QC; V2 audit only",
+    "total_usd": 50
+  },
+  "provider": "openai_compatible",
+  "model_id": "gpt-6-luna",
+  "revision": "gpt-6-luna",
+  "immutable_snapshot_verified": false,
+  "base_url": "https://api.openai.com/v1",
+  "api_format": "responses",
+  "api_key_env": "OPENAI_API_KEY",
+  "reasoning_effort": "low",
+  "supports_temperature": false,
+  "supports_seed": false,
+  "supports_structured_outputs": true,
+  "max_input_tokens": 16000,
+  "timeout_seconds": 90,
+  "max_output_tokens": {
+    "generation": 700,
+    "judgment": 700,
+    "classification": 2048,
+    "resolution": 512,
+    "adjudication": 2048
+  },
+  "max_attempts_per_unit": 2,
+  "workers": 4,
+  "max_requests_per_second": 4,
+  "token_counting": {
+    "method": "provider_count_required_v1",
+    "framing_margin_tokens": 256
+  },
+  "prices": {
+    "input_per_million": 0.1,
+    "cached_input_per_million": 0.01,
+    "cache_write_per_million": 0.125,
+    "output_per_million": 0.5,
+    "accounted_input_upper_rate_per_million": 0.125,
+    "accounting_policy": "Conservative upper cost: all input tokens at max standard input/cache-write rate; no cache discounts assumed; reasoning included in output, not double counted",
+    "verified_at": "2026-11-23",
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  },
+  "capability_source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+  "task_specification": "configs/stage1_collection.json",
+  "training_authorized": false,
+  "amendment_id": "20261123_user_total50",
+  "manual_review_required": false,
+  "classification_batch_size": 8,
+  "expected_unique_features": 30000,
+  "expected_uncertain_fraction": 0.2,
+  "expected_invalid_retry_fraction": 0.02,
+  "v2_full_collection_enabled": false,
+  "source_collection_config": "configs/stage1_luna_collection.json",
+  "original_isc_source": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl",
+  "original_isc_sha256": {
+    "analysis.py": "8aef85c38dc0b302c4fd8aa415dd4beebdc185f44bc7da7b4152942ef94f4106",
+    "data.py": "0ff1f8a168c69d8c527f200b138f6e5d944417a7b9b4555e8d02c1dc5801f893",
+    "data/leuven_rum_nozeroes.ex": "f91a3e3a5af19b35e51f5fb5a77a9e8a34756ad8f63c67408eddc609a11e9aeb",
+    "data/leuven_size.csv": "13725c29979ffa24518c19a08c1fc97365a381cbfa89c955a70a78ee78d73630",
+    "data/object_features_in_context.pkl": "57cbf58d4e2cf98b34a3a29b2b8ed6a5552fdf90aaf6a154cfac790ea3e33c49",
+    "models.py": "dfe42e77d70e32e6fac266bb97077adddfa1d1895ade77959d78c421c69d3c6c",
+    "utils.py": "2a5b888c3526958b1529008ca8351d9cef5472a6f763cc9841be78e2816a6cd9"
+  },
+  "training_recipe": {
+    "epochs": 30,
+    "batch_size": 64,
+    "learning_rate": 0.05,
+    "biases": true,
+    "hub": 64,
+    "task": 16,
+    "dependent": 128,
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

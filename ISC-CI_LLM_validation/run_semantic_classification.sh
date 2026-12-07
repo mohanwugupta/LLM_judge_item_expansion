@@ -70,10 +70,10 @@ RUNNER=ISC-CI_LLM_validation/run_semantic_retraining.py
 # Restore missing frozen inputs only; matching files are verified and conflicts stop the job.
 python ISC-CI_LLM_validation/run_semantic_inputs.py --install
 # Fail on missing matrices, upstream data, package/tests, or stale originals before loading Qwen.
-python "$RUNNER" --stage prepare --config "$CONFIG_PATH" --output-dir "$OUTPUT_DIR"
-python "$RUNNER" --stage preflight --config "$CONFIG_PATH" --output-dir "$OUTPUT_DIR"
+python "$RUNNER" --profile legacy --stage prepare --config "$CONFIG_PATH" --output-dir "$OUTPUT_DIR"
+python "$RUNNER" --profile legacy --stage preflight --config "$CONFIG_PATH" --output-dir "$OUTPUT_DIR"
 # Hash all actual local weight shards, not an unverified model-name string.
-python "$RUNNER" --stage fingerprint --config "$CONFIG_PATH" --model-path "$MODEL_PATH" --output-dir "$OUTPUT_DIR"
+python "$RUNNER" --profile legacy --stage fingerprint --config "$CONFIG_PATH" --model-path "$MODEL_PATH" --output-dir "$OUTPUT_DIR"
 
 python -m vllm.entrypoints.openai.api_server \
     --model "$MODEL_PATH" \
@@ -118,10 +118,10 @@ if [ "$INCLUDE_DEFERRED" = 1 ]; then
     ARGS+=(--include-deferred)
 fi
 if [ "$SMOKE_TEST" = 1 ]; then
-    python "$RUNNER" --stage classify-smoke "${ARGS[@]}"
+    python "$RUNNER" --profile legacy --stage classify-smoke "${ARGS[@]}"
 else
     if [ "$CLASSIFY_CONDITION" != all ]; then
         ARGS+=(--condition "$CLASSIFY_CONDITION")
     fi
-    python "$RUNNER" --stage classify "${ARGS[@]}"
+    python "$RUNNER" --profile legacy --stage classify "${ARGS[@]}"
 fi

@@ -24,6 +24,7 @@ class TrainingConfig:
     stopping: str = "convergence"
     device: str = "cpu"
     chunk_size: int = 4096
+    biases: bool = False
 
     def __post_init__(self):
         if (
@@ -40,6 +41,8 @@ class TrainingConfig:
             raise ValueError("Unknown stopping rule or invalid maximum error")
         if self.chunk_size < 1:
             raise ValueError("chunk_size must be positive")
+        if type(self.biases) is not bool:
+            raise ValueError("biases must be boolean")
 
 
 def output_chunks(model, inputs, chunk_size):
@@ -171,6 +174,7 @@ def fit(
             ),
             "feature_tasks": dataset.feature_tasks.tolist(),
             "task_count": dataset.task_count,
+            "pairs": digest(dataset.pairs.tolist()),
         }
     )
     torch.manual_seed(seed)
@@ -180,6 +184,7 @@ def fit(
         len(dataset.feature_ids),
         dataset.task_count,
         device=config.device,
+        biases=config.biases,
     )
     optimizer = torch.optim.Adam(model.parameters(), lr=config.learning_rate)
     epoch, updates, cursor, order, history = 0, 0, 0, None, []

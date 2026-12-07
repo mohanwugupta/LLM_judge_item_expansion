@@ -1,0 +1,11 @@
+{
+  "bundle_sha256": "0a804895947c9467759917089b30f00fe776f98e56d57a254dcaaa2c899a7163",
+  "files": [
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_human_behavior_20261103/direct/object_crosswalk.csv",
+      "sha256": "c21e6d273e2a8075cac975f3b824cd2c03b5f5be7e85d85fb81e544f46210e9b",
+      "size": 37974
+    }
+  ],
+  "version": 1
+}

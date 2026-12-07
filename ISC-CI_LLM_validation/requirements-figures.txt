@@ -1,0 +1,2 @@
+# Reporting only; install alongside the existing pinned training requirements.
+matplotlib==3.10.7

@@ -1,0 +1,76 @@
+{
+  "bundle_sha256": "1fcd37d183a6d16cb34aef17ebf78e197470fd35b77ffd480c5f6679d845e3d2",
+  "files": [
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/Simulations.ipynb",
+      "sha256": "26f1b074e091e08faa9d8ed80c9256e5459aade8365d11c7042aea2513d179a4",
+      "size": 246574
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/analysis.py",
+      "sha256": "8aef85c38dc0b302c4fd8aa415dd4beebdc185f44bc7da7b4152942ef94f4106",
+      "size": 19647
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/data/leuven_size.csv",
+      "sha256": "13725c29979ffa24518c19a08c1fc97365a381cbfa89c955a70a78ee78d73630",
+      "size": 8732
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/data/object_features_in_context.pkl",
+      "sha256": "57cbf58d4e2cf98b34a3a29b2b8ed6a5552fdf90aaf6a154cfac790ea3e33c49",
+      "size": 6822401
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_0.torch",
+      "sha256": "06e982eead339ffeb7232d09737ccd488934daa27829f86580fdf9ac370664ed",
+      "size": 2385969
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_1.torch",
+      "sha256": "c239792fabd248298b42c956098dd5e7c59f676394b2bd13d323ea04b39c19b0",
+      "size": 2385969
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_2.torch",
+      "sha256": "649b987a12c2c012f6575a5c15bf9356103385c73b3d34d39d29a51a9190125f",
+      "size": 2385969
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_3.torch",
+      "sha256": "a16a91d22725fed494ea3e62e39ef96cff39f481763fe8184fa42a9f64593e90",
+      "size": 2385913
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_4.torch",
+      "sha256": "85dc775dc604ee8407fe080bd5bad4af8005a77b226e2695f5a5b5f193863ecd",
+      "size": 2385969
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_5.torch",
+      "sha256": "0fdc83cebc1497e530deab1b5551be2c6418efc9a0fcf87e404939a5f763ce7b",
+      "size": 2385913
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_6.torch",
+      "sha256": "a298cbf297d4d9cdb8b1a73ceb47fa8272acd168eaf1f122c50a530068e6bb19",
+      "size": 2385913
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_7.torch",
+      "sha256": "288f16338afab2726b6711a0bb647e1b85b9e7e1989e5ad25172ad1461a2353f",
+      "size": 2385913
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_8.torch",
+      "sha256": "94352370d1448b91a00e724c2b1b8a8fc509ec3417e8d975406ffe1285b2e30b",
+      "size": 2385913
+    },
+    {
+      "path": "ISC-CI_LLM_validation/upstream/IntegratedSemanticsControl/models/csc_model_9.torch",
+      "sha256": "6a733bdffabfb98a644d16b07442636963d92a01eb25c8e4ccca8a45226f7a70",
+      "size": 2385913
+    }
+  ],
+  "version": 1
+}

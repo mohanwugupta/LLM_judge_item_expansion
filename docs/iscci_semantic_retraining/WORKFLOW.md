@@ -1,5 +1,66 @@
 # Independent ISC Semantic Retraining
 
+**Historical workflow.** The current primary implementation uses the original
+ISC trainer directly. Use [ISC_TRAINING.md](ISC_TRAINING.md) for commands and
+current scope. Pre-cleanup code/configs/docs are snapshotted under
+`ISC-CI_LLM_validation/archive/isc_history_20261122/`; older results remain
+available through compatibility links. Gates and commands below describe older
+experiments, not the current default training path.
+
+## Full ISC Replication Check
+
+At the investigator's request, further alternative-feature training is on hold
+until the complete original ISC experiment check is reviewed. See
+[ISC_PAPER_REPLICATION.md](ISC_PAPER_REPLICATION.md): available statistical
+reanalyses pass, but control-training and manuscript/release provenance gaps
+prevent claiming full-paper replication. The default native `train` command now
+fails closed on this separate full-ISC gate. Prior fits and core-RSA results
+remain unchanged; this is not an ISC-CI requirement.
+
+## Current Scope: ISC Only
+
+The investigator clarified on 2026-11-22 that the present correction concerns
+**ISC training, not downstream ISC-CI**. Core native ISC RSA has reproduced;
+downstream gate failures are not failures of that ISC result. Other original
+ISC control/behavioral simulations are listed separately in the native report.
+See [ISC_TRAINING_PIPELINE_DIFF.md](ISC_TRAINING_PIPELINE_DIFF.md) for the
+source-level comparison and recommended small upstream-native training boundary.
+The subsequent authorized implementation now makes **native ISC-only training
+the default**. See [NATIVE_ISC_WORKFLOW.md](NATIVE_ISC_WORKFLOW.md) for current
+commands, complete Qwen coverage, independent original-human replication and
+archive compatibility. Historical scientific gates/configurations remain unchanged.
+
+## Historical Joint Profile
+
+The preserved joint study uses `run_semantic_retraining.py --profile upstream-faithful`.
+This reconstructs native original ISC before fresh downstream ISC-CI, then permits
+separately labeled current-matrix/Qwen-label training only after replication gates
+pass. See [UPSTREAM_FAITHFUL_PIPELINE.md](UPSTREAM_FAITHFUL_PIPELINE.md).
+Old commands and frozen configurations below remain reproducibility references;
+they are not silently changed to mean the new profile.
+
+**Historical joint-study status:** original ISC core RSA reproduced with ten fresh native
+fits. Fresh ISC -> ISC-CI failed three of 33 frozen behavioral checks, so new
+adapted human/Qwen training in that joint profile remains blocked. All original scorer parity checks
+passed. This does not block the newly authorized ISC-only profile or establish
+its success/failure on the original ISC simulations.
+
+## Provisional Training Completed
+
+The investigator authorized training before human task-label verification on
+2026-11-03. The separate provisional arm now has **48/48 converged models**, four
+seeds for each enabled source. Historical original-ISC controls were also trained
+through the same pipeline, with an explicitly labeled matched-ten-seed follow-up.
+Standard reviewed gates remain unchanged. See
+[Provisional Training](PROVISIONAL_TRAINING.md) for approvals, budgets, source
+parity, original-RSA replication, limitations and reproducible commands.
+
+Primary results:
+`ISC-CI_LLM_validation/reports/semantic_retraining_20261103_provisional_convergence/RESULTS.md`.
+This is semantic ISC training, not yet downstream ISC-CI behavioral validation.
+The input installer now also verifies/restores a separate 14-file original-ISC
+reference supplement; the old 345-file bundle itself is unchanged.
+
 ## Scope and Status
 
 This is a separate, versioned extension, not a replacement of completed results.
@@ -16,6 +77,24 @@ intentionally **unlocked** until a training-only human pilot and resource checks
 justify it. Code completion is not completion of the scientific experiment.
 
 ## Current R2 Rerun
+
+**Latest retrieved run (2026-11-03):** task classification completed all 2,751
+enabled descriptions, but no human reviews are filled. The read-only audit found
+43 targeted confident-label concerns (not an error-rate estimate), including 15
+outside the existing 649-item template. Review those too before freeze/training.
+Report: `ISC-CI_LLM_validation/reports/semantic_retraining_r2_label_audit_20261103_144630/AUDIT.md`.
+Reproduce the inspection without extracting or modifying the source archive:
+
+```bash
+python ISC-CI_LLM_validation/audit_semantic_classification_r2.py \
+  --archive ISC-CI_LLM_validation/inputs/semantic_classification_r2_20261103_144630.tar.gz \
+  --expected-sha256 7fe7e9ffc7cbaed52a56387b559a305c5f3708042e06b851139d3b105d10bf34 \
+  --output-dir ISC-CI_LLM_validation/reports/semantic_retraining_r2_label_audit_recheck
+```
+
+Use a fresh output directory for each audit; it refuses to overwrite an existing
+report. The supplemental_review.csv is a separate blank approval template for
+the fifteen additional cases, not approved assignments or a replaced archive.
 
 The CLI and both Slurm launchers default to
 `configs/semantic_retraining_r2.json`, writing to
@@ -597,3 +676,23 @@ similarity, feature-space transfer, crossed human behavior, and prespecified
 contrast intervals. Semantic RDM panels display ranked cosine dissimilarity so
 the sigmoid offset does not obscure relative structure. Missing results stay
 missing; reports do not invent plots or numerical outcomes.
+
+## November 2026 Human Comparisons
+
+`PRD_ISC_Human_comps.md` defines a separate frozen study using existing converged
+Stage1 encoders, not the earlier196-pair factorial plan. Its entry point is
+`run_isc_human_comparisons.py`; see [HUMAN_COMPARISONS.md](HUMAN_COMPARISONS.md).
+The new original behavioral fidelity gate passed before cohort training.
+This study pins12 matched sources (48 paired seeds) and six focused crosses
+(24 paired seeds), with no Stage1 retraining or deferred large V4 ensembles.
+Outputs are versioned under `semantic_retraining_human_behavior_20261103`.
+Do not use the older factorial launcher to reproduce this narrower design.
+
+## Encoder Mechanism Diagnostics
+
+`PRD_ISC_encoder_diff.md` is implemented by `run_isc_encoder_diagnostics.py` in
+the separate `semantic_retraining_encoder_diagnostics_20261103` namespace.
+See [ENCODER_DIAGNOSTICS.md](ENCODER_DIAGNOSTICS.md) for diagnostic-only,
+training, evaluation-only and report commands, verified-metadata limitations,
+blocked taxonomy restoration and the separately labeled exploratory probes.
+The default command performs diagnostics only; it does not train models.

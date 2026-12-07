@@ -1,5 +1,30 @@
 # ISC-CI LLM Validation
 
+## Current Full-Domain Results
+
+The full 350-object Luna V3/V3.1 and source-only V4 semantic training and original
+ISC control-learning comparisons are complete. All 168 control fits finished;
+all 56 Experiment 3 fits reached the original stopping criterion. These are ISC,
+not new ISC-CI experiments. Start with
+[RESULTS_20261206.md](../docs/iscci_semantic_retraining/RESULTS_20261206.md)
+for current figures, inputs, item-level outputs and reproduction instructions.
+Reader-facing figures now state "Original threshold (>0)" and "Stricter
+threshold (>=1)"; internal condition IDs and numerical results are unchanged.
+Older dated readiness and authorization statements below describe historical
+workflows, not the completion status of these new full-domain runs.
+
+## Luna API Collection
+
+The automated hosted Luna backend is documented in
+[LUNA_AUTOMATED.md](../docs/iscci_semantic_retraining/LUNA_AUTOMATED.md).
+It uses all original 350 object IDs, six prompts, automated 33-class labels/QC
+and the existing shared ledger with its separately recorded authorizations.
+No scientific human-review stage remains. V3/V3.1 collection has completed.
+New data live under `artifacts/isc_stage1_luna_automated_20261123_v2/`.
+Qwen outputs and original ISC training code remain separate and unchanged.
+The preserved v1 smoke/history is in
+[LUNA_COLLECTION.md](../docs/iscci_semantic_retraining/LUNA_COLLECTION.md).
+
 ## Stage 1 Collection
 
 The separate V2/V3/V3.1 full-domain collection workflow is implemented in
@@ -11,21 +36,44 @@ the original 350 objects, collects no V4 ensembles and never trains a model.
 Production waits for 26 identity reviews; V2 also requires a verified original
 2541-feature text dictionary. Smoke can run first in an isolated namespace.
 
-**Stage 1 correction:** the historical retraining commands below do not
-implement the corrected full-domain comparison. Use the collection guide
-above for the new workflow; no new model training is authorized by it.
+## Current ISC Training
 
-The independent semantic-retraining extension is under `semantic_retraining/`.
-See `../docs/iscci_semantic_retraining/AUDIT.md` and `SCRATCHPAD.md` in that
-documentation directory for staged implementation status and investigator decisions.
-It uses an explicitly approved 32-class taxonomy reconstruction and corrected
-complete targets; it does not modify or replace any completed experiment. Real
-classification review and the semantic training pilot are still required.
-Run instructions, cluster smoke jobs, review/freeze steps, and the phased
-56-encoder / 784-ISC-CI design are in
-`../docs/iscci_semantic_retraining/WORKFLOW.md`. The entry point is
-`python ISC-CI_LLM_validation/run_semantic_retraining.py --stage plan --phase 3 --dry-run`
-from the project root. No expensive stages run automatically.
+**Stage 1 correction pending (2026-11-22):** the adapted 293-object matrices below
+are restricted-data diagnostics, not a matched replacement for original semantic
+pretraining. The separate `original_human` reference already uses all 350 objects.
+Do not launch another adapted run for the source-only comparison until the
+[dataset correction plan](../docs/iscci_semantic_retraining/STAGE1_DATASET_CORRECTION_PLAN.md)
+is reviewed and implemented. The commands below document the frozen v1 workflow;
+no training code/configuration has been changed by the audit.
+
+Use the **original ISC training engine** through `isc_training.py`, with
+`configs/isc_training.json`. The model constructor, initialization, optimizer,
+loss and training method are imported directly from the pinned original release.
+Only the data adapter changes for our feature spaces. No ISC-CI stage runs here.
+
+```bash
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage reference
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage train --allow-unreviewed
+python ISC-CI_LLM_validation/run_semantic_retraining.py --stage report
+```
+
+The first command trains ten original-human references and checks core RSA.
+The second trains four seeds per enabled feature space using the same original
+trainer. Qwen labels are complete but unreviewed; the flag makes that explicit.
+Full V4 ensembles remain deferred. Default stage is `plan`, not training.
+
+Setup, exact scope and cluster commands:
+[`ISC_TRAINING.md`](../docs/iscci_semantic_retraining/ISC_TRAINING.md).
+Historical ISC outputs have moved into
+[`archive/isc_history_20261122/`](archive/isc_history_20261122/INDEX.md), with
+compatibility links and checksums; the old code/docs are snapshotted there.
+Frozen source modules remain at recorded paths only for data helpers and
+historical reproducibility. Older workflows require explicit legacy profiles.
+
+## Earlier ISC-CI Results
+
+The results below are historical ISC-CI validation, not the current ISC trainer.
+Their inputs, checkpoints and reported results are preserved.
 
 The latest figures add the investigator-approved four-seed human-sized random-feature
 control: `reports/v4_20261028_random_control/figures_final/INDEX.md`.
@@ -56,7 +104,7 @@ The reporting-only figure package is in `reports/v4_20261002/figures_final/`.
 See `FINAL_FIGURES.md` for the one-command renderer, source-data exports, and
 uncertainty definitions. It does not run judgments, training, or model inference.
 
-## Run Order
+## Historical ISC-CI Run Order
 
 ```bash
 python consolidate_v3.py

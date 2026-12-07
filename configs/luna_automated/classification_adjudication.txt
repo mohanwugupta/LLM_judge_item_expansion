@@ -1,0 +1,7 @@
+This is the automatic ambiguity adjudication pass. Use the same supplied 33-class
+definitions and the exact feature text. Compare the initial candidate and plausible
+neighboring classes, retaining uncertainty if the wording remains ambiguous or is
+outside the inventory. Choose the closest supported task ID; do not create a new
+class or force certainty. The initial label and both explanations are retained.
+Do not use object memberships, human judgments, feature frequency or behavioral
+results. These are automated annotations, not verified original ISC assignments.
