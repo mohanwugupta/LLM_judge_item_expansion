@@ -1,0 +1,1 @@
+Paired condition/seed/item contrasts use unchanged original paper statistics. For thematic/nonmonotonicity, paper_statistic is argument2 preference, NOT directional accuracy. Overview directional agreements are separately labeled. Macros are descriptive dataset averages. No epochs or thresholds selected from these results.

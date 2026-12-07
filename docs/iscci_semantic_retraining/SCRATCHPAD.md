@@ -5084,3 +5084,24 @@ next seed training. The extra whole-directory pytest attempt encountered missing
 a full-suite pass. Focused tests above use the existing persistent plotting
 environment when needed and passed. Staged paths/credential-pattern scan found
 no environment files, API receipts, budget ledgers or recognizable API secrets.
+
+### Completed No-Prevalence Sensitivity Publication
+
+All52 new400-epoch fits and eight reference evaluations completed, including
+paired comparisons against matched filtered conditions. Original scorer parity
+120/120. Aggregate and verified-object statistics, per-item predictions, figures,
+and qualitative per-condition/seed exports are complete. Generally worse Luna
+prediction without the cutoff: V4-B original-threshold mean similarity r
+.447->.230; induction r .447->.373. Nonmonotonicity argument2 preference
+63.8%->20.9%; human49.4%->12.2%; released79.7% unchanged. These are descriptive
+comparisons, not a unique causal attribution to feature rarity. Keep sampling
+and finite-training-exposure confounds explicit. No default settings changed.
+
+Publication adds the complete result tables/figures and LFS aggregate item
+exports, plus `inputs/iscci_no_prevalence_20261207_outputs.tar.gz` containing
+52 checkpoints, metrics/shot counts, expanded matrices and original behavioral
+trial exports. Per-file SHA256 inventory accompanies it. Reuse original frozen
+epoch40 embeddings and reference archives. Exclude diagnostic-only models,
+live launch/log records, regenerable probe caches, credentials and API ledgers.
+Verify original report, paired-comparison and52 completed-model manifests before
+publication. No retraining or behavioral rerun performed for this push.
