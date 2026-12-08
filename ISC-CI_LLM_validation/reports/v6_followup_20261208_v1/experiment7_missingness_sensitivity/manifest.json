@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_missingness_sensitivity/RESULTS.md": "e02671f33df3f94ca563921f33474a3b42f5e8a88856ff9e34486bc1647b4b50",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_missingness_sensitivity/missing_cells.csv": "0977fa2daa98119a6f31b6ad275f7bdc88fa44361d4208e7977fb4c75b791211",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_missingness_sensitivity/unknown_outcome_recall_bounds.csv": "cba0854e68a840fe5b649d713da8aef229f65ffdc7c62e25fa270bb42b663a5f"
+  },
+  "no_paid_calls": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/v6_followup_20261208_v1/feature_first_collection/main_predictions.csv.gz": "9a5c16e97cc62ba6a1465c0d90d0318e4cf1a1f59d0f558fa8ffec7080cdcd17",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_plan_only/sampled_association_regions.csv.gz": "7accf6d1d2627f54e100133cf5ad79963175ab53ab2217edbdc4f0ded0e6493f",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/semantic_retraining/v6_followup_missingness.py": "06e361d63649f2211d4e92f2373bf66b80413decaeb18283df8cbf0ddeadc199"
+  }
+}

@@ -1,0 +1,567 @@
+[
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.01140707000693138,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": false,
+    "draw": 0,
+    "eligible_cells": 4431460,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 57780,
+    "matrix_sha256": "df43ae3f86ae63b9fe516f3f2765e54da6dfb73565357f8712e0fac2509fd49e",
+    "method": "Uniform subset without replacement",
+    "mode": "global",
+    "object_degree_l1_deviation": 13834,
+    "seed": 20261300,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.01174373700366373,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": false,
+    "draw": 1,
+    "eligible_cells": 4431460,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 57928,
+    "matrix_sha256": "9001cf2c996788bb91ff156cf9d796f66a9f35f7a7149e37b77dca64853957e4",
+    "method": "Uniform subset without replacement",
+    "mode": "global",
+    "object_degree_l1_deviation": 14250,
+    "seed": 20261301,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.01140707000693138,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": false,
+    "draw": 2,
+    "eligible_cells": 4431460,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 57908,
+    "matrix_sha256": "eb63d27d047ebe3ead64d99f7a2fb41b84441223af888c87e9086ffaca494eb9",
+    "method": "Uniform subset without replacement",
+    "mode": "global",
+    "object_degree_l1_deviation": 14512,
+    "seed": 20261302,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.011486285770868403,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": false,
+    "draw": 3,
+    "eligible_cells": 4431460,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 58124,
+    "matrix_sha256": "4f8a3665c0bb640af2504db47fe424a198e651ef6d8bdb2d4fc249edd2423bbf",
+    "method": "Uniform subset without replacement",
+    "mode": "global",
+    "object_degree_l1_deviation": 14356,
+    "seed": 20261303,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.011129814833151798,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": false,
+    "draw": 4,
+    "eligible_cells": 4431460,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 58402,
+    "matrix_sha256": "dde6421486a06d881dea0c32146916a6c3625f09ad92d35d923af337206fb585",
+    "method": "Uniform subset without replacement",
+    "mode": "global",
+    "object_degree_l1_deviation": 14486,
+    "seed": 20261304,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.33993464699475195,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 0,
+    "eligible_cells": 147384,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 41292,
+    "matrix_sha256": "28703e3cfb6a8e65720c1ba4ce2c4fa60df206312d53befe1ec336cbb55d231c",
+    "method": "Uniform subset without replacement",
+    "mode": "k10",
+    "object_degree_l1_deviation": 12956,
+    "seed": 20261300,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.34147935439152394,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 1,
+    "eligible_cells": 147384,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 41520,
+    "matrix_sha256": "f8cdf593d6c2d3f4bbd961f5f30ee69a72e7948896321e290c1e494005b782f3",
+    "method": "Uniform subset without replacement",
+    "mode": "k10",
+    "object_degree_l1_deviation": 13200,
+    "seed": 20261301,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.3433805327260125,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 2,
+    "eligible_cells": 147384,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 41288,
+    "matrix_sha256": "bfd821f353f418b38b0183a447722ff27b8d0ce42eb3ddebe43e1f47735db6f5",
+    "method": "Uniform subset without replacement",
+    "mode": "k10",
+    "object_degree_l1_deviation": 13104,
+    "seed": 20261302,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.34258837508664225,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 3,
+    "eligible_cells": 147384,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 41470,
+    "matrix_sha256": "2a61901416cf90eb4bf6683a8abf60c92617a1a81b814f68a8bb0f91ec6eca70",
+    "method": "Uniform subset without replacement",
+    "mode": "k10",
+    "object_degree_l1_deviation": 13012,
+    "seed": 20261303,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": null,
+    "actual_edge_overlap": 0.33951876423408256,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 4,
+    "eligible_cells": 147384,
+    "exact_feature_margins": false,
+    "exact_object_margins": false,
+    "feature_degree_l1_deviation": 41198,
+    "matrix_sha256": "a85e471fcd2c74afefe0f5c22daaeb78a2cd82890b689c20793abf073420ee39",
+    "method": "Uniform subset without replacement",
+    "mode": "k10",
+    "object_degree_l1_deviation": 13226,
+    "seed": 20261304,
+    "synthetic_not_judgments": true
+  },
+  {
+    "accepted_swaps": 504950,
+    "actual_edge_overlap": 0.6814140013862758,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 0,
+    "edge_fraction_changed": 0.3185859986137241,
+    "eligible_cells": 147384,
+    "exact_feature_margins": true,
+    "exact_object_margins": true,
+    "exact_projected_feature_margins": true,
+    "exact_retention_stratum_row_margins": true,
+    "feature_degree_l1_deviation": 0,
+    "matrix_sha256": "4099e56847b2bf1d32d29a6d5ae9597e025b096bc88b62cff5592e963e83e77e",
+    "method": "Uniform static eligible row-pair/retention-stratum; uniform checkerboard endpoints; symmetric reversible swaps. Finite chain, structural zeros and irreducibility not guaranteed; no claim of uniform independent null draw.",
+    "mode": "margin_k10",
+    "object_degree_l1_deviation": 0,
+    "proposals": 992222,
+    "seed": 20261300,
+    "static_eligible_row_pairs": 38617,
+    "synthetic_not_judgments": true,
+    "target_swaps": 504950,
+    "trace": [
+      {
+        "accepted": 50495,
+        "edge_fraction_changed": 0.25279730666402617,
+        "proposals": 98543
+      },
+      {
+        "accepted": 100990,
+        "edge_fraction_changed": 0.2924447965145064,
+        "proposals": 198587
+      },
+      {
+        "accepted": 151485,
+        "edge_fraction_changed": 0.30490147539360335,
+        "proposals": 297583
+      },
+      {
+        "accepted": 201980,
+        "edge_fraction_changed": 0.3127834439053372,
+        "proposals": 396836
+      },
+      {
+        "accepted": 252475,
+        "edge_fraction_changed": 0.3152391325873849,
+        "proposals": 496507
+      },
+      {
+        "accepted": 302970,
+        "edge_fraction_changed": 0.3159520744628181,
+        "proposals": 595654
+      },
+      {
+        "accepted": 353465,
+        "edge_fraction_changed": 0.31670462422021983,
+        "proposals": 695085
+      },
+      {
+        "accepted": 403960,
+        "edge_fraction_changed": 0.3183285473809288,
+        "proposals": 795170
+      },
+      {
+        "accepted": 454455,
+        "edge_fraction_changed": 0.3181305079710863,
+        "proposals": 893518
+      },
+      {
+        "accepted": 504950,
+        "edge_fraction_changed": 0.3185859986137241,
+        "proposals": 992222
+      }
+    ],
+    "uncertainty": "One frozen randomized matrix; four training seeds do not quantify random-matrix variability."
+  },
+  {
+    "accepted_swaps": 504950,
+    "actual_edge_overlap": 0.6845430240617882,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 1,
+    "edge_fraction_changed": 0.3154569759382117,
+    "eligible_cells": 147384,
+    "exact_feature_margins": true,
+    "exact_object_margins": true,
+    "exact_projected_feature_margins": true,
+    "exact_retention_stratum_row_margins": true,
+    "feature_degree_l1_deviation": 0,
+    "matrix_sha256": "eb5b8ff16882922f2d7f3900b3de9e0b5f9c8e36503b429f67bb42550d987d0d",
+    "method": "Uniform static eligible row-pair/retention-stratum; uniform checkerboard endpoints; symmetric reversible swaps. Finite chain, structural zeros and irreducibility not guaranteed; no claim of uniform independent null draw.",
+    "mode": "margin_k10",
+    "object_degree_l1_deviation": 0,
+    "proposals": 989532,
+    "seed": 20261301,
+    "static_eligible_row_pairs": 38617,
+    "synthetic_not_judgments": true,
+    "target_swaps": 504950,
+    "trace": [
+      {
+        "accepted": 50495,
+        "edge_fraction_changed": 0.25063867709674226,
+        "proposals": 99375
+      },
+      {
+        "accepted": 100990,
+        "edge_fraction_changed": 0.29121695217348254,
+        "proposals": 198042
+      },
+      {
+        "accepted": 151485,
+        "edge_fraction_changed": 0.3061293197346272,
+        "proposals": 297910
+      },
+      {
+        "accepted": 201980,
+        "edge_fraction_changed": 0.3109812852757699,
+        "proposals": 396188
+      },
+      {
+        "accepted": 252475,
+        "edge_fraction_changed": 0.3136944251906129,
+        "proposals": 494605
+      },
+      {
+        "accepted": 302970,
+        "edge_fraction_changed": 0.31468462223982574,
+        "proposals": 593216
+      },
+      {
+        "accepted": 353465,
+        "edge_fraction_changed": 0.31735815427270025,
+        "proposals": 692272
+      },
+      {
+        "accepted": 403960,
+        "edge_fraction_changed": 0.31717991880384194,
+        "proposals": 791638
+      },
+      {
+        "accepted": 454455,
+        "edge_fraction_changed": 0.3157342311119913,
+        "proposals": 890659
+      },
+      {
+        "accepted": 504950,
+        "edge_fraction_changed": 0.3154569759382117,
+        "proposals": 989532
+      }
+    ],
+    "uncertainty": "One frozen randomized matrix; four training seeds do not quantify random-matrix variability."
+  },
+  {
+    "accepted_swaps": 504950,
+    "actual_edge_overlap": 0.6825032181404099,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 2,
+    "edge_fraction_changed": 0.31749678185959007,
+    "eligible_cells": 147384,
+    "exact_feature_margins": true,
+    "exact_object_margins": true,
+    "exact_projected_feature_margins": true,
+    "exact_retention_stratum_row_margins": true,
+    "feature_degree_l1_deviation": 0,
+    "matrix_sha256": "ba0ca81ca69b6cb296e8b097a115e6db4efd182c2431a78f6f74584ca453ab07",
+    "method": "Uniform static eligible row-pair/retention-stratum; uniform checkerboard endpoints; symmetric reversible swaps. Finite chain, structural zeros and irreducibility not guaranteed; no claim of uniform independent null draw.",
+    "mode": "margin_k10",
+    "object_degree_l1_deviation": 0,
+    "proposals": 989435,
+    "seed": 20261302,
+    "static_eligible_row_pairs": 38617,
+    "synthetic_not_judgments": true,
+    "target_swaps": 504950,
+    "trace": [
+      {
+        "accepted": 50495,
+        "edge_fraction_changed": 0.2499851470442618,
+        "proposals": 98865
+      },
+      {
+        "accepted": 100990,
+        "edge_fraction_changed": 0.28959302901277356,
+        "proposals": 197706
+      },
+      {
+        "accepted": 151485,
+        "edge_fraction_changed": 0.3028418655312407,
+        "proposals": 296115
+      },
+      {
+        "accepted": 201980,
+        "edge_fraction_changed": 0.3091791266462026,
+        "proposals": 395005
+      },
+      {
+        "accepted": 252475,
+        "edge_fraction_changed": 0.31201109020695117,
+        "proposals": 494039
+      },
+      {
+        "accepted": 302970,
+        "edge_fraction_changed": 0.3137142291315972,
+        "proposals": 592665
+      },
+      {
+        "accepted": 353465,
+        "edge_fraction_changed": 0.3161699178136449,
+        "proposals": 691534
+      },
+      {
+        "accepted": 403960,
+        "edge_fraction_changed": 0.31696207545301514,
+        "proposals": 790609
+      },
+      {
+        "accepted": 454455,
+        "edge_fraction_changed": 0.318189919794039,
+        "proposals": 889870
+      },
+      {
+        "accepted": 504950,
+        "edge_fraction_changed": 0.31749678185959007,
+        "proposals": 989435
+      }
+    ],
+    "uncertainty": "One frozen randomized matrix; four training seeds do not quantify random-matrix variability."
+  },
+  {
+    "accepted_swaps": 504950,
+    "actual_edge_overlap": 0.6824834141994257,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 3,
+    "edge_fraction_changed": 0.3175165858005743,
+    "eligible_cells": 147384,
+    "exact_feature_margins": true,
+    "exact_object_margins": true,
+    "exact_projected_feature_margins": true,
+    "exact_retention_stratum_row_margins": true,
+    "feature_degree_l1_deviation": 0,
+    "matrix_sha256": "99863354d3c37f228b061a48cdc079e456e7d586417232d4523f5b351c974953",
+    "method": "Uniform static eligible row-pair/retention-stratum; uniform checkerboard endpoints; symmetric reversible swaps. Finite chain, structural zeros and irreducibility not guaranteed; no claim of uniform independent null draw.",
+    "mode": "margin_k10",
+    "object_degree_l1_deviation": 0,
+    "proposals": 992571,
+    "seed": 20261303,
+    "static_eligible_row_pairs": 38617,
+    "synthetic_not_judgments": true,
+    "target_swaps": 504950,
+    "trace": [
+      {
+        "accepted": 50495,
+        "edge_fraction_changed": 0.250618873155758,
+        "proposals": 98415
+      },
+      {
+        "accepted": 100990,
+        "edge_fraction_changed": 0.29054361818001784,
+        "proposals": 197435
+      },
+      {
+        "accepted": 151485,
+        "edge_fraction_changed": 0.3061293197346272,
+        "proposals": 296852
+      },
+      {
+        "accepted": 201980,
+        "edge_fraction_changed": 0.3110010892167541,
+        "proposals": 395729
+      },
+      {
+        "accepted": 252475,
+        "edge_fraction_changed": 0.313932072482424,
+        "proposals": 494981
+      },
+      {
+        "accepted": 302970,
+        "edge_fraction_changed": 0.31472423012179424,
+        "proposals": 594684
+      },
+      {
+        "accepted": 353465,
+        "edge_fraction_changed": 0.3197148232498267,
+        "proposals": 694552
+      },
+      {
+        "accepted": 403960,
+        "edge_fraction_changed": 0.3161501138726607,
+        "proposals": 793944
+      },
+      {
+        "accepted": 454455,
+        "edge_fraction_changed": 0.317259134567779,
+        "proposals": 893566
+      },
+      {
+        "accepted": 504950,
+        "edge_fraction_changed": 0.3175165858005743,
+        "proposals": 992571
+      }
+    ],
+    "uncertainty": "One frozen randomized matrix; four training seeds do not quantify random-matrix variability."
+  },
+  {
+    "accepted_swaps": 504950,
+    "actual_edge_overlap": 0.6819487077928508,
+    "added_cells": 50495,
+    "baseline_preserved": true,
+    "candidate_pool_preserved": true,
+    "draw": 4,
+    "edge_fraction_changed": 0.3180512922071492,
+    "eligible_cells": 147384,
+    "exact_feature_margins": true,
+    "exact_object_margins": true,
+    "exact_projected_feature_margins": true,
+    "exact_retention_stratum_row_margins": true,
+    "feature_degree_l1_deviation": 0,
+    "matrix_sha256": "7f8536d87f6fe6582b68df0bc73c971284d3b4acdf1189788280df807534a8b0",
+    "method": "Uniform static eligible row-pair/retention-stratum; uniform checkerboard endpoints; symmetric reversible swaps. Finite chain, structural zeros and irreducibility not guaranteed; no claim of uniform independent null draw.",
+    "mode": "margin_k10",
+    "object_degree_l1_deviation": 0,
+    "proposals": 990639,
+    "seed": 20261304,
+    "static_eligible_row_pairs": 38617,
+    "synthetic_not_judgments": true,
+    "target_swaps": 504950,
+    "trace": [
+      {
+        "accepted": 50495,
+        "edge_fraction_changed": 0.2514506386770967,
+        "proposals": 99831
+      },
+      {
+        "accepted": 100990,
+        "edge_fraction_changed": 0.2914942073472621,
+        "proposals": 199363
+      },
+      {
+        "accepted": 151485,
+        "edge_fraction_changed": 0.30274284582631944,
+        "proposals": 297657
+      },
+      {
+        "accepted": 201980,
+        "edge_fraction_changed": 0.3099910882265571,
+        "proposals": 396208
+      },
+      {
+        "accepted": 252475,
+        "edge_fraction_changed": 0.31313991484305376,
+        "proposals": 495928
+      },
+      {
+        "accepted": 302970,
+        "edge_fraction_changed": 0.3177542330923854,
+        "proposals": 595082
+      },
+      {
+        "accepted": 353465,
+        "edge_fraction_changed": 0.3174769779186058,
+        "proposals": 693793
+      },
+      {
+        "accepted": 403960,
+        "edge_fraction_changed": 0.31686305574809387,
+        "proposals": 792526
+      },
+      {
+        "accepted": 454455,
+        "edge_fraction_changed": 0.3180512922071492,
+        "proposals": 890849
+      },
+      {
+        "accepted": 504950,
+        "edge_fraction_changed": 0.3180512922071492,
+        "proposals": 990639
+      }
+    ],
+    "uncertainty": "One frozen randomized matrix; four training seeds do not quantify random-matrix variability."
+  }
+]

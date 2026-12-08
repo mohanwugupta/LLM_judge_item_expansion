@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/higher_order_structure/feature_sample.json": "fcef2cbe3425bb11a8d89884c5a094d1b6627c7fcafd79daf9e7a3dc10b3bdc9",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/higher_order_structure/grouped_feature_covariance.csv": "4b0869b9347922c6cf86578e928fd1c9e94bc3c464bcd13d3b07274118a577e8",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/higher_order_structure/other_feature_membership_predictability.csv": "1bba585a68b222e5d5d1b7db909eefe94f6b660ce5ebeffddcc4a8e436b76930",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/higher_order_structure/triple_conjunction.csv": "577fc7b89058364d04a21b85d04154a9fe279834d7552e0cb9149754836217ed"
+  },
+  "no_paid_calls": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/semantic_retraining/v6_followup_structure.py": "ac7b09f30f40f245bcaf5f9cd9d633c93347edd01bb633cfe0ef049a53a6dcc1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "counts": "{('development', 2): 538, ('development', 3): 532, ('test', 2): 536, ('test', 3): 564, ('train', 2): 638, ('train', 3): 583, ('uncertain', 4): 609}",
+  "no_test_threshold_tuning": true,
+  "not_outside_k10_validation": true,
+  "policy": "Objects and features independently partitioned50/25/25; only same-partition binary cells retained. Mixed partitions excluded. Uncertain not used for threshold/scoring.",
+  "proxy_labels": true
+}

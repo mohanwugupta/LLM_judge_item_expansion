@@ -1,0 +1,9 @@
+{
+  "archive_bytes": 323407865,
+  "archive_files": 253,
+  "archive_sha256": "967270f97ec04971101eb01260e4eda3c065ed6aea89a93da52a28d61f689e94",
+  "credentials_excluded": true,
+  "live_ledger_excluded": true,
+  "model_downloads_excluded": true,
+  "report_manifests": 45
+}

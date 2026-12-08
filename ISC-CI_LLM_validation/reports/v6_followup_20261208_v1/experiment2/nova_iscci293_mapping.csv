@@ -1,0 +1,294 @@
+source_index,source_name,status,target_index,target_candidates,projection_independently_verified
+0,monkey,exact,451.0,"[""monkey""]",True
+1,beaver,exact,56.0,"[""beaver""]",True
+2,bison,exact,70.0,"[""bison""]",True
+3,dromedary,exact,244.0,"[""dromedary""]",True
+4,squirrel,exact,661.0,"[""squirrel""]",True
+5,hedgehog,exact,350.0,"[""hedgehog""]",True
+6,donkey,exact,234.0,"[""donkey""]",True
+7,giraffe,exact,306.0,"[""giraffe""]",True
+8,hamster,exact,341.0,"[""hamster""]",True
+9,deer,exact,228.0,"[""deer""]",True
+10,dog,exact,232.0,"[""dog""]",True
+11,polar bear,exact,557.0,"[""polar bear""]",True
+12,kangaroo,exact,381.0,"[""kangaroo""]",True
+13,cat,exact,145.0,"[""cat""]",True
+14,cow,exact,202.0,"[""cow""]",True
+15,rabbit,exact,570.0,"[""rabbit""]",True
+16,llama,exact,413.0,"[""llama""]",True
+17,lion,exact,411.0,"[""lion""]",True
+18,mouse,exact,460.0,"[""mouse""]",True
+19,rhinoceros,exact,582.0,"[""rhinoceros""]",True
+20,hippopotamus,exact,355.0,"[""hippopotamus""]",True
+21,elephant,exact,259.0,"[""elephant""]",True
+22,horse,exact,357.0,"[""horse""]",True
+23,sheep,exact,623.0,"[""sheep""]",True
+24,tiger,exact,708.0,"[""tiger""]",True
+25,pig,exact,537.0,"[""pig""]",True
+26,bat,exact,47.0,"[""bat""]",True
+27,fox,exact,291.0,"[""fox""]",True
+28,wolf,exact,778.0,"[""wolf""]",True
+29,zebra,exact,785.0,"[""zebra""]",True
+30,eagle,exact,250.0,"[""eagle""]",True
+31,dove,exact,238.0,"[""dove""]",True
+32,duck,exact,247.0,"[""duck""]",True
+33,magpie,exact,422.0,"[""magpie""]",True
+34,pheasant,exact,530.0,"[""pheasant""]",True
+35,vulture,exact,757.0,"[""vulture""]",True
+36,rooster,exact,592.0,"[""rooster""]",True
+37,turkey,exact,742.0,"[""turkey""]",True
+38,canary,exact,125.0,"[""canary""]",True
+39,chicken,exact,165.0,"[""chicken""]",True
+40,cuckoo,exact,216.0,"[""cuckoo""]",True
+41,crow,exact,212.0,"[""crow""]",True
+42,chickadee,exact,164.0,"[""chickadee""]",True
+43,seagull,exact,618.0,"[""seagull""]",True
+44,blackbird,exact,73.0,"[""blackbird""]",True
+45,sparrow,exact,648.0,"[""sparrow""]",True
+46,stork,exact,671.0,"[""stork""]",True
+47,parrot,exact,513.0,"[""parrot""]",True
+48,parakeet,missing,,[],True
+49,peacock,exact,520.0,"[""peacock""]",True
+50,pelican,exact,525.0,"[""pelican""]",True
+51,penguin,exact,527.0,"[""penguin""]",True
+52,heron,exact,352.0,"[""heron""]",True
+53,robin,exact,589.0,"[""robin""]",True
+54,woodpecker,exact,781.0,"[""woodpecker""]",True
+55,ostrich,exact,493.0,"[""ostrich""]",True
+56,owl,exact,497.0,"[""owl""]",True
+57,falcon,exact,267.0,"[""falcon""]",True
+58,swan,exact,682.0,"[""swan""]",True
+59,swallow,exact,681.0,"[""swallow""]",True
+60,anchovy,exact,11.0,"[""anchovy""]",True
+61,dolphin,exact,233.0,"[""dolphin""]",True
+62,trout,exact,735.0,"[""trout""]",True
+63,goldfish,exact,310.0,"[""goldfish""]",True
+64,shark,exact,621.0,"[""shark""]",True
+65,herring,exact,353.0,"[""herring""]",True
+66,squid,exact,660.0,"[""squid""]",True
+67,cod,exact,184.0,"[""cod""]",True
+68,carp,exact,136.0,"[""carp""]",True
+69,orca,exact,489.0,"[""orca""]",True
+70,eel,exact,253.0,"[""eel""]",True
+71,piranha,exact,543.0,"[""piranha""]",True
+72,plaice,exact,548.0,"[""plaice""]",True
+73,flatfish,exact,280.0,"[""flatfish""]",True
+74,sperm whale,exact,652.0,"[""sperm whale""]",True
+75,ray,exact,577.0,"[""ray""]",True
+76,sardine,exact,603.0,"[""sardine""]",True
+77,pike,missing,,[],True
+78,stickleback,missing,,[],True
+79,sole,missing,,[],False
+80,whale,exact,768.0,"[""whale""]",True
+81,salmon,exact,600.0,"[""salmon""]",True
+82,swordfish,exact,685.0,"[""swordfish""]",True
+83,bee,exact,58.0,"[""bee""]",True
+84,leech,exact,400.0,"[""leech""]",True
+85,horsefly,exact,358.0,"[""horsefly""]",True
+86,centipede,exact,153.0,"[""centipede""]",True
+87,fruit fly,exact,295.0,"[""fruit fly""]",True
+88,bumblebee,exact,107.0,"[""bumblebee""]",True
+89,cockroach,exact,182.0,"[""cockroach""]",True
+90,beetle,exact,60.0,"[""beetle""]",True
+91,cricket,exact,208.0,"[""cricket""]",True
+92,dragonfly,exact,239.0,"[""dragonfly""]",True
+93,ladybug,exact,394.0,"[""ladybug""]",True
+94,louse,exact,418.0,"[""louse""]",True
+95,maybug,exact,436.0,"[""maybug""]",True
+96,ant,exact,13.0,"[""ant""]",True
+97,moth,exact,456.0,"[""moth""]",True
+98,mosquito,exact,455.0,"[""mosquito""]",True
+99,earwig,exact,252.0,"[""earwig""]",True
+100,wood louse,exact,780.0,"[""wood louse""]",True
+101,caterpillar,exact,146.0,"[""caterpillar""]",True
+102,spider,exact,655.0,"[""spider""]",True
+103,grasshopper,exact,321.0,"[""grasshopper""]",False
+104,fly,exact,284.0,"[""fly""]",True
+105,butterfly,exact,113.0,"[""butterfly""]",True
+106,flee,exact,282.0,"[""flee""]",True
+107,wasp,missing,,[],True
+108,worm,exact,782.0,"[""worm""]",True
+109,viper,missing,,[],False
+110,alligator,missing,,[],True
+111,boa,exact,81.0,"[""boa""]",True
+112,cobra,exact,181.0,"[""cobra""]",True
+113,dinosaur,missing,,[],True
+114,gecko,exact,302.0,"[""gecko""]",True
+115,lizard,exact,412.0,"[""lizard""]",True
+116,blindworm,exact,77.0,"[""blindworm""]",True
+117,caiman,exact,117.0,"[""caiman""]",True
+118,chameleon,exact,158.0,"[""chameleon""]",True
+119,frog,exact,293.0,"[""frog""]",True
+120,crocodile,exact,209.0,"[""crocodile""]",True
+121,iguana,exact,367.0,"[""iguana""]",True
+122,toad,exact,709.0,"[""toad""]",True
+123,python,exact,568.0,"[""python""]",True
+124,salamander,exact,599.0,"[""salamander""]",True
+125,tortoise,exact,722.0,"[""tortoise""]",True
+126,snake,exact,643.0,"[""snake""]",True
+127,monitor lizard,exact,450.0,"[""monitor lizard""]",True
+128,turtle,exact,744.0,"[""turtle""]",True
+129,can opener,exact,124.0,"[""can opener""]",True
+130,plate,exact,551.0,"[""plate""]",True
+131,toaster,exact,711.0,"[""toaster""]",True
+132,bottle,exact,89.0,"[""bottle""]",True
+133,stove,exact,672.0,"[""stove""]",False
+134,fridge,exact,292.0,"[""fridge""]",True
+135,glass,exact,307.0,"[""glass""]",True
+136,towel,exact,723.0,"[""towel""]",True
+137,kettle,exact,384.0,"[""kettle""]",True
+138,whisk,missing,,[],True
+139,percolator,missing,,[],False
+140,bowl,exact,90.0,"[""bowl""]",False
+141,spoon,exact,657.0,"[""spoon""]",True
+142,microwave oven,exact,443.0,"[""microwave oven""]",True
+143,mixer,exact,449.0,"[""mixer""]",True
+144,nutcracker,exact,476.0,"[""nutcracker""]",True
+145,place mat,exact,547.0,"[""place mat""]",True
+146,oven,exact,496.0,"[""oven""]",True
+147,pan,exact,502.0,"[""pan""]",True
+148,pot,missing,,[],False
+149,grater,exact,323.0,"[""grater""]",True
+150,scissors,exact,612.0,"[""scissors""]",True
+151,apron,exact,22.0,"[""apron""]",True
+152,spatula,exact,649.0,"[""spatula""]",True
+153,mug,exact,463.0,"[""mug""]",True
+154,teaspoon,exact,697.0,"[""teaspoon""]",True
+155,colander,exact,190.0,"[""colander""]",True
+156,fork,exact,288.0,"[""fork""]",True
+157,electric kettle,exact,258.0,"[""electric kettle""]",True
+158,scales,exact,608.0,"[""scales""]",True
+159,wok,exact,777.0,"[""wok""]",True
+160,sieve,exact,633.0,"[""sieve""]",True
+161,bra,exact,91.0,"[""bra""]",True
+162,blouse,exact,78.0,"[""blouse""]",True
+163,pants,exact,508.0,"[""pants""]",True
+164,tie,exact,707.0,"[""tie""]",True
+165,shirt,exact,626.0,"[""shirt""]",True
+166,hat,exact,347.0,"[""hat""]",True
+167,coat,exact,180.0,"[""coat""]",True
+168,jeans,exact,373.0,"[""jeans""]",True
+169,tracksuit,missing,,[],False
+170,dress,exact,242.0,"[""dress""]",True
+171,suit,missing,,[],False
+172,boots,exact,88.0,"[""boots""]",True
+173,beanie,missing,,[],False
+174,cap,missing,,[],True
+175,pyjamas,exact,567.0,"[""pyjamas""]",True
+176,belt,exact,62.0,"[""belt""]",True
+177,skirt,exact,637.0,"[""skirt""]",True
+178,dungarees,exact,248.0,"[""dungarees""]",True
+179,shoes,exact,627.0,"[""shoes""]",True
+180,shorts,exact,628.0,"[""shorts""]",True
+181,scarf,exact,610.0,"[""scarf""]",True
+182,panties,exact,507.0,"[""panties""]",True
+183,socks,exact,645.0,"[""socks""]",True
+184,sweater,exact,683.0,"[""sweater""]",True
+185,top,exact,720.0,"[""top""]",True
+186,pullover,missing,,[],False
+187,t-shirt,exact,688.0,"[""t-shirt""]",True
+188,mittens,exact,448.0,"[""mittens""]",True
+189,bathing suit,exact,48.0,"[""bathing suit""]",True
+190,accordion,exact,4.0,"[""accordion""]",True
+191,banjo,exact,38.0,"[""banjo""]",True
+192,bass guitar,missing,,[],False
+193,cello,exact,152.0,"[""cello""]",True
+194,cymbals,exact,223.0,"[""cymbals""]",True
+195,double bass,missing,,[],False
+196,bagpipe,exact,33.0,"[""bagpipe""]",True
+197,drum set,exact,246.0,"[""drum set""]",True
+198,flute,exact,283.0,"[""flute""]",True
+199,bassoon,exact,46.0,"[""bassoon""]",True
+200,recorder,missing,,[],False
+201,guitar,exact,334.0,"[""guitar""]",True
+202,harp,exact,345.0,"[""harp ""]",True
+203,clarinet,exact,174.0,"[""clarinet""]",True
+204,harpsichord,exact,346.0,"[""harpsichord""]",True
+205,harmonica,exact,344.0,"[""harmonica""]",True
+206,organ,exact,491.0,"[""organ""]",True
+207,pan flute,missing,,[],False
+208,piano,exact,533.0,"[""piano""]",True
+209,saxophone,exact,606.0,"[""saxophone""]",True
+210,synthesizer,exact,686.0,"[""synthesizer""]",True
+211,tambourine,exact,692.0,"[""tambourine""]",True
+212,triangle,exact,733.0,"[""triangle""]",True
+213,trombone,exact,734.0,"[""trombone""]",True
+214,drum,exact,245.0,"[""drum""]",True
+215,trumpet,exact,737.0,"[""trumpet""]",True
+216,violin,exact,755.0,"[""violin""]",True
+217,car,exact,134.0,"[""car""]",True
+218,boat,exact,83.0,"[""boat""]",True
+219,scooter,exact,614.0,"[""scooter""]",True
+220,motorbike,exact,457.0,"[""motorbike""]",True
+221,bus,exact,112.0,"[""bus""]",True
+222,truck,exact,736.0,"[""truck""]",True
+223,van,missing,,[],False
+224,trailer,exact,726.0,"[""trailer""]",True
+225,submarine,exact,676.0,"[""submarine""]",True
+226,bicycle,exact,65.0,"[""bicycle""]",True
+227,go-cart,exact,308.0,"[""go-cart""]",True
+228,helicopter,exact,351.0,"[""helicopter""]",True
+229,hovercraft,exact,364.0,"[""hovercraft""]",True
+230,jeep,exact,374.0,"[""jeep""]",True
+231,cart,exact,139.0,"[""cart""]",True
+232,carriage,exact,137.0,"[""carriage""]",True
+233,(hot air) balloon,exact,0.0,"[""(hot air) balloon""]",True
+234,subway train,exact,677.0,"[""subway train""]",True
+235,motorcycle,exact,458.0,"[""motorcycle""]",False
+236,rocket,exact,591.0,"[""rocket""]",True
+237,skateboard,exact,636.0,"[""skateboard""]",True
+238,sled,exact,639.0,"[""sled""]",True
+239,kick scooter,missing,,[],False
+240,taxi,exact,695.0,"[""taxi""]",True
+241,tractor,exact,725.0,"[""tractor""]",True
+242,tram,exact,728.0,"[""tram""]",True
+243,train,exact,727.0,"[""train""]",True
+244,airplane,exact,6.0,"[""airplane""]",True
+245,zeppelin,exact,3.0,"[""Zeppelin""]",True
+246,bazooka,exact,50.0,"[""bazooka""]",True
+247,knuckle dusters,missing,,[],False
+248,bow,missing,,[],False
+249,dagger,exact,224.0,"[""dagger""]",True
+250,rifle,exact,585.0,"[""rifle""]",True
+251,grenade,exact,327.0,"[""grenade""]",True
+252,canon,missing,,[],True
+253,slingshot,exact,640.0,"[""slingshot""]",True
+254,club,missing,,[],True
+255,machine gun,missing,,[],False
+256,pistol,exact,545.0,"[""pistol""]",True
+257,shield,exact,624.0,"[""shield""]",True
+258,spear,exact,650.0,"[""spear""]",True
+259,stick,exact,670.0,"[""stick""]",True
+260,tank,exact,693.0,"[""tank""]",True
+261,double barrelled shotgun,missing,,[],False
+262,sword,exact,684.0,"[""sword""]",True
+263,whip,exact,772.0,"[""whip""]",True
+264,anvil,exact,18.0,"[""anvil""]",True
+265,chisel,exact,170.0,"[""chisel""]",True
+266,axe,exact,29.0,"[""axe""]",False
+267,drill,exact,243.0,"[""drill""]",True
+268,crowbar,exact,213.0,"[""crowbar""]",True
+269,adjustable spanner,missing,,[],False
+270,lawn mower,missing,,[],True
+271,hammer,exact,339.0,"[""hammer""]",True
+272,clamp,missing,,[],False
+273,pickaxe,exact,534.0,"[""pickaxe""]",True
+274,wheelbarrow,exact,770.0,"[""wheelbarrow""]",True
+275,knife,exact,388.0,"[""knife""]",True
+276,wrench,missing,,[],True
+277,oilcan,missing,,[],False
+278,filling knife,missing,,[],True
+279,plough,exact,555.0,"[""plough""]",True
+280,plane,exact,549.0,"[""plane""]",True
+281,shovel,exact,629.0,"[""shovel""]",True
+282,screwdriver,exact,617.0,"[""screwdriver""]",True
+283,grinding disc,exact,328.0,"[""grinding disc""]",True
+284,nail,exact,467.0,"[""nail""]",True
+285,wire brush,exact,776.0,"[""wire brush""]",True
+286,vacuum cleaner,exact,749.0,"[""vacuum cleaner""]",True
+287,tongs,exact,715.0,"[""tongs""]",True
+288,rope,exact,593.0,"[""rope""]",False
+289,paint brush,exact,499.0,"[""paint brush""]",True
+290,file,exact,272.0,"[""file""]",True
+291,level,missing,,[],True
+292,saw,exact,604.0,"[""saw""]",True

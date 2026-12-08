@@ -32,3 +32,7 @@ ISC-CI_LLM_validation/reports/semantic_retraining_v6_k10_collection_20261208_v2/
 ISC-CI_LLM_validation/inputs/v6_full_pipeline_20261208_outputs.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/semantic_retraining_v6_training_20261208_v2/**/*.npz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/semantic_retraining_v6_training_20261208_v2/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/inputs/v6_followup_20261208_outputs.tar.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/**/*.npz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/v6_followup_feature_first_retry_20261208_v2/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text

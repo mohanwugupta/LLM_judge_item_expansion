@@ -1,0 +1,9 @@
+{
+  "exact_name_matches": 297,
+  "example": "Original plane is a tool; NOVA plane includes aircraft-associated features such as AIRSHIP and TAKE TO AIRPORT. Identical strings do not certify the same intended object.",
+  "interpretation": "Experiment2 original297-object outputs are NAME-MATCH sensitivity only. Prefer this stricter common-domain analysis, and retain residual uncertainty because NOVA provides no sense dictionary.",
+  "method": "Conservative metadata/declared-polysemy screen, not independent verified NOVA senses. No forced synonyms or row relabeling.",
+  "potentially_polysemous_exact_matches": 9,
+  "strict_primary_objects": 277,
+  "unverified_original_identity_exact_matches": 12
+}

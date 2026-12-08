@@ -1,0 +1,1 @@
+No paid calls or new model predictions. Labels are Luna proxies,not independent human truth. Recall is conditional on observed positive labels; unresolved-outcome sensitivity and sampling intervals are different quantities. K10 overlap prompt-direction agreement is reported separately in experiment7_collected.

@@ -1,0 +1,5 @@
+check,mean,count
+check_25_forward,0.9275,400
+check_25_reverse,0.945,400
+check_50_forward,0.9475,400
+check_50_reverse,0.9,400

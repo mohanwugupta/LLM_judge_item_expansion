@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/RESULTS.md": "f15685ac40f8674979476e1467bce4309ff5abeff237ccdaab82aa2f25d0da02",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/accounting.json": "62fef219bc8a0613b5c3b2b20e52dcafa6a5ade204fc7794f3790cfab9f2839a",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/all_region_predictions.csv.gz": "50357bdb307d1df04670ecea955f05091193470326f098d2c6ccabc952dce254",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/batch_order_consistency.csv.gz": "893822e5910feedc72dcf3e55e37d1fc39d80e6daa40340fdcccd9ff704f794c",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/batch_order_summary.csv": "aa506b80beeb19b65e5bb5b56505cde9068939fa4774c41cdf664ccfc26d1450",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/k10_prompt_direction_overlap.csv.gz": "7f368dc76ae35528a5213c73e863e20bc3063d65410b4154bb499b46e25cf931",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/positive_yield_by_region.csv": "9a5a89141c0836453b74de53023534568a8ac45a0277f1429971c8476cbd28d8",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/proxy_recall_intervals.csv": "360cfcb7530d495de69c88a9f5629965c3b7db16c0633b2c58ddf9d28a3e4f13",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_collected/proxy_relative_recall.csv": "2036495ffdb0c94f92a139b5d2ba4e508cfc583bc37a7dc15494eeea8bbb85b0"
+  },
+  "no_paid_calls": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/v6_followup_20261208_v1/feature_first_collection/all_requested_predictions.csv.gz": "be233d0491deccee83ecf0d0eebfcb32090239a8c2bc33008d0f7a33cd5b8b63",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/v6_followup_20261208_v1/feature_first_collection/main_predictions.csv.gz": "9a5c16e97cc62ba6a1465c0d90d0318e4cf1a1f59d0f558fa8ffec7080cdcd17",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_plan_only/manifest.json": "456a8568761bd69acfdfc8cc3ad666c9c5ced54f5e75efd8c97d43a5f53f6af4",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/semantic_retraining/v6_followup_collection.py": "5608ec020fa6e2733a92e207bf0943a7146664e48a98ecddd356fd90289785e9"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/final_synthesis/RESULTS.md": "34c3ce6a5fe8fbd926e3215a2c131fc256e57b0a8f8a2be313c2479ce9590a05",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/final_synthesis/all_human_task_overview.csv": "06a8532fce2daa50397cb9cc6ebd9a7f0ac37df38fec04b992162f7fae4b6059"
+  },
+  "no_paid_calls": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/v6_followup_20261208_v1/feature_first_retry_20261208_v2/status.json": "d35bdf0bf23df1324cb51cf2ba11677a8fd15ee61abd33d5989119161376ad02",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment2_identity_sensitivity/manifest.json": "f0745f13056125594c7f2d21a176d6232c23310315a614321afb36885f82d5c3",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/experiment7_missingness_sensitivity/manifest.json": "a356ecf5cc06059875034f76b2ce198e9133ad9d1ccde6968448e2a18b01c746",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/manifest.json": "16e2a607698fdce4e3f564865acccbade2b0a71cad5310a99dfec202ea0ec230",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_feature_first_retry_20261208_v2/experiment7_collected/manifest.json": "25863153b6ddb93055d185a5d4b379edc6cf7f9d9a388faecee68937e738b66f",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/semantic_retraining/v6_followup_finalize.py": "f4a781cb64c6e72f13569b9e33807ac7acfeb4f880f11f6c1e1a19bfef8c35b4"
+  }
+}

@@ -1,0 +1,3 @@
+neighborhood,ci_low,ci_high,method
+k10,0.08790114557518837,0.21714872725103568,"Within-stratum sampled-feature cluster bootstrap, survey weights fixed; single-feature strata have no within-stratum variance estimate"
+k20,0.14342016573745037,0.35129500484382625,"Within-stratum sampled-feature cluster bootstrap, survey weights fixed; single-feature strata have no within-stratum variance estimate"

@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/RESULTS.md": "7d55115d8685355e7cb1077c1d8d78c9d4b4343799765ae25126876e642ae22b",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/all_human_task_overview.csv": "31d87fbc6babeaec28fde2eb46a2ed8e422d15e2eb8478377bc288cca091b3c8",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/all_human_tasks.pdf": "b37b1865f9446156028c0ce54e40a9d6ad86efced1c9f9fbf9dce723c941f67e",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/all_human_tasks.png": "3da3ed4823a44ba9f5b373aa610a4c86910e2ef89ed4a002804f3c35ecc9b2aa",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/all_original_dataset_statistics.csv": "d55bc82149b30f27e908290aacea57498e1f7b9667472c51ca8c9946f875eaec",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/completion_behavior.pdf": "ee5ab710391276e702e8ed78ba7dd550b598caf21dba9e237318c163820d98f7",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/completion_behavior.png": "00d20dd773fe22c7b55da8103c866c1826ac60014b6380806f6ff9c340d364aa",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/completion_behavior_curve.csv": "2112f0655cba7a52e48419fa1ab2c836ba25f9650d7a1b2b8c8d3681b47d5109",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/factorial_effects.csv": "34d558680ca22d38ed673ce9f5dd1b16286dc716e0234b58d07bc96497f1e931",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/integrated/novel_concept_drm_cost_scenarios.csv": "d933a90f5814d976f1ec379f66e68602462316d58ef9aab8547812997d150ae8"
+  },
+  "no_paid_calls": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/v6_followup_20261208_v1/cognitive_evaluation/manifest.json": "a03d9412935f6d86cb833fa2918091c6509790fe699ae8bbcd24fabf79dd0f2d",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/semantic_retraining/v6_followup_evaluation.py": "01641780486b1d43d6822494f24678194c15f3ea65c88fc5f2020f3cbaa2ff73"
+  }
+}

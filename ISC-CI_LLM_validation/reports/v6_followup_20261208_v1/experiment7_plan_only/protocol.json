@@ -1,0 +1,14 @@
+{
+  "analysis": "Survey weights 1/inclusion_probability for population cell totals by region; feature-cluster bootstrap; proxy-relative missed-positive recall only",
+  "batch_check": "First4 sampled features x first100 original objects; batches25/50 and forward/reverse orders; no outcome-based selection",
+  "complete_parser": "Reuse v6_completion_feasibility.validate_response; exact requested ID set and explicit positive/negative/uncertain per cell",
+  "ledger": "Reuse ScopedJournal reserve-before-dispatch, run cap, uncertainty reservation, immutable receipts; no paid transport implemented in this plan",
+  "masks_frozen_before_judgments": true,
+  "overlap": "All existing K10 cells among sampled features provide prespecified object-first/feature-first consistency comparisons",
+  "production_authorized": false,
+  "sample_seed": 20261209,
+  "sampled_features": 100,
+  "scale_gate": "Run batch/order sensitivity checks before main collection; report discrepancies, never silently pool omitted IDs as negatives",
+  "source_inventory": "V5-NLI 12715 features / original350 objects",
+  "stratification": "Original V5 prevalence bin x fixed provisional task group; equal allocation with exact inclusion probabilities"
+}

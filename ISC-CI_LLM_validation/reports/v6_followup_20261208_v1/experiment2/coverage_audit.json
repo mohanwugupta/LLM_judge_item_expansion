@@ -1,0 +1,20 @@
+{
+  "alias_policy": "Only Unicode NFC, case and whitespace normalization; no plural stemming, near-synonyms, manual disambiguation or 293-row inferred alias substitution.",
+  "commit": "f79c0936fbdff695bf7d33d018b050603466b324",
+  "coverage_status": {
+    "exact": 297,
+    "missing": 53
+  },
+  "duplicate_rows": 0,
+  "features": 8202,
+  "interpretation": "Raw cosine/mean-premise thematic diagnostics are not ISC-CI behavior. No NOVA models trained.",
+  "matched_isc350": 297,
+  "matched_iscci293": 258,
+  "missing_cells": 0,
+  "paper_title_concepts": 786,
+  "reconciliation": "Actual release has 787 distinct nonmissing concepts. No justified extra row is identified; retain all release rows and explicitly report title mismatch.",
+  "repository": "https://github.com/Knowledge-and-Concepts-Lab/llm-norms-cogsci2025",
+  "rows": 787,
+  "taxonomy": "No NOVA-to-ISC33 task assignments provided. Existing auxiliary targets apply only to exactly mapped original objects.",
+  "training_recommendation": "Not ready for full original-domain training: obtain coverage for missing original objects and automate explicit task labels first. Do not fill absent objects with zero or synonyms."
+}

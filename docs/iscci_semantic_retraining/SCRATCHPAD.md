@@ -5688,3 +5688,211 @@ and evaluation_recovery.log. Preserve the stopped original controller and
 publication-watcher records as evidence, not current status. No duplicate
 training or evaluation launched. At this entry the active stage is controls;
 this is not a claim of finished human results or upload.
+
+## 2026-12-08: V6 Semantic Structure / Cognitive Recovery Follow-Up
+
+New attached PRD preserved as PRD_V6_FOLLOWUP.md. Reference81dce78; historical
+training, matrices, predictions, stimuli/scorers and source manifests unchanged.
+New roots: artifacts/v6_followup_20261208_v1 and reports/v6_followup_20261208_v1.
+Detailed commands/design: V6_FOLLOWUP.md. Experiments1/2 completed before any
+new cognitive training. No new scientific conclusions from pending crosses.
+
+Experiment1:58 thematic items x four seeds, native scoring parity1e-5 for
+V5/V6/random, saved raw/hub/context/dependent similarities, item logits,
+prediction transitions and connecting feature associations. Human majority
+favors argument2 on57/58 items; thematic-accuracy change is confounded with
+general argument preference. V5 .634 human agreement versusV6 .194 and null.263
+are reproduced, not newly tuned. Physical/taxonomic/functional/thematic-relational
+groups are explicit fixed unions of automated task IDs, not human annotations.
+
+Experiment2:NOVA pinned f79c0936fbdff695bf7d33d018b050603466b324.787 unique rows,
+8202 binary columns,no missing cells; cannot identify a justified extra concept
+to reconcile786 title.297/350 exact normalized original-name matches;53 missing,
+258/293 direct ISC-CI name matches. No inferred synonym replacements. Matched
+structure,RDM,original human similarity and thematic-overlap diagnostics saved.
+Raw thematic geometry is not ISC-CI behavior. Full-domain NOVA training blocked
+on missing objects and task assignments; no fabricated zero rows/labels.
+
+Offline design:24 cross fits (V5/V6 both cutoffs; human/V6 primary only),four
+paired seeds. Intermediate25/50/75% sequence0/seed0 screens plus second nested
+sequence raw diagnostics. Five null constructions per type; draw0/seed0 fixed
+before observing geometry for cognitive screening. Total6 ISC40 and30 ISC-CI400
+fits. No automatic four-seed intermediate extension or best-fraction selection.
+Factorial effects report original paper statistic AND human directional
+agreement separately with shared paired item/seed bootstraps.
+
+Experiment6:4000 fixed proxy cells, double held-out object/feature partition;
+development recall target95%, no test tuning. Local public pinned DeBERTa,
+Flan-T5-small and Qwen2.5-0.5B-Instruct completed. Test recall .946/.922/.942;
+forward fractions .915/.929/.895. These models save little at high recall.
+Local NLI30s,Flan18s; instruction timing saved separately. Unknown/uncertain
+labels never binary training/threshold targets. No paid inference for this
+benchmark. Outside-K10 generalization remains untested.
+
+Experiment7:freeze100 features by original prevalence x provisional task group,
+known inclusion probabilities, all350 objects, K10/K20 masks and sample regions.
+700 main requests+48 order/batch checks (35000 unique+1600 repeated cells), one
+initial judge and bounded uncertain-batch adjudication. Forecast1.380318USD;
+upper8.975651USD including retry of every primary/adjudication request. Pricing
+and token assumptions explicitly inherited, not newly provider verified.
+
+User then authorized "yeah i grant a10 dollar limit". Created separate scope
+v6_feature_first100_20261208_v1 with10USD hard run cap. Shared existing ledger
+cap99.17361725,settled88.09530125,reserved.087525375,remaining10.990790625 before
+launch: no amendment/reset needed. All prior spending and abandoned liabilities
+remain untouched. Reused ScopedJournal/Caller/durable local SQLite controls;
+preserve uncertain charges and at most one replacement per phase. New explicit
+authorization/config do not overwrite the frozen uncollected plan.
+
+Paid pilot launched detached PID11194, eight bounded concurrent workers. Checks
+completed before main. At last inspection26300/35000 main cells explicitly
+labeled, .609105USD accounted including reservations. This is partial progress,
+not a claim of full completion. No new matrices or training from pilot outputs.
+
+TDD RED:missing core/diagnostics/classifier/structure/collection modules;
+missing encoder identity guard; missing directional factorial metric. Additional
+Fortran-order null-sampling test failed (zero additions) and then passed after
+using ndarray.flat rather than assigning into a copied ravel. First failed
+null preparation matrix/audit preserved in preparation_failures/attempt1;
+NO model trained on it. Fixed duplicate density-key report assembly caught
+during preparation, before any training. Partial matrices are validated and
+resumable; failed preparation is not scientific success.
+
+GREEN:43 combined tests passed in4.53s (native update parity, projection/
+identity, nested endpoints/counts, null constraints/seeds, original budget/
+receipt replay, exact response IDs, held-out thresholds, factorial pairing,
+publication exclusions). Final Fortran null test7passed1.61s and directional
+factorial test1passed4.35s. Reproduction commands in V6_FOLLOWUP.md. Training
+controller/publication only proceed after target/source preparation and all
+offline gates; no paid collection or architecture sweep automatically follows.
+
+### Follow-Up Launch / Paid Pilot End State
+
+Final preflight43passed4.08s. Prepared both nested sequences and all15 null
+matrices; exact endpoints/constraints verified, no models used failed prep.
+Local training controller launched PID19535 WITHOUT publication after safety
+review rejected the combined new-results upload scope. Asked user explicitly
+whether this follow-up's checkpoints/predictions/pilot labels may be uploaded;
+no reply yet. First two ISC pilot encoders completed. All frozen scientific
+sources now remain unchanged; supplementary identity sensitivity is separately
+versioned/manifested. No automatic paid collection occurs in the model driver.
+
+Paid feature-first run finished attempts on748 planned units:741 complete,
+1adjudication_failed (initial explicit labels preserved),6failed primary batches
+after both network attempts.34700 main cells labeled,300 missing (notnegative).
+Accounted.764302USD =settled.73537 +uncertain reserved.028932;1175requests,
+1159settled complete,16abandoned_reserved possible charges. No third attempts
+and no extra paid run. Six missing batches include five forB_4b3273582e26 and
+one forB_a4ffd56cca89. Receipt audit confirms TimeoutError/RemoteDisconnected,
+not scientific rejection. Offline summary runs separately; partial-data status
+must remain explicit. No matrix changes or training from these pilot labels.
+
+Added separate NOVA identity-sensitivity audit: identical words do not certify
+identical senses. Original plane=tool; NOVA plane includes AIRSHIP/airport
+features. Exclude declared polysemies and unverified original identities from
+the strict intersection; initial297-name report remains intact. RED missing
+identity module -> GREEN1passed3.16s. Root tabulate dependency was absent in
+the no-Matplotlib path; installed tabulate0.9.0 (formatting only), recorded in
+requirements-v6-followup.txt. Include that new requirement file when publication
+is eventually authorized; no scientific environment pins changed.
+
+### Offline Supplements and Continuing Fits
+
+Strict NOVA audit completed:277 conservative low-ambiguity matches after flagging
+9potential-polysemy and12unverified-identity exact matches (one overlap). No old
+report or training matrix changed. Initial297-name results remain a sensitivity
+analysis only. All public source artifacts are pinned and cached locally.
+
+Feature-first partial-data summary complete, including prompt-direction overlap,
+batch/order checks, region/category yields, sampling-weighted conditional recall,
+and stratified feature bootstrap. Among2429overlap cells, exact three-status
+agreement is.8024; batch/order agreement.9000-.9475. These are not independent
+human validity estimates. Weighted recall of observed feature-first positives
+byK10+source=.1355, K20+source=.2184; unverified positive yield outsideK20 cannot
+be treated as ground truth. Separate unresolved-outcome bounds include ALL
+uncertain/missing values rather than treating them as negatives:
+K10 .0970-.1676, K20 .1613-.2778. Bounds are not sampling CIs. New missingness
+test REDmissingmodule -> GREEN1passed2.13s. Pilot figures saved separately and
+visually checked after generation; no paid requests beyond1175.
+
+All6new ISC40 encoders completed.30new ISC-CI400 jobs continue under PID19535.
+Only completed checkpoints will be reused; no additional semantic labels,
+feature matrices,episodes,epochs or architectures are introduced. A local-only
+final synthesis watcher PID29305 waits for the existing controller, then
+produces reports/v6_followup_20261208_v1/final_synthesis/RESULTS.md. It corrects
+the earlier frozen integrated report's now-outdated uncollected/no-authorization
+administrative wording, incorporates277-object identity sensitivity and explicit
+partial-pilot missingness, and does NOT upload or dispatch API calls.
+Monitor finalization_status.json in addition to status.json. Publication of this
+new payload remains pending explicit user approval after safety-review rejection.
+
+## 2026-12-08: Explicitly Authorized One-Time Pilot Retry
+
+User replied "yes go aahead and rety" to the request for ONE additional attempt
+on only the six failed feature-first batches. Implemented additive recovery in
+semantic_retraining/v6_followup_retry.py; all original partial exports, reports,
+receipts, reservations and frozen scientific sources remain unchanged.
+
+Same run scope v6_feature_first100_20261208_v1 and same10USD cap (not10more).
+New unique phase authorized_third_primary_20261208 allows at most six new paid
+requests, one per exact frozen failed batch. No automatic extra retry or
+adjudication; explicit uncertain outputs are preserved. Increase HTTP timeout
+90->300seconds for this transport-only retry; prompts, IDs, model, temperature,
+output limits and feature sampling are identical. Earlier possible charges
+remain fully reserved; no allowance reset, new ledger or shared cap amendment.
+
+TDD RED:retry module missing (0.96s). GREEN:15tests passed2.48s across new retry,
+feature-first parser and original transactional budget/receipt tests. Cover
+one-call-only dispatch, exact IDs, uncertainty and replacing only missing cells
+without mutating the source. Frozen authorization/units/source hashes and test
+evidence saved before live dispatch. Reproduction:
+`PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.v6_followup_retry --live`.
+
+New additive artifacts:artifacts/v6_followup_20261208_v1/feature_first_retry_20261208_v2.
+Regenerated pilot analyses:reports/v6_followup_feature_first_retry_20261208_v2.
+Old partial-data report/figure remains historical, not silently revised. This
+approval authorizes retry only, NOT the still-pending upload of follow-up data.
+At this entry live requests have started; completion is not yet claimed.
+
+### One-Time Retry Completed
+
+All six authorized calls returned valid exact-ID responses;300/300 missing cells
+recovered. Now35000/35000 explicit labels:28575negative,4710positive,1715uncertain,
+0missing. Uncertain remains explicit,not adjudicated by additional paid calls.
+Exactly6additional requests (1181total this run),accounted.7683235USD under SAME
+10USD cap =settled.7393915 +unchanged possible-charge reservations.028932.
+No prior liability was released,no spending cap/reset/extra collection.
+
+New recovery status/complete manifest and regenerated2000-draw stratified
+feature-bootstrap report completed in feature_first_retry_20261208_v2 and
+reports/v6_followup_feature_first_retry_20261208_v2/experiment7_collected.
+Old partial exports/reports verified unchanged by their source hashes.
+No scientific feature matrices or cognitive weights changed during recovery.
+
+Final report selection updated to prefer a complete recovered pilot only after
+its new analysis manifest exists. REDmissingselector ->GREEN4tests passed3.83s,
+followed by a warning-as-error import check after correcting a report-string
+concatenation. Restarted only the waiting,non-scientific final synthesis watcher
+so it uses the new selection; archived original watcher launch record under
+finalization_history/initial_partial_pilot. Scientific training PID19535 was
+not stopped or altered. Retry approval does NOT authorize GitHub upload.
+
+## 2026-12-08: Completed Follow-Up Publication
+
+After all training,evaluation and final synthesis completed,the user explicitly
+requested "please push". This now authorizes publication of this follow-up's
+code/tests/configuration,reproduction requirements,36 new final model checkpoints,
+item-level predictions,semantic/null/completion provenance,pilot labels and all
+completed reports/figures,including the recovered complete pilot analysis.
+Previous publication rejection and pending approval are superseded by this new
+request,not by the earlier retry authorization.
+
+Validate all report/source manifests and rerun focused/native-parity/budget tests
+before committing. Include requirements-v6-followup.txt and the separate
+v6_followup_feature_first_retry_20261208_v2 report directory (the original helper
+predates these additions,so use an explicit publication file list). No frozen
+scientific source/configuration is changed for publication. Archive excludes
+downloaded public models/NOVA source files,live ledger,credentials,provider
+receipts and redundant epoch optimizer states. Keep initial partial reports and
+their recovered successor clearly versioned. No new calls or model training.
+Record the final publication outcome only after the remote push succeeds.

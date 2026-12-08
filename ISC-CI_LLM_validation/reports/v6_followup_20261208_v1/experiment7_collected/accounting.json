@@ -1,0 +1,12 @@
+{
+  "accounted_usd": 0.764302,
+  "remaining_usd": 9.235698,
+  "requests": 1175,
+  "reserved_usd": 0.028932,
+  "run_cap_usd": 10.0,
+  "settled_usd": 0.73537,
+  "states": {
+    "abandoned_reserved": 16,
+    "complete": 1159
+  }
+}

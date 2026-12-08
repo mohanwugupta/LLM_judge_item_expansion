@@ -1,0 +1,87 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "judgments": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "ISC0000",
+              "ISC0001",
+              "ISC0002",
+              "ISC0003",
+              "ISC0004",
+              "ISC0005",
+              "ISC0006",
+              "ISC0007",
+              "ISC0008",
+              "ISC0009",
+              "ISC0010",
+              "ISC0011",
+              "ISC0012",
+              "ISC0013",
+              "ISC0014",
+              "ISC0015",
+              "ISC0016",
+              "ISC0017",
+              "ISC0018",
+              "ISC0019",
+              "ISC0020",
+              "ISC0021",
+              "ISC0022",
+              "ISC0023",
+              "ISC0024",
+              "ISC0025",
+              "ISC0026",
+              "ISC0027",
+              "ISC0028",
+              "ISC0029",
+              "ISC0030",
+              "ISC0031",
+              "ISC0032",
+              "ISC0033",
+              "ISC0034",
+              "ISC0035",
+              "ISC0036",
+              "ISC0037",
+              "ISC0038",
+              "ISC0039",
+              "ISC0040",
+              "ISC0041",
+              "ISC0042",
+              "ISC0043",
+              "ISC0044",
+              "ISC0045",
+              "ISC0046",
+              "ISC0047",
+              "ISC0048",
+              "ISC0049"
+            ],
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "positive",
+              "negative",
+              "uncertain"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status"
+        ],
+        "type": "object"
+      },
+      "maxItems": 50,
+      "minItems": 50,
+      "type": "array"
+    }
+  },
+  "required": [
+    "judgments"
+  ],
+  "type": "object"
+}
