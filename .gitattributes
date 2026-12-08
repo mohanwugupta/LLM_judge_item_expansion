@@ -29,3 +29,6 @@ ISC-CI_LLM_validation/reports/semantic_retraining_v5_consolidation_20261207_*/*.
 ISC-CI_LLM_validation/inputs/v6_completion_20261208_outputs.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/semantic_retraining_v6_k10_collection_20261208_v2/provisional_positive_presence.csv filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/semantic_retraining_v6_k10_collection_20261208_v2/association_state_codes.csv filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/inputs/v6_full_pipeline_20261208_outputs.tar.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/semantic_retraining_v6_training_20261208_v2/**/*.npz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/semantic_retraining_v6_training_20261208_v2/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text

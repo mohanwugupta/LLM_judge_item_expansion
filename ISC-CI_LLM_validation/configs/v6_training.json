@@ -1,0 +1,22 @@
+{
+  "version": "v6-full-isc-iscci-training-2",
+  "output_directory": "artifacts/semantic_retraining_v6_training_20261208_v2",
+  "report_directory": "reports/semantic_retraining_v6_training_20261208_v2",
+  "conditions": ["v5_nli", "v6_k10", "v6_k10_random"],
+  "seeds": [0, 1, 2, 3],
+  "stage1_epochs": 40,
+  "stage2_epochs": 400,
+  "stage2_minimum_prevalence": [4, 1],
+  "randomization_seed": 20261208,
+  "randomization_swaps_per_edge": 10,
+  "randomization_max_proposals": 10000000,
+  "randomization_matrices": 1,
+  "randomization_feature_strata": "Projected prevalence0,1-3,>=4; swaps within strata preserve each row's counts for both downstream retention variants.",
+  "bootstrap_repetitions": 2000,
+  "analysis_seed": 20261207,
+  "classification_policy": "Reuse each exact canonical description's existing final numeric task label. Preserve all uncertainty/out-of-inventory flags and alias conflicts; no majority override, new calls, or dropping nonempty features.",
+  "target_policy": "Presence-only targets: original V5 assigned positives plus explicit final V6 positives. Verified negative, uncertain, missing and unjudged cells remain distinct in provenance but contribute zero to the frozen full-vector binary objective. Zero is not a claim of verified negative ground truth. Synthetic random targets are explicitly labeled nonjudgments.",
+  "projection_policy": "Unchanged released293-row projection, including13 reused rows and27 unverified names. Random swaps only between source rows of equal projection multiplicity preserve both350-domain and293-projected margins exactly.",
+  "no_paid_calls": true,
+  "no_behavioral_tuning": true
+}

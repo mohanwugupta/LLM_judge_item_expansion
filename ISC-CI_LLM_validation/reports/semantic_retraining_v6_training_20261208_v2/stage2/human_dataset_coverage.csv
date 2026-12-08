@@ -1,0 +1,601 @@
+condition,seed,task,dataset,original_items,predicted_items,paper_selected_items,original_observations,observed_human_judgments_available
+v5_nli_min1,0,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min1,0,context,context,41,41,38,1750,True
+v5_nli_min1,0,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min1,0,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min1,0,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min1,0,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min1,0,induction,Rips,42,42,42,42,True
+v5_nli_min1,0,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min1,0,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min1,0,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min1,0,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min1,0,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min1,0,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min1,0,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min1,0,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min1,0,similarity,Birds,435,435,435,7395,True
+v5_nli_min1,0,similarity,Clothing,406,406,406,9744,True
+v5_nli_min1,0,similarity,Fish,253,253,253,4301,True
+v5_nli_min1,0,similarity,Insects,325,325,325,5525,True
+v5_nli_min1,0,similarity,Mammals,435,435,435,8265,True
+v5_nli_min1,0,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min1,0,similarity,Tools,351,351,351,6318,True
+v5_nli_min1,0,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min1,0,similarity,Weapons,171,171,171,4275,True
+v5_nli_min1,0,thematic,thematic,58,58,58,1750,True
+v5_nli_min1,1,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min1,1,context,context,41,41,38,1750,True
+v5_nli_min1,1,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min1,1,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min1,1,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min1,1,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min1,1,induction,Rips,42,42,42,42,True
+v5_nli_min1,1,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min1,1,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min1,1,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min1,1,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min1,1,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min1,1,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min1,1,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min1,1,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min1,1,similarity,Birds,435,435,435,7395,True
+v5_nli_min1,1,similarity,Clothing,406,406,406,9744,True
+v5_nli_min1,1,similarity,Fish,253,253,253,4301,True
+v5_nli_min1,1,similarity,Insects,325,325,325,5525,True
+v5_nli_min1,1,similarity,Mammals,435,435,435,8265,True
+v5_nli_min1,1,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min1,1,similarity,Tools,351,351,351,6318,True
+v5_nli_min1,1,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min1,1,similarity,Weapons,171,171,171,4275,True
+v5_nli_min1,1,thematic,thematic,58,58,58,1750,True
+v5_nli_min1,2,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min1,2,context,context,41,41,38,1750,True
+v5_nli_min1,2,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min1,2,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min1,2,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min1,2,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min1,2,induction,Rips,42,42,42,42,True
+v5_nli_min1,2,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min1,2,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min1,2,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min1,2,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min1,2,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min1,2,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min1,2,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min1,2,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min1,2,similarity,Birds,435,435,435,7395,True
+v5_nli_min1,2,similarity,Clothing,406,406,406,9744,True
+v5_nli_min1,2,similarity,Fish,253,253,253,4301,True
+v5_nli_min1,2,similarity,Insects,325,325,325,5525,True
+v5_nli_min1,2,similarity,Mammals,435,435,435,8265,True
+v5_nli_min1,2,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min1,2,similarity,Tools,351,351,351,6318,True
+v5_nli_min1,2,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min1,2,similarity,Weapons,171,171,171,4275,True
+v5_nli_min1,2,thematic,thematic,58,58,58,1750,True
+v5_nli_min1,3,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min1,3,context,context,41,41,38,1750,True
+v5_nli_min1,3,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min1,3,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min1,3,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min1,3,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min1,3,induction,Rips,42,42,42,42,True
+v5_nli_min1,3,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min1,3,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min1,3,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min1,3,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min1,3,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min1,3,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min1,3,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min1,3,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min1,3,similarity,Birds,435,435,435,7395,True
+v5_nli_min1,3,similarity,Clothing,406,406,406,9744,True
+v5_nli_min1,3,similarity,Fish,253,253,253,4301,True
+v5_nli_min1,3,similarity,Insects,325,325,325,5525,True
+v5_nli_min1,3,similarity,Mammals,435,435,435,8265,True
+v5_nli_min1,3,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min1,3,similarity,Tools,351,351,351,6318,True
+v5_nli_min1,3,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min1,3,similarity,Weapons,171,171,171,4275,True
+v5_nli_min1,3,thematic,thematic,58,58,58,1750,True
+v5_nli_min4,0,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min4,0,context,context,41,41,38,1750,True
+v5_nli_min4,0,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min4,0,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min4,0,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min4,0,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min4,0,induction,Rips,42,42,42,42,True
+v5_nli_min4,0,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min4,0,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min4,0,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min4,0,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min4,0,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min4,0,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min4,0,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min4,0,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min4,0,similarity,Birds,435,435,435,7395,True
+v5_nli_min4,0,similarity,Clothing,406,406,406,9744,True
+v5_nli_min4,0,similarity,Fish,253,253,253,4301,True
+v5_nli_min4,0,similarity,Insects,325,325,325,5525,True
+v5_nli_min4,0,similarity,Mammals,435,435,435,8265,True
+v5_nli_min4,0,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min4,0,similarity,Tools,351,351,351,6318,True
+v5_nli_min4,0,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min4,0,similarity,Weapons,171,171,171,4275,True
+v5_nli_min4,0,thematic,thematic,58,58,58,1750,True
+v5_nli_min4,1,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min4,1,context,context,41,41,38,1750,True
+v5_nli_min4,1,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min4,1,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min4,1,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min4,1,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min4,1,induction,Rips,42,42,42,42,True
+v5_nli_min4,1,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min4,1,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min4,1,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min4,1,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min4,1,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min4,1,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min4,1,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min4,1,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min4,1,similarity,Birds,435,435,435,7395,True
+v5_nli_min4,1,similarity,Clothing,406,406,406,9744,True
+v5_nli_min4,1,similarity,Fish,253,253,253,4301,True
+v5_nli_min4,1,similarity,Insects,325,325,325,5525,True
+v5_nli_min4,1,similarity,Mammals,435,435,435,8265,True
+v5_nli_min4,1,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min4,1,similarity,Tools,351,351,351,6318,True
+v5_nli_min4,1,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min4,1,similarity,Weapons,171,171,171,4275,True
+v5_nli_min4,1,thematic,thematic,58,58,58,1750,True
+v5_nli_min4,2,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min4,2,context,context,41,41,38,1750,True
+v5_nli_min4,2,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min4,2,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min4,2,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min4,2,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min4,2,induction,Rips,42,42,42,42,True
+v5_nli_min4,2,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min4,2,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min4,2,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min4,2,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min4,2,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min4,2,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min4,2,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min4,2,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min4,2,similarity,Birds,435,435,435,7395,True
+v5_nli_min4,2,similarity,Clothing,406,406,406,9744,True
+v5_nli_min4,2,similarity,Fish,253,253,253,4301,True
+v5_nli_min4,2,similarity,Insects,325,325,325,5525,True
+v5_nli_min4,2,similarity,Mammals,435,435,435,8265,True
+v5_nli_min4,2,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min4,2,similarity,Tools,351,351,351,6318,True
+v5_nli_min4,2,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min4,2,similarity,Weapons,171,171,171,4275,True
+v5_nli_min4,2,thematic,thematic,58,58,58,1750,True
+v5_nli_min4,3,asymmetry,asymmetry,50,50,34,1750,True
+v5_nli_min4,3,context,context,41,41,38,1750,True
+v5_nli_min4,3,induction,Bhatia - Exp 1,132,132,132,132,True
+v5_nli_min4,3,induction,Bhatia - Exp 3,124,124,124,124,True
+v5_nli_min4,3,induction,Han - Exp 2,759,759,759,759,True
+v5_nli_min4,3,induction,Osherson - Exp 4,10,10,10,10,True
+v5_nli_min4,3,induction,Rips,42,42,42,42,True
+v5_nli_min4,3,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v5_nli_min4,3,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v5_nli_min4,3,phenomena,Monotonicity,1000,1000,1000,1000,False
+v5_nli_min4,3,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v5_nli_min4,3,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v5_nli_min4,3,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v5_nli_min4,3,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v5_nli_min4,3,phenomena,Thematic Match,1000,1000,1000,1000,False
+v5_nli_min4,3,similarity,Birds,435,435,435,7395,True
+v5_nli_min4,3,similarity,Clothing,406,406,406,9744,True
+v5_nli_min4,3,similarity,Fish,253,253,253,4301,True
+v5_nli_min4,3,similarity,Insects,325,325,325,5525,True
+v5_nli_min4,3,similarity,Mammals,435,435,435,8265,True
+v5_nli_min4,3,similarity,Reptiles,190,190,190,3800,True
+v5_nli_min4,3,similarity,Tools,351,351,351,6318,True
+v5_nli_min4,3,similarity,Vehicles,351,351,351,5265,True
+v5_nli_min4,3,similarity,Weapons,171,171,171,4275,True
+v5_nli_min4,3,thematic,thematic,58,58,58,1750,True
+v6_k10_min1,0,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min1,0,context,context,41,41,38,1750,True
+v6_k10_min1,0,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min1,0,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min1,0,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min1,0,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min1,0,induction,Rips,42,42,42,42,True
+v6_k10_min1,0,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min1,0,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min1,0,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min1,0,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min1,0,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min1,0,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min1,0,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min1,0,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min1,0,similarity,Birds,435,435,435,7395,True
+v6_k10_min1,0,similarity,Clothing,406,406,406,9744,True
+v6_k10_min1,0,similarity,Fish,253,253,253,4301,True
+v6_k10_min1,0,similarity,Insects,325,325,325,5525,True
+v6_k10_min1,0,similarity,Mammals,435,435,435,8265,True
+v6_k10_min1,0,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min1,0,similarity,Tools,351,351,351,6318,True
+v6_k10_min1,0,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min1,0,similarity,Weapons,171,171,171,4275,True
+v6_k10_min1,0,thematic,thematic,58,58,58,1750,True
+v6_k10_min1,1,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min1,1,context,context,41,41,38,1750,True
+v6_k10_min1,1,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min1,1,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min1,1,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min1,1,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min1,1,induction,Rips,42,42,42,42,True
+v6_k10_min1,1,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min1,1,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min1,1,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min1,1,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min1,1,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min1,1,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min1,1,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min1,1,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min1,1,similarity,Birds,435,435,435,7395,True
+v6_k10_min1,1,similarity,Clothing,406,406,406,9744,True
+v6_k10_min1,1,similarity,Fish,253,253,253,4301,True
+v6_k10_min1,1,similarity,Insects,325,325,325,5525,True
+v6_k10_min1,1,similarity,Mammals,435,435,435,8265,True
+v6_k10_min1,1,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min1,1,similarity,Tools,351,351,351,6318,True
+v6_k10_min1,1,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min1,1,similarity,Weapons,171,171,171,4275,True
+v6_k10_min1,1,thematic,thematic,58,58,58,1750,True
+v6_k10_min1,2,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min1,2,context,context,41,41,38,1750,True
+v6_k10_min1,2,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min1,2,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min1,2,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min1,2,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min1,2,induction,Rips,42,42,42,42,True
+v6_k10_min1,2,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min1,2,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min1,2,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min1,2,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min1,2,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min1,2,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min1,2,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min1,2,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min1,2,similarity,Birds,435,435,435,7395,True
+v6_k10_min1,2,similarity,Clothing,406,406,406,9744,True
+v6_k10_min1,2,similarity,Fish,253,253,253,4301,True
+v6_k10_min1,2,similarity,Insects,325,325,325,5525,True
+v6_k10_min1,2,similarity,Mammals,435,435,435,8265,True
+v6_k10_min1,2,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min1,2,similarity,Tools,351,351,351,6318,True
+v6_k10_min1,2,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min1,2,similarity,Weapons,171,171,171,4275,True
+v6_k10_min1,2,thematic,thematic,58,58,58,1750,True
+v6_k10_min1,3,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min1,3,context,context,41,41,38,1750,True
+v6_k10_min1,3,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min1,3,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min1,3,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min1,3,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min1,3,induction,Rips,42,42,42,42,True
+v6_k10_min1,3,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min1,3,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min1,3,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min1,3,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min1,3,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min1,3,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min1,3,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min1,3,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min1,3,similarity,Birds,435,435,435,7395,True
+v6_k10_min1,3,similarity,Clothing,406,406,406,9744,True
+v6_k10_min1,3,similarity,Fish,253,253,253,4301,True
+v6_k10_min1,3,similarity,Insects,325,325,325,5525,True
+v6_k10_min1,3,similarity,Mammals,435,435,435,8265,True
+v6_k10_min1,3,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min1,3,similarity,Tools,351,351,351,6318,True
+v6_k10_min1,3,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min1,3,similarity,Weapons,171,171,171,4275,True
+v6_k10_min1,3,thematic,thematic,58,58,58,1750,True
+v6_k10_min4,0,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min4,0,context,context,41,41,38,1750,True
+v6_k10_min4,0,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min4,0,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min4,0,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min4,0,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min4,0,induction,Rips,42,42,42,42,True
+v6_k10_min4,0,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min4,0,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min4,0,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min4,0,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min4,0,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min4,0,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min4,0,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min4,0,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min4,0,similarity,Birds,435,435,435,7395,True
+v6_k10_min4,0,similarity,Clothing,406,406,406,9744,True
+v6_k10_min4,0,similarity,Fish,253,253,253,4301,True
+v6_k10_min4,0,similarity,Insects,325,325,325,5525,True
+v6_k10_min4,0,similarity,Mammals,435,435,435,8265,True
+v6_k10_min4,0,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min4,0,similarity,Tools,351,351,351,6318,True
+v6_k10_min4,0,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min4,0,similarity,Weapons,171,171,171,4275,True
+v6_k10_min4,0,thematic,thematic,58,58,58,1750,True
+v6_k10_min4,1,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min4,1,context,context,41,41,38,1750,True
+v6_k10_min4,1,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min4,1,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min4,1,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min4,1,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min4,1,induction,Rips,42,42,42,42,True
+v6_k10_min4,1,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min4,1,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min4,1,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min4,1,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min4,1,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min4,1,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min4,1,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min4,1,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min4,1,similarity,Birds,435,435,435,7395,True
+v6_k10_min4,1,similarity,Clothing,406,406,406,9744,True
+v6_k10_min4,1,similarity,Fish,253,253,253,4301,True
+v6_k10_min4,1,similarity,Insects,325,325,325,5525,True
+v6_k10_min4,1,similarity,Mammals,435,435,435,8265,True
+v6_k10_min4,1,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min4,1,similarity,Tools,351,351,351,6318,True
+v6_k10_min4,1,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min4,1,similarity,Weapons,171,171,171,4275,True
+v6_k10_min4,1,thematic,thematic,58,58,58,1750,True
+v6_k10_min4,2,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min4,2,context,context,41,41,38,1750,True
+v6_k10_min4,2,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min4,2,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min4,2,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min4,2,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min4,2,induction,Rips,42,42,42,42,True
+v6_k10_min4,2,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min4,2,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min4,2,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min4,2,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min4,2,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min4,2,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min4,2,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min4,2,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min4,2,similarity,Birds,435,435,435,7395,True
+v6_k10_min4,2,similarity,Clothing,406,406,406,9744,True
+v6_k10_min4,2,similarity,Fish,253,253,253,4301,True
+v6_k10_min4,2,similarity,Insects,325,325,325,5525,True
+v6_k10_min4,2,similarity,Mammals,435,435,435,8265,True
+v6_k10_min4,2,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min4,2,similarity,Tools,351,351,351,6318,True
+v6_k10_min4,2,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min4,2,similarity,Weapons,171,171,171,4275,True
+v6_k10_min4,2,thematic,thematic,58,58,58,1750,True
+v6_k10_min4,3,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_min4,3,context,context,41,41,38,1750,True
+v6_k10_min4,3,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_min4,3,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_min4,3,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_min4,3,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_min4,3,induction,Rips,42,42,42,42,True
+v6_k10_min4,3,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_min4,3,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_min4,3,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_min4,3,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_min4,3,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_min4,3,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_min4,3,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_min4,3,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_min4,3,similarity,Birds,435,435,435,7395,True
+v6_k10_min4,3,similarity,Clothing,406,406,406,9744,True
+v6_k10_min4,3,similarity,Fish,253,253,253,4301,True
+v6_k10_min4,3,similarity,Insects,325,325,325,5525,True
+v6_k10_min4,3,similarity,Mammals,435,435,435,8265,True
+v6_k10_min4,3,similarity,Reptiles,190,190,190,3800,True
+v6_k10_min4,3,similarity,Tools,351,351,351,6318,True
+v6_k10_min4,3,similarity,Vehicles,351,351,351,5265,True
+v6_k10_min4,3,similarity,Weapons,171,171,171,4275,True
+v6_k10_min4,3,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min1,0,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min1,0,context,context,41,41,38,1750,True
+v6_k10_random_min1,0,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min1,0,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min1,0,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min1,0,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min1,0,induction,Rips,42,42,42,42,True
+v6_k10_random_min1,0,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min1,0,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min1,0,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min1,0,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,0,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,0,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min1,0,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min1,0,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min1,0,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min1,0,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min1,0,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min1,0,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min1,0,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min1,0,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min1,0,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min1,0,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min1,0,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min1,0,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min1,1,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min1,1,context,context,41,41,38,1750,True
+v6_k10_random_min1,1,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min1,1,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min1,1,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min1,1,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min1,1,induction,Rips,42,42,42,42,True
+v6_k10_random_min1,1,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min1,1,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min1,1,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min1,1,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,1,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,1,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min1,1,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min1,1,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min1,1,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min1,1,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min1,1,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min1,1,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min1,1,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min1,1,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min1,1,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min1,1,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min1,1,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min1,1,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min1,2,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min1,2,context,context,41,41,38,1750,True
+v6_k10_random_min1,2,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min1,2,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min1,2,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min1,2,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min1,2,induction,Rips,42,42,42,42,True
+v6_k10_random_min1,2,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min1,2,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min1,2,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min1,2,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,2,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,2,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min1,2,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min1,2,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min1,2,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min1,2,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min1,2,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min1,2,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min1,2,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min1,2,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min1,2,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min1,2,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min1,2,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min1,2,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min1,3,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min1,3,context,context,41,41,38,1750,True
+v6_k10_random_min1,3,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min1,3,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min1,3,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min1,3,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min1,3,induction,Rips,42,42,42,42,True
+v6_k10_random_min1,3,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min1,3,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min1,3,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min1,3,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,3,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min1,3,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min1,3,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min1,3,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min1,3,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min1,3,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min1,3,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min1,3,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min1,3,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min1,3,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min1,3,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min1,3,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min1,3,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min1,3,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min4,0,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min4,0,context,context,41,41,38,1750,True
+v6_k10_random_min4,0,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min4,0,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min4,0,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min4,0,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min4,0,induction,Rips,42,42,42,42,True
+v6_k10_random_min4,0,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min4,0,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min4,0,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min4,0,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,0,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,0,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min4,0,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min4,0,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min4,0,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min4,0,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min4,0,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min4,0,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min4,0,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min4,0,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min4,0,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min4,0,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min4,0,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min4,0,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min4,1,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min4,1,context,context,41,41,38,1750,True
+v6_k10_random_min4,1,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min4,1,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min4,1,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min4,1,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min4,1,induction,Rips,42,42,42,42,True
+v6_k10_random_min4,1,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min4,1,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min4,1,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min4,1,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,1,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,1,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min4,1,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min4,1,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min4,1,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min4,1,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min4,1,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min4,1,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min4,1,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min4,1,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min4,1,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min4,1,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min4,1,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min4,1,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min4,2,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min4,2,context,context,41,41,38,1750,True
+v6_k10_random_min4,2,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min4,2,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min4,2,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min4,2,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min4,2,induction,Rips,42,42,42,42,True
+v6_k10_random_min4,2,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min4,2,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min4,2,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min4,2,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,2,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,2,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min4,2,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min4,2,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min4,2,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min4,2,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min4,2,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min4,2,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min4,2,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min4,2,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min4,2,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min4,2,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min4,2,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min4,2,thematic,thematic,58,58,58,1750,True
+v6_k10_random_min4,3,asymmetry,asymmetry,50,50,34,1750,True
+v6_k10_random_min4,3,context,context,41,41,38,1750,True
+v6_k10_random_min4,3,induction,Bhatia - Exp 1,132,132,132,132,True
+v6_k10_random_min4,3,induction,Bhatia - Exp 3,124,124,124,124,True
+v6_k10_random_min4,3,induction,Han - Exp 2,759,759,759,759,True
+v6_k10_random_min4,3,induction,Osherson - Exp 4,10,10,10,10,True
+v6_k10_random_min4,3,induction,Rips,42,42,42,42,True
+v6_k10_random_min4,3,nonmonotonicity,nonmonotonicity,80,80,80,979,True
+v6_k10_random_min4,3,phenomena,Conclusion Typicality,1000,1000,1000,1000,False
+v6_k10_random_min4,3,phenomena,Monotonicity,1000,1000,1000,1000,False
+v6_k10_random_min4,3,phenomena,Non-Monotonicity (Cross-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,3,phenomena,Non-Monotonicity (In-Category),1000,1000,1000,1000,False
+v6_k10_random_min4,3,phenomena,Premise Diversity,1000,1000,1000,1000,False
+v6_k10_random_min4,3,phenomena,Premise-Conclusion Similarity,1000,1000,1000,1000,False
+v6_k10_random_min4,3,phenomena,Thematic Match,1000,1000,1000,1000,False
+v6_k10_random_min4,3,similarity,Birds,435,435,435,7395,True
+v6_k10_random_min4,3,similarity,Clothing,406,406,406,9744,True
+v6_k10_random_min4,3,similarity,Fish,253,253,253,4301,True
+v6_k10_random_min4,3,similarity,Insects,325,325,325,5525,True
+v6_k10_random_min4,3,similarity,Mammals,435,435,435,8265,True
+v6_k10_random_min4,3,similarity,Reptiles,190,190,190,3800,True
+v6_k10_random_min4,3,similarity,Tools,351,351,351,6318,True
+v6_k10_random_min4,3,similarity,Vehicles,351,351,351,5265,True
+v6_k10_random_min4,3,similarity,Weapons,171,171,171,4275,True
+v6_k10_random_min4,3,thematic,thematic,58,58,58,1750,True

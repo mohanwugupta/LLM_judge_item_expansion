@@ -5616,3 +5616,75 @@ the stopped run's10570rawreceipts and localunitresults plus read-only per-run
 accounting extract. Exclude liveauthoritativeledger,7.3GBhistoricalbackup,
 credentials and Pythonenvironment. Do not resetcaps,releaseunusedauthorization,
 restartcollection,orchange frozen scientific outputs for publication.
+
+## 2026-12-08: Full V6 Modeling Pipeline and Publication Authorization
+
+Implemented the attached full-pipeline PRD in a new versioned study:
+`artifacts/semantic_retraining_v6_training_20261208_v2` (under validation).
+Three conditions (V5 NLI, V6 K10, constrained random additions), four seeds;
+12 original ISC 40-epoch runs and 24 matched ISC-CI 400-epoch runs, with
+projected feature prevalence cutoffs >=4 and >=1. Historical models remain
+unchanged. No paid API requests or additional labels.
+
+All 12,715 canonical descriptions reuse existing exact automated 33-class
+task labels. Preserve 544 member-label conflicts, 5,075 uncertain canonical
+labels, and 180 out-of-inventory flags. Random additions preserve both domain
+and projected margins, including retained-feature inventory row margins.
+The constrained swap chain changes 31.7% of added edges; do not claim an
+independent uniform random graph. Raw RDM correlations are .372 V5, .606 V6,
+and .617 random; these are not behavioral validation.
+
+TDD RED: missing data/evaluation/report/publication modules and a failing
+retention-stratum margin test. GREEN: 12 focused new tests passed in 3.65s;
+full new-plus-existing capacity/rare-feature preflight: 25 passed in 4.13s.
+Tests include exact native ISC and ISC-CI training parity and null margins.
+Stage1 profile: 2.124 seconds/epoch with diagnostics, 1.43 GB peak RSS;
+profile weights discarded. Stage2 profiling occurs before longer training.
+
+Launched existing local-only controller PID 54897, two concurrent workers:
+`.venv/bin/python ISC-CI_LLM_validation/run_v6_full_study.py --background --workers 2`.
+Confirmed two Stage1 jobs completed; remaining jobs/evaluation still pending.
+See controller_status.json, controller.log, status.json and logs/ in output.
+
+User subsequently explicitly authorized uploading the new checkpoints and raw
+predictions ("Yeah, go ahead and upload those."). Queue publication only after
+the existing controller completes training and both validated result reports.
+Do not launch duplicate training or modify frozen scientific sources. Publish
+via `python -m semantic_retraining.v6_training_publication` with validation
+directory on PYTHONPATH; helper checks source/report hashes and all 36 final
+checkpoint markers before committing/pushing main. Archive excludes credentials,
+live ledgers, and intermediate ISC-CI optimizer checkpoints. Any controller,
+validation, archive-size, or Git-history failure stops publication, not bypasses
+the checks. This entry records authorization, not a claim of completed upload.
+
+## 2026-12-08: CPU Control-Evaluation Recovery (No Retraining)
+
+All 12 Stage1 and 24 Stage2 jobs completed. The controller then stopped in
+`luna_control_learning._run_one` on its initial size prediction: the original
+`data.make_behavioral_experiment_training_data` auto-allocated MPS tensors via
+`set_torch_device()`, but `make_control` explicitly constructed a CPU model.
+The same auto-selection affects `make_full_distractor_training_data`.
+
+Added `semantic_retraining/v6_training_recovery.py`, leaving every frozen
+scientific source and its original hash manifest unchanged. A scoped device
+selector patch allocates original control stimuli on CPU, then restores the
+selector. Native original data generation, transfer, optimizer, scoring,
+settings, and completed checkpoint files are unchanged. The recovery driver
+verifies all completion manifests/files and records checkpoint hashes before
+running controls, human evaluation, base report, consolidated interpretation,
+and the previously authorized publication. No API calls or new labels.
+
+TDD RED: recovery test collection failed on missing recovery module (1.56s).
+GREEN: three new tests passed in 5.23s, including exact native stimulus/RNG
+parity for both control factories and restoration after exceptions. Combined
+native parity, control, V6, rare-feature and capacity suite: 35 passed in11.70s
+(16 existing pandas/pingouin deprecation warnings).
+
+Resumed detached evaluation PID76363 with:
+`PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.v6_training_recovery --background --publish-when-complete`.
+Publication is explicitly user-authorized; it remains gated on completed
+reports and source/checkpoint validation. Monitor evaluation_recovery_status.json
+and evaluation_recovery.log. Preserve the stopped original controller and
+publication-watcher records as evidence, not current status. No duplicate
+training or evaluation launched. At this entry the active stage is controls;
+this is not a claim of finished human results or upload.

@@ -1,0 +1,16 @@
+task,dataset,status,participants,split_half_pearson_mean,spearman_brown_reliability_mean,spearman_brown_low,spearman_brown_high,interpretation
+induction,all,unavailable_no_individual_human_responses,,,,,,
+phenomena,all,unavailable_no_individual_human_responses,,,,,,
+thematic,thematic,estimated_from_original_participants,50.0,0.6062541858869597,0.7523478420162261,0.6469739268852309,0.855390995988209,"reliability estimate, not a guaranteed model noise ceiling"
+nonmonotonicity,nonmonotonicity,estimated_from_original_participants,29.0,0.2226006184296056,0.3590073590497622,0.17306363142649914,0.5066630928016058,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Birds,estimated_from_original_participants,17.0,0.82709103015229,0.9053004369700531,0.8870293817908277,0.9206489711899802,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Clothing,estimated_from_original_participants,24.0,0.7881477100802247,0.8812810123803891,0.8431131161502202,0.9056185062096741,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Fish,estimated_from_original_participants,17.0,0.7508945051987639,0.857415559421046,0.8201276120188541,0.8866868604709802,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Insects,estimated_from_original_participants,17.0,0.8104559284171503,0.8952141220574461,0.8782534778775004,0.915966703805772,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Mammals,estimated_from_original_participants,19.0,0.8567596845127372,0.9227937144032401,0.9041941477821069,0.9354452065930894,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Reptiles,estimated_from_original_participants,20.0,0.8459450040530072,0.9160361564462964,0.8585105782445303,0.9486925424173318,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Tools,estimated_from_original_participants,18.0,0.781450139799205,0.8770741079644031,0.8406880988584208,0.902104463284485,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Vehicles,estimated_from_original_participants,15.0,0.9136402492800708,0.9548566619199143,0.9467238091298446,0.961902146656941,"reliability estimate, not a guaranteed model noise ceiling"
+similarity,Weapons,estimated_from_original_participants,25.0,0.8957151652912168,0.9449286722193885,0.9283184095109868,0.9615997050584985,"reliability estimate, not a guaranteed model noise ceiling"
+asymmetry,asymmetry,estimated_from_original_participants,50.0,0.8727514687911462,0.9318871346876062,0.9064560521486832,0.9563238318962889,"reliability estimate, not a guaranteed model noise ceiling"
+context,context,estimated_from_original_participants,50.0,0.274911978570291,0.4061077006076138,-0.04715603042003284,0.6697962092488277,"reliability estimate, not a guaranteed model noise ceiling"

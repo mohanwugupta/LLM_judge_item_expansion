@@ -1,0 +1,7 @@
+condition,minimum,features,positive_cells,singleton_features,empty_objects
+v5_nli,4,515,3689,0,1
+v5_nli,1,10771,16227,8415,0
+v6_k10,4,4457,48153,0,0
+v6_k10,1,11041,58699,3787,0
+v6_k10_random,4,4457,48153,0,0
+v6_k10_random,1,11041,58699,3787,0
