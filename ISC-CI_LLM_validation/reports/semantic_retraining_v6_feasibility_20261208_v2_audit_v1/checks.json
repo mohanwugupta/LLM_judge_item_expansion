@@ -1,0 +1,11 @@
+{
+  "candidate_masks_verified": 64,
+  "complete": true,
+  "configurations": 1344,
+  "expanded_tokens_reproduce_costs": true,
+  "ledger_readonly_unchanged": true,
+  "monotonic_k": true,
+  "no_matrix_changes": true,
+  "no_paid_calls": true,
+  "original_hashes_checked": 131
+}

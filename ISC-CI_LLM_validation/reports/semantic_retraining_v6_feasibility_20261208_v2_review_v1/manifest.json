@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_v6_feasibility_20261208_v2_review_v1/RESULTS.md": "fb07beadc6351e81585bf1358de4053793f6c3f70c08713e9077010f348871b3",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_v6_feasibility_20261208_v2_review_v1/compact_comparison.csv": "39f25309f58680877a3267f0f28bce6c6560c868d3d2d8df695880ee57ae9a00",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_v6_feasibility_20261208_v2_review_v1/cost_coverage.pdf": "06110f29ad4dd3825d9e7afa21697b6f89eebe9c59813a4abd8364c3879a8eb5",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_v6_feasibility_20261208_v2_review_v1/cost_coverage.png": "9b155d1927fb4053028ebe95e5515acf7bee05312712291e938a2e3a203de31e",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_v6_feasibility_20261208_v2_review_v1/minimum_feature_first_pilot.csv": "dfb4d645c8538c3c8751ab43d2cf67b33a59045e8c50582099a8f23f407a99f6"
+  },
+  "no_paid_calls": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/configs/v6_completion_feasibility.json": "aa1937b578dfe8dd90fa7f5295e99b8428ed7470b0b65cdb04f549954639f420",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/semantic_retraining_v6_feasibility_20261208_v2/manifest.json": "3bdd9cc05b5571765d0183ced1ef51863f578ef54734dea0869dd30aacdaff2c",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/review_v6_feasibility.py": "62dde244de70e649f16214b65e7c36cb481c779ad3a4eaf96517db8b08c5bfb5"
+  }
+}

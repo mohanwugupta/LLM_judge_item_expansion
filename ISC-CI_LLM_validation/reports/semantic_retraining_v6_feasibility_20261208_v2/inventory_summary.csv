@@ -1,0 +1,9 @@
+condition,objects,features,assigned_positive_cells,verified_negative_cells,conflicting_positive_negative,unassigned_unjudged_cells
+v3_1_B,350,15145,20993,496,496,5279757
+original_procedure_safe,350,13135,18921,422,422,4578329
+strict_profile_085_050,350,13591,19247,457,457,4737603
+embedding_080,350,12096,18341,397,397,4215259
+embedding_085,350,12873,18930,423,423,4486620
+embedding_090,350,13719,19690,447,447,4781960
+embedding_095,350,14512,20423,477,477,5058777
+bidirectional_nli,350,12715,18790,417,417,4431460

@@ -5416,3 +5416,203 @@ NLI model weights, Python environments, and incomplete feasibility runs.
 Keep original scientific outputs and manifests unchanged; publication/extraction
 commands documented in V5_CONSOLIDATION_COMPARISON.md. No new scientific runs,
 paid API requests, or training authorized or launched for publication.
+
+## 2026-12-08: V6 Completion Cost and Feasibility
+
+User requested offline neighbor completion (A) vs feature-first applicability
+(B) cost analysis. No paid/API/provider-count requests,matrix edits,merges,
+training or budget changes. Reviewed existing counts,prompts,token utility,
+source judgment records,original350-object identity metadata and frozen V5.
+All7 completed V5 variants plus rawV3.1B included;primary raw andNLI V5.
+
+Pricing official model page checkedread-only2026-12-08:
+https://developers.openai.com/api/docs/models/gpt-6-luna
+input.10/M,cachewrite.125/M,cached.01/M,output.50/M matches existingconfig.
+Retain conservative.125/M input and.50/M output,no discounts. Future prices,
+capabilities and exactprovider counts remain toverify before production.
+
+Ledger readonly exactbefore/after: cap87.81508975,settled84.086091875,
+reserved.087525375,remaining3.6414725,jobs468736,115abandoned_reserved.
+No liability released,no new spending authorization. Existing496 explicit
+score0/noaudit Bsourcecells all overlap sourcegeneratedpositives;reportconflict
+instead of silently pruning/reclassifying. Unknownoutsidegeneration remains
+unknown. Consolidatednegative requires allmembersverifiednegative. Allfuture
+candidates exclude assignedpositive ORverifiednegative;no manufactured labels.
+
+Objectembeddings cachedMiniLMrevisionc9745ed1d9f207416be6d2e6f8de32d1f16199bf,
+350x384 CPUfloat32 L2,originalname+category and name-only sensitivity. Both
+encoded.535s,no truncation/network/generatedfeatures/humanjudgments. Exact
+350x350 cosine,directedk5/10/20/50 stableties excludeself. Mean neighboroverlap
+name/categoryvsnameonly46.9/46.8/45.0/57.5%;retrievalaccuracy unverified.
+Preserveall original IDs plus automated identity notes/uncertainty in prompts.
+
+A candidates unionneighborfeatures,exclude known,dedup object-feature cells,
+savepackedmasks. Rawk5/10/20/50:87692/169206/326662/805020newcells;
+NLI:77097/147384/281077/690432. Raw5,279,757 eligiblemissingcells;
+NLI4,431,460. These are opportunitycounts,NOTpositiveyield or semanticrecall.
+B full350,25/50/100/categorypartitions;all/ge2/ge4/stratified100 scopes;
+one/threeinitialjudges. Categories13groups19-32objects. Pilot5strata1/2/3/4-9/
+>=10,roundrobinfixedseed20261208. A pilot100intersectsneighborpool;B covers
+all350 forselectedfeatures. A1/10/25/50-featurebatches and bothviews plus pilots;
+total1344configs. Repeatedjudges nevermultiply uniqueassociationcoverage.
+
+Actualproposed Responsespayloads use frozennewA/B/adjudicationprompts and enum
+statusespositive/negative/uncertain. ExplicitallrequestedIDs schemaandvalidator;
+missing/duplicate/foreignIDs areerrors,nevernegative. A usesrequest-localshort
+featureIDs mappingbacktooriginalIDs;BoriginalISCIDs. Preservealiasesandqualifiers;
+conflictingprovisionalaliases orambiguousidentity shouldremainuncertain.
+Complete synthetic alluncertain outputs aretokenfixtures,notjudgments.
+
+Reusebuild_payload,count_payload,ledger_snapshot andcachedGPT2surrogate.
+Exactbytebounds(UTF8 actualpayload+256framing);surrogateinputactualschema/user
+andprompttext,NOTLunatokens.232directpayloadchecks zeroadditivebyte/GPT2error.
+ExpectedoutputsyntheticJSONtokens+256reasoning;capJSONbytes+1024reasoning.
+Outputcapscaleswithcells;old700insufficient. Expected20%percelluncertainty/
+disputes ->wholebatchadjudicationprob1-.8^n(independencescenario),plus2%retry
+bothphases. Dependence-sensitivealternativebounds exported. Upperallbatches
+adjudicated,maxpriors,cappedoutput,andonepossiblechargedretryeachphase.
+No doublecountreasoning or assumedcachehits. Same-modelthreecalls maybe
+correlated,notprovenindependent. Futureliveprovider schema/countneeded.
+
+Onejudge,A25 NLI k5/10/20/50 expected2.97/5.62/10.65/26.07;
+upper20.42/38.49/72.85/178.09. Raw3.33/6.37/12.25/30.08 expected.
+B50 all/ge2/ge4 NLI167.27/31.68/8.16 expected;
+upper1086.97/205.89/53.01. Raw199.21/31.20/7.86 expected.
+NLIthreejudge k10A25:11.49expected/77.89upper;B50all343.26/2215.29.
+FullNLI B350/25/50/100/categoryexpected132.67/207.19/167.27/149.97/201.49.
+Full350surrogateinput21548exceedslegacy16000ceiling;B100max6740 fitsby
+surrogateonly. No change tocontroller/inputcaps. FullB100 conditionalcheaper
+scaleifpilotlistvalidityholds,not assumedidentical toatomicjudgments.
+
+MVP A100,k5,A25onejudge NLI1712cells,expected.1584/upper1.3882.
+PRDB100features B50 onejudge35000distinctcells expected1.3157/upper8.5496;
+three2.7000/17.4244,notremainingbudgetsafe. SeparateB10firststep3500cells:
+one.1315/.8547;three.2699/1.7419. NLI A100one+B10three combinedupper3.1301
+fitsremaining3.6415 forONEinventoryonly;notlaunched orauthorized byestimate.
+Thiswouldbesmoketest/mechanisticpilot,notpoweredaccuracyvalidation.
+ScaleconditionalA k10-20batch25,50ifvalidated;B50then100ifvalidated.
+Scopege2cheapbutcannotrecover singleton-sharing;A missesnonneighborpositives.
+Atmatchedcoveragecostsnotdramaticallydifferent;Acheapertotalasksless.
+
+TDD REDmissingmodule0.63s;invalidresponseexceptionRED;GREEN7tests.57s.
+Extendedpayloadquotes/aliases,knowncellunion,correlationbounds10passed.46s.
+PlotfilterRED.51s->11GREEN.65s. AuditRED.47s->13GREEN.62s. ExistingV5/V6
+regression53passed2.04s before twoadditionalaudit tests;finalcombinedbelow.
+Fullanalysis230.84s,peakRSS954,761,216bytes. Runtime/throughputcolumns include
+request-rate lowerbounds and10s/16worker scenarios,notmeasuredAPIperformance.
+
+InitialV1startup interruptedbeforecompletedresults;V2optimizesrawBoolean reuse
+and addsA pilot/dependence sensitivity. V2alloutputs preserved. Mainfigure mixed
+pilot/fullApoints;separate_review_v1correctsfilter withoutoverwritingexisting
+results. Independent_audit_v1 expandedtokensreproducecosts forall1344rows,
+64packedmasks/counts/monotonickchecks,131source/outputhashes,unchangedledger.
+Figurevisuallychecked. DocsV6_COMPLETION_FEASIBILITY.md includesrepro/pilots.
+Authoritativereport/figure:semantic_retraining_v6_feasibility_20261208_v2_review_v1.
+Baseartifact/report:semantic_retraining_v6_feasibility_20261208_v2.
+No paidpilot,featurecompletion,thresholdchange,orautomatictrainingfollowup.
+
+Final combined focused V5/V6 suite:55 passed2.46s. Completed-main replay
+verified all frozen source/output hashes. git diff --check clean. No live
+provider counting,collections,ledgerwrites,scientificmatrixchanges ortraining.
+
+## 2026-12-08: Authorized Full-K10 Luna Collection
+
+User changed the proposed100-feature pilot to fullK10,oneinitialjudge,first
+cap10 thenincreasedto15 totalfornewrun(not15on topof10). UseNLI-consolidated
+V5,350objects,12715features,147384frozeneligibleobject-featurepairs,
+6063batches<=25features,nofeature subsampling. Scopeexplicitlydisclosedto user.
+Same pretrainedname/categoryneighbors,prompts,modelgpt-6-luna,providerdefaults,
+lowreasoning,standardservice. Anyuncertainprimarycell triggers onefullbatch
+same-modeladjudication. No3judgepanel/nohumanreview/noISCtraining.
+
+Implemented v6_completion_collection.py reusing HostedClient,providerinputcounts,
+parse_api_response,Journal/amend_cap,ledger_runtime,credentialloader,atomicJSON.
+ScopedJournal adds durable runlimit/jobmembership/network-quarantine tables to
+the existing authoritative shared ledger. Reservechecks globalcapANDrun15
+underoneexclusiveSQLtransaction;concurrentinstances cannotoverspend. Cost/bound
+coveringindex avoids rescanningmultiGB requestbodies withoutchangingoldjobs.
+Everypaidrequest durablyreserved beforemark_sent/dispatch,receipts savedbefore
+settlement;knownreceipt replayfree. Exactprovider counts mandatory;framing256.
+Rates.125/Minput/.50/Moutput reconfirmedofficialpage2026-12-08;reasoninginoutput.
+
+Atmostoneadditionalphysicalrequest per primary/adjudicationphase. Invalid/
+truncatedcallsretainreceipts;recognizednetworkuncertaintiesretainfulloriginal
+reservationandexplicitboundedquarantineaudit. No thirdattempt. Missingprovider
+usage/modelidentity/tier/envelope mismatchesstopadmission,includingcachedfatal
+responsesonresume. Freeinputcountattempts<=3. Omitted/duplicateIDs invalid,
+nevernegative. Pendingadjudication remains pending;failedprimarymissing.
+
+Budgetamendment completedwithstandalone7.3GBSQLitebackup;old468736jobs' hashes
+identicalbefore/after f9d517c6760ac6c2eca64972a607222757a8a09fc78cc0375bf28f7a363b6c4d.
+Oldcap87.81508975,new99.17361725=oldsettled84.086091875+reserved.087525375+15.
+No historicalreservation released,nooldrowreset,nosecondspendableledger.
+Amendmentreference inpreparedv1/budget_amendment.json. A pre-live resume
+regressionrequiredv2 sourcefreeze;v1hasNOpaidjudgments. V2uses sameamendment
+andallowance,notanother15. Defaultoutputsemantic_retraining_v6_k10_collection_20261208_v2;
+activeSQLite/receiptsoutsideBoxunderexistinglocalledgertree.
+
+TDD:collectorREDmissingmodule.19s->5GREEN.57s;extendedreplay/fatalidentity/
+timeoutliability/no-dispatchbudgettests9GREEN.56s. Smoke-resumeRED1fail9pass
+.63s->retainimmutableoriginalsmoke-costsnapshot onfuture resumes. Final
+collector+feasibilitypreflight20passed.55s beforelive. Separateofflineanalysis
+v6_completion_results.py RED.63s->combined12GREEN1.83s;strictnewpositive-only
+union,preservestatecodes(negative/uncertain/missing/unjudged),rejectduplicates/
+unknownIDs/overwriteoforiginalpresence. Avoidoptional tabulate dependency.
+BackgrounddriverRED.08s->combined14GREEN1.68s;samecollectorandscope,offline
+summaryonlyaftercompletion,nopaid-experimentfollowup.
+
+Smoke12completebatches,22paidrequests(includesadjudication),.00849125accounted
+USD,0failedbatches. FullK10automaticallycontinued. Liveworkers8->16 via
+drain/replay;atfirstcutover90batches176completedreceipts.06538USD,noheldcalls.
+Sameprompts/settings/ratecap,budget/IDs,no duplicatecharges. Laterdetachedsame
+runforlongoperation at374batches683completepaidreceipts,.25995825USD,
+noactiveuncertaincharges. Nativebackgroundlauncher recordsPID/log andwill
+generateofflinecoverage/prevalence/human-featureRDMfiguresifcollectioncomplete.
+Notclaimedfinished. Capcoversallsmoke/production/adjudication/retries/liabilities.
+
+Fullscopeparallelcollectionis exploratory;model labelsnotverifiedgroundtruth.
+Do notclaimmissedpositiverecallwithoutoutside-shortlistaudit. Originalmatrices
+untouched;onlynewpositive-presenceunionandexplicitstatecodematrixsavedfor
+descriptives,nocompletegroundtruth/traininghandoff. Newreportplanned
+reports/semantic_retraining_v6_k10_collection_20261208_v2. Workflow,repro,
+budgetpolicy,andbackgroundcommandsinV6_K10_COLLECTION.md. Livecollectionnot
+automatically retriedafterfatalaccounting/safetyhalt;partialreceiptsresumable.
+
+Final combined focused regression69passed2.72s;gitdiffcheckclean. Detached
+jobPID39935 verifiedprogressingafterlauncherreturned,notmerelyspawned:
+474/6063batchescompleted,0failed,.320495375settled+.016793625reserved at
+lastprogresscheckpoint. Notfinished;fullscope147384associations and15cap
+unchanged. Backgroundworkerstatuscollecting;no training or matrixoverwrite.
+
+## 2026-12-08: Full-K10 Collection Completed
+
+Verified background_status stagecomplete,collection_complete true,summary_exit0.
+All6063batches complete,0failed,147384candidateassociations explicitly evaluated.
+10570paidrequests includinginitial/adjudication/retries,allsettledcomplete;
+runaccounted4.009209375USD,reserved0,10.990790625remaining of15 allowance.
+No further collection authorized or launched from the unused budget.
+
+Finalstatuses:50495positive,85272negative,11617uncertain,0missing. Uncertain
+assignmentsremainexplicit,notnegative. 110856cellsinbatcheswithadjudication.
+Positivepresenceunion18790->69285cells;7988featuresgainobjects. Singletons
+10307->4495 (81.06%->35.35%);5812originalsingletonsbecomeshared.
+Features>=4objects620->5109. Same12715featureinventory,350originalobjects.
+Human350x2541 rawfeature-RDM Spearman.37152294->.60606764,
+Pearson.58933206->.91918033. Descriptiveinputgeometry only,nottrainedISC/ISC-CI
+behavior or independentvalidationofLuna labels. Neighborretrieval itself imposes
+semanticstructure;nooutside-shortlistrecall estimate or unique causalclaim.
+
+Report/figures andexplicitstatecodes saved in
+reports/semantic_retraining_v6_k10_collection_20261208_v2. Frozenreportmanifest
+complete;originalmatrixhash96ae3ceeca9d2cc3614c62dd7a23ba4fbed2d1a5ca116b94ac1e905585b24420
+preserved. Nooriginalmatrixoverwrite,noISC/ISC-CItraining,noextraAPIexperiment.
+
+## 2026-12-08: Publish Completed V6
+
+User requested pushing completed V6. Include feasibility and paid-collection
+code/tests/prompts,documentation,all completed reports/figures/state tables,and
+Git LFS archiveinputs/v6_completion_20261208_outputs.tar.gz. Archive includes
+the stopped run's10570rawreceipts and localunitresults plus read-only per-run
+accounting extract. Exclude liveauthoritativeledger,7.3GBhistoricalbackup,
+credentials and Pythonenvironment. Do not resetcaps,releaseunusedauthorization,
+restartcollection,orchange frozen scientific outputs for publication.

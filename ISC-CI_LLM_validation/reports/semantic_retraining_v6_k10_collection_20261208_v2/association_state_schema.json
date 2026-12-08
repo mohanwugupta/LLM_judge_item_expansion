@@ -1,0 +1,11 @@
+{
+  "binary_export": "Presence-only union of original assignments plus explicit V6 positives. Zeros are NOT all verified negatives. No automatic ISC training handoff.",
+  "codes": {
+    "0": "unjudged outside candidate pool",
+    "1": "existing V5 assigned presence,not rejudged",
+    "2": "V6 positive",
+    "3": "V6 negative",
+    "4": "V6 uncertain",
+    "5": "requested but missing"
+  }
+}

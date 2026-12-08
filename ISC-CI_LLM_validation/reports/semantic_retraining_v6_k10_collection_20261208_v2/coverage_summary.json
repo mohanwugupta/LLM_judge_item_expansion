@@ -1,0 +1,12 @@
+{
+  "after_ge4_features": 5109,
+  "after_singletons": 4495,
+  "after_total_positive_cells": 69285,
+  "features_gaining_objects": 7988,
+  "original_singletons": 10307,
+  "original_total_positive_cells": 18790,
+  "originally_ge4_features": 620,
+  "positive_associations_added": 50495,
+  "singleton_features_gaining_objects": 5812,
+  "source_matrix_sha256": "96ae3ceeca9d2cc3614c62dd7a23ba4fbed2d1a5ca116b94ac1e905585b24420"
+}
