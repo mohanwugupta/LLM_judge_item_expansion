@@ -1,0 +1,11 @@
+{
+  "all_patterns": 1713,
+  "all_pca_2d_variance": 0.023635526192345685,
+  "features": 12434,
+  "positive_cells": 17691,
+  "shared_pca_2d_variance": 0.08323520884760587,
+  "singleton_patterns": 267,
+  "singletons": 10070,
+  "singletons_also_singleton_at350": 9947,
+  "singletons_with_more_positives_at350": 123
+}

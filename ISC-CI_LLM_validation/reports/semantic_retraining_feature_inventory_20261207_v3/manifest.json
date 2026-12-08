@@ -1,0 +1,35 @@
+{
+  "complete": true,
+  "files": {
+    "01_feature_prevalence.pdf": "c69fe2e5be1915cdd70600fdde8da81d52c6ebe8e2654fddf387640ded540d92",
+    "01_feature_prevalence.png": "c8dfac640144d1c784d32b54d806f6ffdd9a63ace460c8f35b6068d008e458bb",
+    "02_applicability_pca.pdf": "983d71cc09caab59cc1b14d7887a2dabcdd612d3a8ca3083ebc24e7b52fcfcb7",
+    "02_applicability_pca.png": "da8e69d5122f6ef4c1e92beda66a13808574e7881183ca63fe97a99bd985450c",
+    "03_description_lexical_map.pdf": "55736685c43ab6032ccda86e53481e80bce2194edbb5ad0a199d6eea17da198c",
+    "03_description_lexical_map.png": "f15f968feecc9ff63a5a46490a6580818d4e02febf232472f15b72683d483cc1",
+    "CLUSTER_EXAMPLES.md": "5aec192f289a9bd76ab199cc60f2a2288eed5ae04fc18f813ed54af3ff5507f3",
+    "RESULTS.md": "317dfcdd0615a9ebd3ec128cbf9bd6a72bb2ba8555ba5da13578228b400c0e61",
+    "feature_catalog.csv.gz": "7dfd7bf4dfde48468c21c6f43a140c9410d7a8d72deed7fa14fea5b609ed45b2",
+    "lexical_clusters.csv": "35ca89c8e8edceda575d4d9878c33c926a61880e06855c0b5bfdb0d1c2865798",
+    "lexical_parameters.json": "9ceb4dd91c60c5ca0208da18eea3a71f2153e163e4c54d5bb84421a61915c0ee",
+    "pca_all_object_loadings.csv": "8394f5a05bb793f963b6c796d69631b115ad612760066bccbef31be29c494a7a",
+    "pca_shared_object_loadings.csv": "2946a249aa7c04b368dbe1f8f9dadbb6573fed00433493d6c583978ecfb2f016",
+    "prevalence_histograms.csv": "cd247b75ae66bfbe7bf974fe6e542afe38578b6ac1c47f9d0ad542e6c19335af",
+    "projection_parameters.npz": "4bbb951d92309afe5ebe931efdd3df9b409f48a39e2f9ac974b03bca8c4c6722",
+    "shared_feature_pca.csv": "788f7b63be0c65c1a6fa3d90a1c891cb989a9da83e7f1f46e087590a2757648e",
+    "singleton_examples_stratified.csv": "9b8272723f21767ab563ab1394a753fafc1e974b8d3ce750da8ab68c7e8ebcf0",
+    "singleton_features_by_object.csv": "7a07b69e6f675ae4d799b408deb23efd69d9f606832878c2ba2dc3d6677e6117",
+    "summary.json": "5840a27c2dbf52fa92ad92f9828a69ab414e1e2b64ab29c47d93cfd505509f9d"
+  },
+  "read_only_analysis": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/semantic_retraining_no_prevalence_20261207_v1/data_matrices/v4_source_v3_1_B_locked.csv": "48c4e606b4aa67383cc5d43a18fca21ebbc0aedddeba512ec446ce2460c41f9f",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/semantic_retraining_no_prevalence_20261207_v1/release_projection.csv": "528e2173ba65cd2100e377dca5d11aae7576039ac040aa567f4aa4b356917cce",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/plot_feature_inventory.py": "fa8dbf4d5e2425ce8f45c824022b8d03e58f3687e8cb7fa85aee4e56993d2b34",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/upstream/IntegratedSemanticsControlContextInference/data/leuven_dataset/leuven_combined_features_consolidated.csv": "0c99ceb4e28f58150d0886c99c5b012f0e12b658fa6f965e6cc32ca85dc3102a",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/artifacts/isc_stage1_luna_automated_20261123_v2/finalized/generate/v3_1_B_source_only.csv": "7b5eed51276d49e0348421df18cf226aea525d96bbe0016c6250583f090d9480",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/artifacts/luna_v4_source_only_v3_1_ABC_20261202_v2/finalized/source_resolutions.csv": "534a6cb20d0cf28e4d66ca733d9be8d32abdcefbe561a0d28c80a445b570aa06",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/artifacts/luna_v4_source_only_v3_1_ABC_20261202_v2/finalized/v4_source_v3_1_B_locked.csv": "2ac56a064aad6f6804a010fa6acf8421e4aebc2ad45b30a5aa192d664e12e7ad",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/configs/stage1_collection/objects_template.csv": "8b359fbda8860fc7b02fd5456fd6cbfe328c80017e388a0b182fd03b91450e3b"
+  }
+}

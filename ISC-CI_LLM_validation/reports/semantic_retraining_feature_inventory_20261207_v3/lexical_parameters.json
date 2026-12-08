@@ -1,0 +1,26 @@
+{
+  "display_variance": [
+    0.008355510040111574,
+    0.006759000120196373
+  ],
+  "empty_tfidf_texts": 140,
+  "method": "TF-IDF words+bigrams,min_df2,sublinear TF,L2;50D truncated SVD;L2 renormalization;KMeans12,n_init10",
+  "random_seed": 20261207,
+  "stop_words": [
+    "a",
+    "an",
+    "and",
+    "are",
+    "be",
+    "can",
+    "has",
+    "have",
+    "is",
+    "it",
+    "its",
+    "of",
+    "the",
+    "to"
+  ],
+  "valid_texts": 12294
+}

@@ -5216,3 +5216,45 @@ pilot does not eliminate all exposure hypotheses:1600 unfiltered epochs still
 provide6.35x fewer expected episodes/feature than400 filtered. Full retrained
 human baseline also has original-model gaps; not all differences identify LLM
 feature failure. Recorded these distinctions in the pilot interpretation doc.
+
+### December 7: Prevalence Histograms and Feature Maps
+
+User requested distributions, inspection of one-off features, clustering/PCA.
+Added plot_feature_inventory.py and read-only report
+semantic_retraining_feature_inventory_20261207_v3. Histograms compare raw350
+generation, judged350,293 release rows,280 unique source identities and original
+human293 before its feature-prevalence filter. Separate applicability PCA and
+TF-IDF/LSA lexical maps; no training, new labels, API calls, threshold selection
+or historical artifact changes. Existing offline sklearn/persistent plotting
+dependencies only; no sentence-embedding package/model installed or downloaded.
+
+TDD RED missing module0.77s; GREEN4 tests4.50s, repeated1.72s, covering histogram
+accounting, singleton/pattern identity, PCA observations/reconstruction, joins,
+lexical determinism and preserved negation. Plot source/output hashes recorded;
+visually checked PNGs. Preserved v1/v2 display drafts, v3 fixes legend/inset and
+lexical label overlap without changing scientific inputs or projection values.
+
+Findings: raw350 V3.1-B84.34% singleton; judged35084.16%; current29380.99%;
+human293 before prevalence filter45.78% (different elicitation and rater rule).
+123 current singletons were shared at350;9947 already singleton. The10070
+singleton descriptions occupy267 exact patterns; whole12434 inventory1713
+patterns. This does not prove descriptions are synonymous. Existing row reuse
+changes prevalence:280-source sensitivity10553 singleton/436 passing>=4, versus
+10070/490 on293 rows. No mapping or prevalence convention altered.
+
+Applicability first2 PCs explain2.36%; original-cutoff refit8.32%. Separate axes,
+low-dimensional views not natural-cluster evidence. Lexical12 groups fitted in
+50D, display2D about1.5%; clusters describe wording, NOT validated concepts.
+Most groups72%-88% singleton. Saved every description/object/category/projection
+and all examples; did not change or merge any. Examples: skateboard noisy/loud
+pavement variants; dungarees bib-front variants. Further semantic redundancy
+work must not equate identical object support with identical feature meaning.
+Detailed interpretation/reproduction: FEATURE_INVENTORY_DIAGNOSTICS.md.
+
+### Feature Inventory Publication
+
+User requested push to main. Publishing final v3 figures/report, complete feature
+catalog and projection parameters, code/tests and documentation; omit earlier
+display drafts. Verified8 source hashes and19 report outputs. Combined inventory
+and capacity-pilot tests10 passed6.44s. No API credentials, live ledgers, training
+weights or unrelated outputs included. Historical scientific artifacts unchanged.
