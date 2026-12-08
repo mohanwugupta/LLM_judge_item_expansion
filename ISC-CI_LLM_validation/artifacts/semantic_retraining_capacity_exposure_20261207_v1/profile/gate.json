@@ -1,0 +1,30 @@
+{
+  "conservative_total_training_seconds": 5337.054849613924,
+  "excludes": "Human evaluation/diagnostics runtime; sequential fits, not concurrent512 models",
+  "passed": true,
+  "peak_rss_bytes": 998883328,
+  "records": [
+    {
+      "conservative1600_seconds": 1418.2048623100854,
+      "elapsed_seconds": 4.727349541033618,
+      "epochs": 8,
+      "estimated1600_seconds": 945.4699082067236,
+      "native_loop_prefix_exact": true,
+      "parameters": 1656082,
+      "peak_rss_bytes": 659505152,
+      "seconds_per_epoch": 0.5909186926292023,
+      "width": 128
+    },
+    {
+      "conservative1600_seconds": 3918.849987303838,
+      "elapsed_seconds": 13.062833291012794,
+      "epochs": 8,
+      "estimated1600_seconds": 2612.5666582025588,
+      "native_loop_prefix_exact": true,
+      "parameters": 6727186,
+      "peak_rss_bytes": 998883328,
+      "seconds_per_epoch": 1.6328541613765992,
+      "width": 512
+    }
+  ]
+}

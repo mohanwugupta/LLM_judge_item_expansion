@@ -1,0 +1,25 @@
+task,queries,max_absolute_error,tolerance,passed,reference,condition
+induction,1067,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0100
+phenomena,7000,1.9073486328125e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0100
+induction,1067,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0200
+phenomena,7000,2.5033950805664062e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0200
+induction,1067,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0400
+phenomena,7000,2.86102294921875e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0400
+induction,1067,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0800
+phenomena,7000,3.814697265625e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e0800
+induction,1067,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e1200
+phenomena,7000,2.86102294921875e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e1200
+induction,1067,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e1600
+phenomena,7000,2.86102294921875e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d128_e1600
+induction,1067,9.5367431640625e-07,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0100
+phenomena,7000,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0100
+induction,1067,1.9073486328125e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0200
+phenomena,7000,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0200
+induction,1067,1.9073486328125e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0400
+phenomena,7000,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0400
+induction,1067,1.9073486328125e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0800
+phenomena,7000,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e0800
+induction,1067,1.9073486328125e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e1200
+phenomena,7000,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e1200
+induction,1067,9.5367431640625e-07,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e1600
+phenomena,7000,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,d512_e1600

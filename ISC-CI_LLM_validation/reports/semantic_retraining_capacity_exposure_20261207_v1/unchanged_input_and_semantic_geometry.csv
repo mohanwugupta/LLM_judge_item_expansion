@@ -1,0 +1,2 @@
+condition,seed,level,input_object_rdm_spearman,input_object_rdm_defined_pairs_spearman,input_objects_without_features,input_rdm_undefined_pairs,input_rdm_primary_convention,semantic_to_released_rdm_spearman,semantic_to_human40_rdm_spearman
+v4_source_v3_1_B_locked,0,stage2_input_and_frozen_semantic_activations,0.4577978214123454,0.4577978214123542,0,0,original validation ranks: undefined cosine distance -> 0; defined-pair sensitivity also reported,0.2102623667455865,0.2269992190479696

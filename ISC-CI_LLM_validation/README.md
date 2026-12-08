@@ -7,6 +7,10 @@ for the completed ISC40/matched ISC-CI comparisons and all human-task figures.
 The separate [no-prevalence sensitivity](../docs/iscci_semantic_retraining/NO_PREVALENCE_SENSITIVITY.md)
 retains singleton features without overwriting those results.
 
+The separate [single-seed capacity/exposure pilot](../docs/iscci_semantic_retraining/CAPACITY_EXPOSURE_PILOT.md)
+tests V4-B (>0), frozen ISC40 embeddings,128/512-dimensional ISC-CI layers and
+400/1600 epochs. It does not change the production defaults or authorize a sweep.
+
 ## Current Production Default: ISC40 and Matched ISC-CI
 
 The default `run_semantic_retraining.py` profile now uses full-domain40-epoch ISC

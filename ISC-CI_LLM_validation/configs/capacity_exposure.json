@@ -1,0 +1,26 @@
+{
+  "version": "v4b-capacity-exposure-single-seed-1",
+  "condition": "v4_source_v3_1_B_locked",
+  "seed": 0,
+  "widths": [128, 512],
+  "epochs": [400, 1600],
+  "milestones": [25, 50, 100, 200, 400, 800, 1200, 1600],
+  "human_evaluation_epochs": [100, 200, 400, 800, 1200, 1600],
+  "expected_features": 12434,
+  "parent": "artifacts/semantic_retraining_no_prevalence_20261207_v1",
+  "parent_report": "reports/semantic_retraining_no_prevalence_20261207_v1",
+  "output_directory": "artifacts/semantic_retraining_capacity_exposure_20261207_v1",
+  "report_directory": "reports/semantic_retraining_capacity_exposure_20261207_v1",
+  "training": {
+    "episodes_per_epoch": 1024, "batch_size": 128, "learning_rate": 0.001,
+    "task_loss_weight": 0.5, "support_sizes": [1, 2], "freeze_semantic_embedding": true
+  },
+  "evaluation_protocol": "configs/v4_human_behavior_validation.json",
+  "profile_epochs": 8,
+  "maximum_profile_peak_gib": 4,
+  "maximum_projected_training_hours": 6,
+  "feature_probe_seed": 20261207,
+  "analysis_seed": 20261207,
+  "bootstrap_repetitions": 2000,
+  "policy": "Exploratory single-seed factorial; unchanged judgments, embeddings, capped sampler and zero padding. No automatic multi-seed or feature-space sweep."
+}

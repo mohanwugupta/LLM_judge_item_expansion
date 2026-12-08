@@ -5105,3 +5105,114 @@ epoch40 embeddings and reference archives. Exclude diagnostic-only models,
 live launch/log records, regenerable probe caches, credentials and API ledgers.
 Verify original report, paired-comparison and52 completed-model manifests before
 publication. No retraining or behavioral rerun performed for this push.
+
+### December 7: V4-B Single-Seed Capacity x Exposure Pilot
+
+Investigator requested four factorial cells, with existing128/400 reused and
+new512/400,128/1600,512/1600. Seed0, original-threshold (>0) V4-B unfiltered
+293x12434 matrix and epoch40 frozen embedding. Original source files, judgments,
+padding, capped singleton sampler and training objective remain unchanged.
+No new ISC training, feature collection or automatic wider sweep.
+
+New isolated `capacity_exposure` module/config/CLI. Two1600-epoch trajectories
+reuse400 prefixes. Original baseline has no Adam/RNG snapshot: replay128/400
+must equal its weights bitwise and metrics within1e-12 before continuation.
+Snapshots preserve Adam plus Python/NumPy/Torch RNG and are hash checked.
+Same requested1/2 shot draws and uniform context sampling; no duplication of
+singleton support, no normalization or hidden-coordinate alignment.
+
+TDD RED: test module failed collection with missing capacity_exposure module
+(2.35s). GREEN: five initial tests passed5.17s, covering native128 loop/metrics,
+resumed/uninterrupted parity at BOTH128/512, identity/hash rejection, singleton
+query denominators/local probe RNG, and fixed single-seed design. Combined
+pilot/sampler tests12 passed4.46s. Pilot/sampler/current40 profile tests22 passed
+9.33s. Tests are offline, no paid calls. Unchanged baseline source hashes gated.
+
+Profile completed BEFORE launching longer fits: real8epochs, native-loop exact
+weight/metric parity for both widths.128:4.727s,659505152B peakRSS,1656082 params.
+512:13.063s,998883328B peakRSS,6727186 params. About59min extrapolated training,
+89min with1.5x allowance; evaluation additional. Both passed4GiB/6h safety gate.
+
+Save25/50/100/200/400/800/1200/1600 snapshots. Human tasks, original scoring,
+item predictions, CV5 and frozen1317-support geometry evaluated at100/200/400/
+800/1200/1600;400/1600 are primary. Single-seed item-bootstrap uncertainty only,
+not seed-population intervals. Matrix-positive feature diagnostics freeze local
+support orders, separate support/query and requested shots, exclude support and
+padding from real queries. Per-feature counts and micro/macro precision/recall
+for singleton,2-3,4-7,8+,shared>=2 and original-eligible>=4. Singleton query recall
+undefined, never scored as zero. Existing unjudged zeros remain a limitation.
+
+Long pilot launched under caffeinate, sequential fits, one CPU/BLAS thread and
+two analysis workers; stage all chains resource gate, prefix gate, training and
+all-task/feature/geometry reports. No results claimed at launch. Reproduction
+and replication decision policy: CAPACITY_EXPOSURE_PILOT.md. Do not launch four
+seeds or other spaces without a separate authorization.
+
+Additional checks: report-only synthetic rendering test passed; pilot suite now
+six tests passed7.16s. Generated both learning and all-six-human-family figures
+without training or accessing human observations. Real512-dimensional original
+scorer smoke passed induction1067queries (maxerror2.384e-7) and qualitative
+phenomena7000queries (zeroerror), tolerance1e-5. Real prevalence-stratified feature
+diagnostic smoke completed128 episodes including singleton and shared groups.
+Protected sources, baseline weights, matrix and embedding hashes unchanged.
+Launch verified alive and advancing beyond epoch250 in the128 replay; no main
+pilot human results claimed yet.
+
+Full400-epoch replay gate PASSED before extended training: all128-D model weights
+bitwise equal to the existing seed0 baseline. Training metric max absolute error
+1.7763568394002505e-15 (CSV floating-point serialization); interim200 prefix
+serialized metric difference zero. Original checkpoint SHA remains
+c7e22453e6ffa0ec4ff7cffb58ffbd716e4b5d1eaf985977396748f5db25770d.
+Replayed checkpoint has different metadata/file bytes but identical tensors;
+its SHA is separately recorded in training_prefix_parity.json. Continuation
+now uses the preserved Adam and RNG state. Visually inspected synthetic all-task
+figure: six panels/labels readable, no overlap. Real results are still pending.
+
+### Completed Capacity x Exposure Pilot
+
+All four cells/two1600-epoch trajectories and12 milestone evaluations completed.
+Original-scorer checks24/24 passed. Human correlations (induction/similarity):
+128/400 .394/.236;512/400 .463/.299;128/1600 .431/.290;512/1600 .457/.305.
+Other directions mixed, nonmonotonicity reversal not repaired. Distinguish
+human-direction agreement from model argument2 preference and single seed0
+released values from historical four-seed averages.
+
+Critical mechanistic result: one-shot shared>=2 held-out query recall11.85%,
+11.85%,11.66%,11.66%; prevalence>=4 recall2.26%,2.23%,2.02%,2.02% in same order.
+Support recall100% in every cell; low losses/support fit are not broad shared
+feature learning. Precision rises97.34%->99.67% while recall does not recover.
+Context RDM agreement mixed; dependent RDM improves. No single-cause claim.
+
+Added CAPACITY_EXPOSURE_PILOT_RESULTS.md interpreting frozen outputs without
+modifying their manifests. Propose four-paired-seed factorial replication on
+V4-B, with512/400 as economical candidate, BEFORE any remaining-space extension.
+No replication/sweep automatically launched. Single-seed item intervals cannot
+establish seed-general effects. Preserve the negative shared-feature finding.
+
+### Pilot Publication and Feature-Cutoff Interpretation
+
+User requested push plus interpretation, not new training or cutoff selection.
+Verified282 report file hashes, all16 checkpoint-snapshot manifests and original
+protected sources; tests13 passed6.36s (pilot and capped sampler). Publish code,
+tests, figures, original-statistic tables, feature diagnostic/item predictions,
+docs and LFS archive containing all16 model exports/Adam/RNG states plus raw
+behavioral exports. Exclude diagnostic profile weights, process logs/launch and
+regenerable probe caches. Inventory documents dependencies and absolute-path
+limitations. No feature matrices, training settings or historical results changed.
+
+Read-only matrix census:12434 features,17691 positive cells;10070 singleton,
+1874 with2-3 positive rows,490 with>=4. Singleton task proportion80.9876%; effective
+one-shot90.4938%. Different singleton IDs for the same object have identical
+context inputs, making perfect feature-ID classification impossible regardless
+of width; this is an inference from the architecture, not a new measured causal
+effect. Source-only zeros are unjudged elsewhere. Joined saved candidate IDs to
+feature_text: `It has a roof` only carriage-positive, `It has tusks` only elephant
+in this matrix. A singleton need not be a truly unique property. No labels edited.
+
+Counts for possible minimum2/3/4 cutoffs:2364/910/490 features. Minimum3 is a
+task-grounded compromise (two support positives leave one positive query), not
+an optimized human-benchmark threshold. Proposed only, NOT launched. Capacity
+pilot does not eliminate all exposure hypotheses:1600 unfiltered epochs still
+provide6.35x fewer expected episodes/feature than400 filtered. Full retrained
+human baseline also has original-model gaps; not all differences identify LLM
+feature failure. Recorded these distinctions in the pilot interpretation doc.

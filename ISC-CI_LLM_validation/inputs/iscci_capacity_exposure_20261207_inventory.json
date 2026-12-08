@@ -1,0 +1,1426 @@
+{
+  "archive": "ISC-CI_LLM_validation/inputs/iscci_capacity_exposure_20261207_outputs.tar.gz",
+  "archive_sha256": "b9574785202f3ff4dd78c71d756164061b2e4f1e3054b4fcc51347cb2e8cf655",
+  "files": [
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/feature_probe_plan.json",
+      "bytes": 3425819,
+      "sha256": "8bc64d17bf1196eba80fc79b164f626228786c42f545a6602a4a09de1c928ec2"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d128/epoch_0008/manifest.json",
+      "bytes": 341,
+      "sha256": "db3f42a21822ddfcdb89dff82c184ad2707c74aafaf809862f57584b5243505c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d128/epoch_0008/training_metrics.csv",
+      "bytes": 7261,
+      "sha256": "30ad264f4401326541afd375c113fe9438a329f0c46f57b1cd83dc8d68b05ece"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d128/profile.json",
+      "bytes": 305,
+      "sha256": "be2da9f81e7c2cfe8c48afc9e822595c276d1f97d2b56ebf71b8a361fc986193"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d512/epoch_0008/manifest.json",
+      "bytes": 341,
+      "sha256": "5540848d216f359c86fb540c5a6d37bbf5767d7d7a6b480773ed10ac2b241633"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d512/epoch_0008/training_metrics.csv",
+      "bytes": 7426,
+      "sha256": "b3400c9af2d7f1733427f0308dfc7fffa15dbda663a785f49833b4fb72e6013c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d512/feature_diagnostic_smoke.csv",
+      "bytes": 2108,
+      "sha256": "efc2f3239a9f194f930948c9f2afabf3adf1d419096fd4a123eacd939868662a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d512/original_scorer_smoke.csv",
+      "bytes": 279,
+      "sha256": "fddbe330f961e52ca749479c3a48cc5229aa4d0eed6102daf63d299f2e909f1e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/d512/profile.json",
+      "bytes": 306,
+      "sha256": "32a2d406fc5e6af6947af2eeef88be8f44f4b11218aa5614ce8fe90e00b4aa1f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/profile/gate.json",
+      "bytes": 929,
+      "sha256": "353225e28397a7ff2490c034d20520c5c8227eacb4fbbfcdff9a8678ad57cd28"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/protocol.json",
+      "bytes": 2573,
+      "sha256": "e42f86b8459c5e4cf648ffd8b5227a52fa5ec73519d07189551d0d4a2f2ae8b2"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/source_hashes.json",
+      "bytes": 7536,
+      "sha256": "40916f0c31463b16d054efc5b75c2c5454686c7eb2ccceb3d50a1455f8f659d9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/status.json",
+      "bytes": 271,
+      "sha256": "31293c2c1dd0966be27c5d45d443ef1ae51c61bea19dd52a71ebd9236a77c18b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0025/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "a046f50f08665506b3b805ee5cc1474a7d1f73d902e2892b4ba4789a32276b20"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0025/manifest.json",
+      "bytes": 342,
+      "sha256": "9857d76ca6a1ca50aeec89c578703b5b9942613423f7842c2bdbdc789bde4bb0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0025/training_metrics.csv",
+      "bytes": 23122,
+      "sha256": "e7b19bd548e2ec76881c4396e78515436c0477e44f4610c661048380aa1d6540"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0025/training_state.pt",
+      "bytes": 20710441,
+      "sha256": "19df55f8cc2c7b743fa6203d27d48e324aa69c714144fd384ba928212873aa7f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0050/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "ec75f66a81c132d303e30ea4521a2e9f155c902fa71d02aebad58c2834cb59ab"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0050/manifest.json",
+      "bytes": 342,
+      "sha256": "2aca00a6a189eb199a681434cb954ef73db038f8da2bccba6ddaaacbbd76a97d"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0050/training_metrics.csv",
+      "bytes": 46740,
+      "sha256": "f248e2d5f8661b31ff740f1f3add958a8eef20cff2002171955966370369973a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0050/training_state.pt",
+      "bytes": 20734441,
+      "sha256": "21dad1321f697cb65b6eec2dfb9a0e6d53cc5d3e8746eeec13a21956e83e3aeb"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0100/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "edee83c13f4412b9b5d158419d52c7310d5714e7e36ce579f660662a6652d36f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0100/manifest.json",
+      "bytes": 343,
+      "sha256": "1b21683eee5eb4fa7a450f1f0eb4595f455a3612e55469d603a0fc900fce85d0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0100/training_metrics.csv",
+      "bytes": 93577,
+      "sha256": "10d606c3c4b7f74a4062ab9e7180e3d18668e90876d8c3611b3597e79c316ee4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0100/training_state.pt",
+      "bytes": 20782441,
+      "sha256": "192ecc81c51316fb000545db35756608eea41563b5fc3c3e58c903e326dcb0d9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0200/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "0f56d4d2802cd47ed9dc7c44af83403b7ffeb6f0ab8da3b50f26d10c0c9553fb"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0200/manifest.json",
+      "bytes": 343,
+      "sha256": "815863b185fe76166a468f4a1a444d7dbd815a5687e11a988f03ae78c476c3c8"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0200/training_metrics.csv",
+      "bytes": 187581,
+      "sha256": "4f01a539d0eecbb95f51b8dbe8f5e1e5c18a87c6042c8e8156b9bdcc8da79310"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0200/training_state.pt",
+      "bytes": 20878377,
+      "sha256": "8194e260249e7681231cb5293bb6d8bda39291318db874aa99b6ef6b6d3130be"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0400/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "b807ddea9b924ee860b66a39081cf55219117c98ba27bff892439f7687a6e85b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0400/manifest.json",
+      "bytes": 343,
+      "sha256": "c580de84838397c177a44a7220b1d15a74fbd212c1cca5a81f343ea2ac4cd3d7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0400/training_metrics.csv",
+      "bytes": 375803,
+      "sha256": "217a0691ee5906cb585c6cfe1db0de4d16c3b3f3d0649de4b6c0be703389e78a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0400/training_state.pt",
+      "bytes": 21071593,
+      "sha256": "7b553a4e27b0d8c97f0a8f545648e996a14211b1d778b50c667aea3c8a0c5848"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0800/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "cfdb68b4ad0e725ff77c73a8386070881daedc5ec4f672b765293b63125366e1"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0800/manifest.json",
+      "bytes": 343,
+      "sha256": "f59ef54a0ff7cb62c3ce25a3f2dbe076ac8a5a8496600caf989fffa3395e1527"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0800/training_metrics.csv",
+      "bytes": 753355,
+      "sha256": "0ea103424dd0dea62697133783766d3763a782785b144ae4fbd2c8069dddaeae"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_0800/training_state.pt",
+      "bytes": 21458793,
+      "sha256": "b2b1b4e992ad1c6933ce77cf2ba3a4f83b993d1a358665bf3dd843f9e7e18c93"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1200/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "75e8b1b285543d4d40df06fd2c785d2c746d9585d5e176074bbfae7ea60bbe5f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1200/manifest.json",
+      "bytes": 344,
+      "sha256": "93117a552453d5ca339902b1d847b7882f7807dd36f16ffda523a9dca37e091b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1200/training_metrics.csv",
+      "bytes": 1134012,
+      "sha256": "bb6386b0e68ef3bd5d391d2bf53eb5dffa859ad1156a9ae448a87d367e862f07"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1200/training_state.pt",
+      "bytes": 21845929,
+      "sha256": "cd34042757b9c6d67343e37da524dcf769ed70cf27889ac73d1b4efba20ca18b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1600/checkpoint.pt",
+      "bytes": 7566517,
+      "sha256": "498cfbe513e48c4d7ce75a72430adf214a8e2dc8f4b3a147a1081132205d130f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1600/manifest.json",
+      "bytes": 344,
+      "sha256": "ce61936fb98d5ff3351fba00cbe5d59653024943814926bbb293689ca057c340"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1600/training_metrics.csv",
+      "bytes": 1516905,
+      "sha256": "cebf8f469d8e1f32d91fda167914c92b9677313b7adf6a32e7a5b0ae9617ccf4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d128/epoch_1600/training_state.pt",
+      "bytes": 22233193,
+      "sha256": "00d11b6fea9f2aced93377e6d853347f3d049e79eb6ddea503bf63a5b5c61756"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0025/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "de262fbb56a5197da6b40edaea81c14195632ebb046f7cd71308805dcf5caf99"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0025/manifest.json",
+      "bytes": 342,
+      "sha256": "fb2f4eb05941020635d2e23353dc16e7c7affa5d68c81b52f2d0faaea850a717"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0025/training_metrics.csv",
+      "bytes": 23274,
+      "sha256": "33da83e72cf2a9ff3ccc2586131c45853ccd4fd2befd700ab0b16f4d74f4cf8b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0025/training_state.pt",
+      "bytes": 81563689,
+      "sha256": "1fa5a9b343ec15ac877f3898224099e1241827115ce35785626d26f3a58da53e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0050/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "7a495f2cd70df8dc3460e0e95c39d8d9552ac0bd11edc2739033b94e95bb6f59"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0050/manifest.json",
+      "bytes": 342,
+      "sha256": "c67b66f518c006d83c976d8389bdb2c04fca2b6331755aa933581ef3d54874ab"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0050/training_metrics.csv",
+      "bytes": 46502,
+      "sha256": "4eb57ec0de99c91ca2296de900e1bfec86d7c3043c51dcde0b2b93770f96256d"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0050/training_state.pt",
+      "bytes": 81587753,
+      "sha256": "db7503cf13e6301d457f748a489a15e9582daeda1fdc7bcb287d8e896148438c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0100/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "fa54782a3c74bead21884012c5dd50bf12a01020c8e6c5d9b737a1041da09957"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0100/manifest.json",
+      "bytes": 343,
+      "sha256": "f2732aee8feceb3f11c7c89dcba096f7649abbee01e6f03c3aaee22dff831265"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0100/training_metrics.csv",
+      "bytes": 92911,
+      "sha256": "945fb6b1e61178d1f9b0c0c55c106bb231b14db3faff5fe2ae0af03da5c851ec"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0100/training_state.pt",
+      "bytes": 81635753,
+      "sha256": "5daaea7d2f47f8717de8b5034313dd552988150bb121a5b62f0c97da8146301e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0200/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "e75971802ea0869fc4c0a8a4422070bdea3d79fedecf26db7bfe0166c68fb286"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0200/manifest.json",
+      "bytes": 343,
+      "sha256": "50817b1c5f958ccda08669524d01b6b428331dd481889722bd5e10432d632c98"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0200/training_metrics.csv",
+      "bytes": 186764,
+      "sha256": "50d3e0857a63e430d238e352723fcacff4a18ed242d9b2fd6141e8e6c3b3be57"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0200/training_state.pt",
+      "bytes": 81731689,
+      "sha256": "79a512a54dfa8ba63cae2d2eec89f75273890ec35f24b80b1915c5ae1d12f5fd"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0400/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "c95cff23957b8d03f1454c65ec7d94c6c9840652c22e299a688889a8d3c06ab4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0400/manifest.json",
+      "bytes": 343,
+      "sha256": "1dd370bbb8156ebdb919d5d0aec9bbd8de5b6deb3916fa437ceba8851dda03da"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0400/training_metrics.csv",
+      "bytes": 375620,
+      "sha256": "726c12984676452ed84a15c477ab55833bb089ea821a2e097cf591afeb934e47"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0400/training_state.pt",
+      "bytes": 81924905,
+      "sha256": "381e60528321137b24edfb08a13970edd9fdc0ce27bd6ba660ca9bddb0d56b63"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0800/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "d78e583c6325499cff660456390a755360594f1a15edc4ab382acc55c67b0fec"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0800/manifest.json",
+      "bytes": 343,
+      "sha256": "801290a6102ebd507af49094bd609da0abaca97ff2fd1c5062c57d42d13b5424"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0800/training_metrics.csv",
+      "bytes": 754728,
+      "sha256": "9303ac5ad3c8545da8c1af9d869ee5dea3700952a359af51d9aabf662674a3a0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_0800/training_state.pt",
+      "bytes": 82312105,
+      "sha256": "6dc9d641f0342fa0c570cb95cdbeea4d82ef97c6d3228f07c93f56253b3c4b9d"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1200/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "61cbf5f3fa2d8756675d001890d71e2dcc472bacfceaa2920b2ba2678be1c8f4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1200/manifest.json",
+      "bytes": 344,
+      "sha256": "248b58bf0f91918210cbd2ea9e551706fed20b5a46dbc13fcfe96be171eaf1a6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1200/training_metrics.csv",
+      "bytes": 1135874,
+      "sha256": "938c3b673bd61140f9abc77a3fed8019b1ad504cf35262a8ac333b973dba3739"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1200/training_state.pt",
+      "bytes": 82699241,
+      "sha256": "397fd22414a6c96e6fed95f0d15516a312ff49dd895ee93cf245ba18594526b4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1600/checkpoint.pt",
+      "bytes": 27850997,
+      "sha256": "6a390eccbd2da67d7324d9f374208002751e741d1e406a6cdb4d4f441935fb62"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1600/manifest.json",
+      "bytes": 344,
+      "sha256": "159f2fa6376bf48e906874d2cb175d758c5f8af7d61a53e5111dc5187389fd2f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1600/training_metrics.csv",
+      "bytes": 1518635,
+      "sha256": "29a4699ca095ce155e58d2951733516080cdb623e30e873c14b7041220e4d038"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training/d512/epoch_1600/training_state.pt",
+      "bytes": 83086441,
+      "sha256": "4fa6e1223443dc53cdd8a459ceb16707f9ef24b00c494037275f5b84004d5a78"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/artifacts/semantic_retraining_capacity_exposure_20261207_v1/training_prefix_parity.json",
+      "bytes": 299,
+      "sha256": "71b74fbbe9f1bf592151626e0e53358c69172a3de3347b8a2294e6e95063ca81"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/asymmetry_items.csv",
+      "bytes": 13869,
+      "sha256": "f74bb97deb3a4cfab51e3f5eb7507ff8345fd0a4041d3c72c3317aa768506f62"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/asymmetry_trials.csv",
+      "bytes": 464386,
+      "sha256": "f4d88dea4b6d3ac824f593f4c794b3c0ad627b0b16864f389212d04a53305978"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/context_items.csv",
+      "bytes": 16022,
+      "sha256": "55944e04ca4d3c551b13199a98ff6cd070a86e166e0b4f1f2964b91eb69e5012"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/context_trials.csv",
+      "bytes": 754988,
+      "sha256": "fafe2fb74a062a293f5637b52cb43fc5cb2283b62e92f7cad2bab757d410ef44"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/induction_items.csv",
+      "bytes": 279060,
+      "sha256": "65380b9f4e165b45c1c3c0d0826f14062db51b78ae4e412e62ce39529f8eb5ae"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/induction_trials.csv",
+      "bytes": 240261,
+      "sha256": "4f2bb3084bef1804af18005aad970bfbf873d990dec36a66265f6cbe949f490a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "d0745c1d34b14bc6e88fa459274f59135515e19dbb0bded12033749edec6ee59"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21749,
+      "sha256": "c6895f6070260ea8f47107f3934373114972135d6f4d2a697c7991991c5ae3cf"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 258159,
+      "sha256": "3b70d78f450276b16786c04d1a1439e066e9efa0775b0e8148c271b8753f8884"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/paper_participant_predictions.csv",
+      "bytes": 6890,
+      "sha256": "0fe84aa627da8c14217ffe866b5202faa9ffe401688f224cee73e9fc2c9bc096"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/phenomena_items.csv",
+      "bytes": 1574175,
+      "sha256": "a8aeb8a93d9b6de1c34de0aece79be27e2300eaa083761f7b55262a43de7b6d1"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/phenomena_trials.csv",
+      "bytes": 1560137,
+      "sha256": "8dce0372a69119f59eafb756b5e296b00e55df2463c720885fb51da6701f2870"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/similarity_items.csv",
+      "bytes": 693537,
+      "sha256": "aac22039f3483f9f05356691257419f4ed99dccfb0b131e6c51dd58cac043f72"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/similarity_trials.csv",
+      "bytes": 13838828,
+      "sha256": "861e1a2856686198cfb0ec81486f9a2f6d0deb791cc5e5a11fe31e780653b514"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/thematic_items.csv",
+      "bytes": 14900,
+      "sha256": "8db14772a1a0f1910a7ba8aa6bc6f140b2da0742b14e1f24e0c41d9211bf2de5"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/thematic_trials.csv",
+      "bytes": 432945,
+      "sha256": "0fc661a3351c83a8e93ac12f58c9b47de8376891387c9d33bd1997c7dcb73aca"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0100_seed_0/trial_statistics.csv",
+      "bytes": 1735,
+      "sha256": "315061ec516828bdd8e3fcbae586244b97f9174b0007b9f8ce20504b392309ce"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/asymmetry_items.csv",
+      "bytes": 13851,
+      "sha256": "0b892e790bf02eab3505189d075cd7860f555f430144c75b1fff6d59745a7f34"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/asymmetry_trials.csv",
+      "bytes": 463435,
+      "sha256": "31fcefa604179b0c74c6278c76e295e4642b0dd3f5dd333cb4a056fa93aca443"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/context_items.csv",
+      "bytes": 16098,
+      "sha256": "7aa77d2a6422c21248c01f134026a194c02e0c490ca517817d970fb4fa6b65e6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/context_trials.csv",
+      "bytes": 761390,
+      "sha256": "a422600af9dfdc6a20d6f22556e8f90e92c612d95542713e339942e7fc969118"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/induction_items.csv",
+      "bytes": 279821,
+      "sha256": "797aaf202340accf6281c5b5f8ef3f373d6c47a16434532facedaeba4d395b48"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/induction_trials.csv",
+      "bytes": 240201,
+      "sha256": "2da1f761f4c4d0c5de280668b18d144e06979e0310fe83d6d8267310858c7f9b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "f25d481c9a48f1fb7bb616fe0cbb0677b836956598710882eb0bd75623beb6ec"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21753,
+      "sha256": "2ca0c659e07270254b02fd3f3fdea23e2a1c28a133545ba500c1085e347fd7a7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257829,
+      "sha256": "2c32b428a915e78ab01d5dcc27f7d441f9d03bfa4c06e5ef3d487e3f6c20d977"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/paper_participant_predictions.csv",
+      "bytes": 6920,
+      "sha256": "cdb835d83126a6bbc328fb6ff1a0305799dd892da08324a48431c43b7356cfe6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/phenomena_items.csv",
+      "bytes": 1576597,
+      "sha256": "f626f8b61873d6c15613cd2322d9606860e9604fb041b1097bb83f2bbf3b767f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/phenomena_trials.csv",
+      "bytes": 1562559,
+      "sha256": "73bc0cee2e03552a3d95f727dda5f2cc13e607a5584445d2580dbe8e4d70fd09"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/similarity_items.csv",
+      "bytes": 695918,
+      "sha256": "bf2987f827d143542ba5022bc9bcba5c85206d60421a1c97a7b7f02ab05fe5b8"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/similarity_trials.csv",
+      "bytes": 13874084,
+      "sha256": "f5e776f120d9b6c78b94bbcc8587b8e785d2fc7704f542f6668f32d0d72dd384"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/thematic_items.csv",
+      "bytes": 14910,
+      "sha256": "f96d7aaedcc58b825930a25a4c1872d636d09dc5ff19bc4c9f04204ac80bc282"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/thematic_trials.csv",
+      "bytes": 432923,
+      "sha256": "5f1cd84b70794e99fd2bacbadc3bdca366d4b708c185e11c266013404e1cbbdc"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0200_seed_0/trial_statistics.csv",
+      "bytes": 1745,
+      "sha256": "6f3f7cdc3773453a9d650ddb981c9b98c311a91e39a4cabc19fe77b471c10d80"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/asymmetry_items.csv",
+      "bytes": 13878,
+      "sha256": "66b0d54d9cbac719299d68a08108749f068113afe24013a7880fbf9c72881e9e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/asymmetry_trials.csv",
+      "bytes": 463355,
+      "sha256": "2cec405285d55ebf31842165b54299bbb24efb4219fe573b0c5645acb6ea69b2"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/context_items.csv",
+      "bytes": 16183,
+      "sha256": "b5310aeaf77eac32e8273a0852b393b27f3a985f493b0bfff8eea3bd5c4705ce"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/context_trials.csv",
+      "bytes": 766000,
+      "sha256": "f8e034d245eaf021757710638e129e37e81285b3493b5e121a927625a3340c59"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/induction_items.csv",
+      "bytes": 279298,
+      "sha256": "b69363ee6361493b34f74b4f9cfcb5869e363e8fca5e2f20f6c3218c29e17271"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/induction_trials.csv",
+      "bytes": 240223,
+      "sha256": "1003171bf414f56bd3c47942eac3a681089cd44a0bab3330710ff24be932836b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "83f5bc8e9963d8a72cf58b0a9f1e0408f8fb98c0722ca63a8967278a8d67cfdf"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21812,
+      "sha256": "da8be1acccd416f66fc13efe5b9273732b3ffb96f34b376fdd5263fc094c56a1"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257976,
+      "sha256": "0bda1e802989bf2de36d9bb2ca3c2b83bc79970b1b61abeac65088166d6318ca"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/paper_participant_predictions.csv",
+      "bytes": 6857,
+      "sha256": "12a9254bf849825275d8cd399e8ea36cc188af0a10ef6f417eb280be7974fbf8"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/phenomena_items.csv",
+      "bytes": 1579522,
+      "sha256": "94047d3d16f13fc100419174e7085752fa2cef2ef121afe32a56830fd90585f1"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/phenomena_trials.csv",
+      "bytes": 1565484,
+      "sha256": "4ff5f3acf1ba608c6a96b9a7408fb019286050cd75abcd247729b8bc998bf910"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/similarity_items.csv",
+      "bytes": 697758,
+      "sha256": "755a733ec8b8bb678aed50f9899d62d37b9dc41e30651e9a18101b52d0305b38"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/similarity_trials.csv",
+      "bytes": 13898433,
+      "sha256": "69260704638c823e721088f39e8fd9c0f09f120cdf6f6960f9b96d6f9e7f6195"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/thematic_items.csv",
+      "bytes": 15007,
+      "sha256": "3f22787026c3c6864f9d969e1b2bff6bd5c53e59c4ac673ac7a5ff2a17b5ce9b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/thematic_trials.csv",
+      "bytes": 433103,
+      "sha256": "69bb6d0a7fcc979f5cdb80c212dc337f791132d9f5ccdb20cb505df65c07bc56"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0400_seed_0/trial_statistics.csv",
+      "bytes": 1719,
+      "sha256": "733efa8b33f327e3291773e5e1d1e7da11010b0355b2dc3a78c9e447ad6d22c3"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/asymmetry_items.csv",
+      "bytes": 13881,
+      "sha256": "58e5db66eddeaef28510508bac11c5eafa52a62db13723dfd637f43735ac8d39"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/asymmetry_trials.csv",
+      "bytes": 464219,
+      "sha256": "d13309cd1ab04cc3e27ed6cf0afea2d1d5cd1d0426682b178fa31d31dd5d75f5"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/context_items.csv",
+      "bytes": 16313,
+      "sha256": "9f9a18347428bdefe6348c5a8ca81f4fd5fc10894892b85c772dde176d97da57"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/context_trials.csv",
+      "bytes": 770064,
+      "sha256": "3152b4c64cbac9938e9c8ac97935cdde454eab8d7bc9534e5251016a7d6230ce"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/induction_items.csv",
+      "bytes": 278931,
+      "sha256": "09b687ef313dcda6b9a090ed0cba8357eb393ebb145822ce129568263b16edc5"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/induction_trials.csv",
+      "bytes": 240191,
+      "sha256": "6ca3518a79e07d6dda62c0b08d796b9bda5a333c34f598f50a1ca530565e0d8f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "7e8615bf4c1968734b62841b283b0551461cabc16cf4fa142e48eaf5c7430d1f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21755,
+      "sha256": "6e9cba20df1478f019432ca83eef99acb2d18497f06fea73b5b9e91ebe55e697"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257640,
+      "sha256": "71f67349740cfc2553fa5a846fc73841031db15d2a7633e2bd824502529bf4f0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/paper_participant_predictions.csv",
+      "bytes": 6960,
+      "sha256": "581dde91071e383ec233677070b5437dff70ace2d25b188c94d168bdc8be4de6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/phenomena_items.csv",
+      "bytes": 1580756,
+      "sha256": "c632c722282cf3aba9435066c94cdff49dde55b69c55dca100763149461959a6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/phenomena_trials.csv",
+      "bytes": 1566718,
+      "sha256": "ebb46ad337e4db09890d074f83d97768a9dfd014afa7f8096f2a95fdd47ba5f6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/similarity_items.csv",
+      "bytes": 697016,
+      "sha256": "cb4ebb3b9cf69f140dc6f4c85b2d9a2300a2e274df9e1f5457dad7abc7227085"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/similarity_trials.csv",
+      "bytes": 13891994,
+      "sha256": "2c63b663bb817fa57d08c931f9684662b48d1f6191e5357fb5f8cccea1c368b6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/thematic_items.csv",
+      "bytes": 15021,
+      "sha256": "5cd95e21fbb6578c0b951a739ade7b8c4e4af8a96231d712d5feaa045af24fd7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/thematic_trials.csv",
+      "bytes": 432981,
+      "sha256": "01b0b1f481262dc4913c61bab8c73867517a5b943c8ebc4e68cbe01a47dea119"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e0800_seed_0/trial_statistics.csv",
+      "bytes": 1736,
+      "sha256": "d94f717b5c6b18b733d3fc54db76743a705c9194489b002a7d3bdccfd2944589"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/asymmetry_items.csv",
+      "bytes": 13867,
+      "sha256": "c3d034c70803f6e86411035a5bb5069ec235d3b2e8a894f274571f5a0445edfc"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/asymmetry_trials.csv",
+      "bytes": 464758,
+      "sha256": "e570d5f820af822671bbfa92bfc726970a8eb658611425ddfab7d3d070f8dda7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/context_items.csv",
+      "bytes": 16254,
+      "sha256": "48226bbfda340719d24fb71774a935fc4e59a9b78dbd98e985474262a678144c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/context_trials.csv",
+      "bytes": 768430,
+      "sha256": "58e7db0f968de27655d1c5452c26bbcb24afebc6ca901abd4a33ce1a2a9aa31a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/induction_items.csv",
+      "bytes": 279462,
+      "sha256": "c5779f396f15136689565f5ed1542a00c5be168f57c2980bc81db0f0d5933dc9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/induction_trials.csv",
+      "bytes": 240228,
+      "sha256": "71fe5332ca1314967aececf98b5e6c126898fda90d4e288aa601c9979470dabb"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "74069a597c010653f7765bc8e1a0ecc22ad13781c719d7d4594e4d4f17cdf7b9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21734,
+      "sha256": "fe45c2ae05710b37ed43ab565bbdbe48e0e40f5c3f366a9213c53217c8c13b12"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257826,
+      "sha256": "deeb5e1b54071bc2bfd84ae97df8fea6f7f84d3be0742b08965b0ad06302abce"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/paper_participant_predictions.csv",
+      "bytes": 6929,
+      "sha256": "c1f3604df2cd823ebf4c4ac6facc96c291423e1a50fd128d61570a3046f41fe8"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/phenomena_items.csv",
+      "bytes": 1578976,
+      "sha256": "6f2b5bda658f8f71c6f3c0225685fb8e7c99117d8199ee70ce6c4cff215369bc"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/phenomena_trials.csv",
+      "bytes": 1564938,
+      "sha256": "da90a9b435f960eae183a49b5cb5d7392ce458e6def88e389bbd30ded7d19be0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/similarity_items.csv",
+      "bytes": 694767,
+      "sha256": "892991a34768a9bf386b4fa113a62df80a33b81f7881126cce22d6979e1897af"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/similarity_trials.csv",
+      "bytes": 13869271,
+      "sha256": "fbcc01b3bb7f73e4bec3ca9f4406f95e6fa873d0778d3790ef72449d3503a47e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/thematic_items.csv",
+      "bytes": 14975,
+      "sha256": "c45f8b16101cd5827df71614be736073f59af028cee0aa264e5bf9bf38ed50bc"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/thematic_trials.csv",
+      "bytes": 433119,
+      "sha256": "6e1f7782e3689960b1d3ea9534e4fca8cb7d7ee50e1b9186f02ebab153f9ab17"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1200_seed_0/trial_statistics.csv",
+      "bytes": 1741,
+      "sha256": "1f21bbaf3d485eedba17cd51c2020765e979e24e2e0c025f66a4dcd0caf4eb4e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/asymmetry_items.csv",
+      "bytes": 13802,
+      "sha256": "744f075971ca0aecb6f94b050b43c5009260af4e3ff9173a4dad3de79ab12444"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/asymmetry_trials.csv",
+      "bytes": 463531,
+      "sha256": "04aaa5eec7e7f9e5ffcf6755d3c848aff5e1b56aacc68902bc50fc81fe27ef97"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/context_items.csv",
+      "bytes": 16137,
+      "sha256": "65889e3c3207f5910d34870cd185814241e2a61a75e1c67ce680ae1f8ff52224"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/context_trials.csv",
+      "bytes": 763593,
+      "sha256": "5a2ac366cfd8d1b86faeb8dde54ed323daf633221224c28af11a9e0b55c4a527"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/induction_items.csv",
+      "bytes": 279390,
+      "sha256": "88637bcec0537d0eead7483426449fad913217d1c9dff0144a2d7d97b563f9a4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/induction_trials.csv",
+      "bytes": 240176,
+      "sha256": "275a38ce12aaa84e65eaf04bc4d96bbad5085e74fc10acf8e71d72134fa31bda"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "8232302a91c98e7e1a420af1e9fd46d579cf858e9b9bb4fa3b0dc430cc5acbc8"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21861,
+      "sha256": "68786302066d34428d43fd07d91c9146e763ec56c819606c8dca012acaaef74c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257951,
+      "sha256": "7672871ec12569e4eade4f1c3760623cdfb555719a7eea513b3d2e05b8e5dbd7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/paper_participant_predictions.csv",
+      "bytes": 6993,
+      "sha256": "7c03524b300169c7d4b0fe89f9ebebca58b8eb1ac3d5350f6d7c1719d8fa66f4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/phenomena_items.csv",
+      "bytes": 1579605,
+      "sha256": "49336a36e0625eeb7fd2c319fe4f0ce363537ba28dd6edd7b710da813fcda258"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/phenomena_trials.csv",
+      "bytes": 1565567,
+      "sha256": "9beaab3577d8954c832136b24f212ad75005a7dff478d316470d57efb035c043"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/similarity_items.csv",
+      "bytes": 695278,
+      "sha256": "119c178dd7e40e182580f117c05a216d21dfcc9b2a2053f171406a4b366c27da"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/similarity_trials.csv",
+      "bytes": 13873940,
+      "sha256": "8834d07586979d067ff6f26b4878ef5573ef63a875b5d2ee4b4f84e1391ead22"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/thematic_items.csv",
+      "bytes": 14984,
+      "sha256": "4cde73bc363fce7720143e57a7a23d13e0e84e5c69b5cb52762906afd9a9e896"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/thematic_trials.csv",
+      "bytes": 432993,
+      "sha256": "746e43d8ada01fc3e48e8890f09448b1ed1f6377a6d5902f4f1358b5c475ccfa"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d128_e1600_seed_0/trial_statistics.csv",
+      "bytes": 1741,
+      "sha256": "29a0195e1d7ce9f6bf13b6d13696e7a49171f6f519e8d8acc852f39c03f9c623"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/asymmetry_items.csv",
+      "bytes": 13877,
+      "sha256": "7139b3d5a5bd088efe2e08ff9f217f4b55b60710d533aac08676fb0f91a9b514"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/asymmetry_trials.csv",
+      "bytes": 464758,
+      "sha256": "835598510e773d5eb8b55c83b69732ac7edaaa51c52081dc9e7d24d507e2e760"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/context_items.csv",
+      "bytes": 16165,
+      "sha256": "3a90adb199b32637884cf8e7d1607d6c9c98aa7ea97676f0425eefe58b2a9e8c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/context_trials.csv",
+      "bytes": 765510,
+      "sha256": "c7736efa0458b2792212daa3cf48b71646ad9badbdce068da8eaf9ff8b5cfc60"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/induction_items.csv",
+      "bytes": 278267,
+      "sha256": "d325f28c925a8ad6814157c3ba85f81265e53eff6e97bb0b71fca3c67100a248"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/induction_trials.csv",
+      "bytes": 240210,
+      "sha256": "ac290a1378dc1e1e811ca4014643e2dca2306a983bb23e782b3c4f1a795cf1f1"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "9819204f75b3b0f3c19fa7b7af13ebfb1d7ab83bbe9ac1e480cea2a37e074239"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21722,
+      "sha256": "170a2a26a6b9adae24b64f048dbb7be4cae5a552d306f095792629718489d232"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257990,
+      "sha256": "bf049b7a6a2240fb2c441faa3993e1641cfcecc1a40d83b4612947a9b3cc3d4c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/paper_participant_predictions.csv",
+      "bytes": 6894,
+      "sha256": "c5d4c9b816072362cf1be7142ce51c5eb0dc817dcbb17129f644eab598af6fc7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/phenomena_items.csv",
+      "bytes": 1576474,
+      "sha256": "ec11b4aca12b9fdc39f4ba41264e39be1a19fd624b971632e37d48ca8a277b1a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/phenomena_trials.csv",
+      "bytes": 1562436,
+      "sha256": "afd614cabfaf0c2259c48b522a035f77252fba5e3335cbddf61a4497f958e12e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/similarity_items.csv",
+      "bytes": 693950,
+      "sha256": "0e4ef0b2facec41cee8aecc236b4844e323b99fb3811bb13a0e427a0f0607ec0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/similarity_trials.csv",
+      "bytes": 13859042,
+      "sha256": "1d25490a11a2392ddf4fab54052be478c7630fc4c6f87219b06a6aaff96382ea"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/thematic_items.csv",
+      "bytes": 14988,
+      "sha256": "9aa0252372db1d4213a1a13ee91370d779a5b6c097de2df14bf839f88d31feaf"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/thematic_trials.csv",
+      "bytes": 433531,
+      "sha256": "93e85a45b19b5b38cfb2c137fc24ac4acf62a8709b6ff4921703098bfdd57634"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0100_seed_0/trial_statistics.csv",
+      "bytes": 1737,
+      "sha256": "c65fcb7030a92c7a4d52d4699d6045049c94e255c3c4496d2edd768730dda913"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/asymmetry_items.csv",
+      "bytes": 13890,
+      "sha256": "a3b76c539eafa66d69096cfce2b8fce695d6bd6e3bf3b501df0254a1e2d3d9c0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/asymmetry_trials.csv",
+      "bytes": 464413,
+      "sha256": "ff3a167e03e964bcff092ee6f956460e1f7cb29ad5c2d2c823f02f27a0bb5422"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/context_items.csv",
+      "bytes": 16249,
+      "sha256": "9d60e72dd72e544b8e68411a00a81a78364673477682d2e457a7e146e4578a50"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/context_trials.csv",
+      "bytes": 770396,
+      "sha256": "c8dfcb3fc5408ad29dcf9e0c9498d2c7f6b609e5b0c4cc259af1eef8738fa5ec"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/induction_items.csv",
+      "bytes": 279549,
+      "sha256": "b41c0481dbc2978c4534f3001a80241d2e98cc9ec5e49811f905c724555a4ee7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/induction_trials.csv",
+      "bytes": 240176,
+      "sha256": "aa9e6651854df6365b4f97ee3d99c47111bdc4ee03b145261cf258281c0e16f9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "5a52f1f669e914319a58348d55bea7d6e0a2696f0751e27964811dae5fe75b36"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21830,
+      "sha256": "240fac67d705c74ff4879c38708a69b31bb37dbbd7b03b06a73c3277c2be593f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257970,
+      "sha256": "9727a68c108e6d2620caff3ac56622b631a2ae6ec43b81550dbc362cc479d143"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/paper_participant_predictions.csv",
+      "bytes": 6921,
+      "sha256": "91305ce90624d4ef317f45d449d7b383514658feae2e07acb0a9208dd77d0ccb"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/phenomena_items.csv",
+      "bytes": 1578441,
+      "sha256": "26b134bc015fce2ee23495c190fca24fd429b669974f5315c59ed97768887cbf"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/phenomena_trials.csv",
+      "bytes": 1564403,
+      "sha256": "a91b9028dcd5e8b7b539c911a2d822b12bf1f115139106325a3ffa97583df3b0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/similarity_items.csv",
+      "bytes": 696291,
+      "sha256": "5051a82908e468085a65a3b969571aa6fe37789a8205a34b135eb81f100ded42"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/similarity_trials.csv",
+      "bytes": 13876096,
+      "sha256": "102a9cf8cfb67024bf6f64c8117c0dd8bd60ce3564058a600b9f24056e8959f7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/thematic_items.csv",
+      "bytes": 14956,
+      "sha256": "018158053bad3cf7e214a90a280093ce4ebce095fc77cf67957c286bcb108048"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/thematic_trials.csv",
+      "bytes": 432881,
+      "sha256": "bb0db87aa18dfaed5a620dfac3ece13eb882c5d302003d06754331f09ccd8da7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0200_seed_0/trial_statistics.csv",
+      "bytes": 1735,
+      "sha256": "8af0db4999b95095dec0b55f75523774f57d69a1d024bd68c62714f6e8b93555"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/asymmetry_items.csv",
+      "bytes": 13894,
+      "sha256": "a4fe2632cc039d85fc699a9b6e5d823b4ea315edbcde9cd95e7cf4e76637309f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/asymmetry_trials.csv",
+      "bytes": 464645,
+      "sha256": "f170f78e1e7bfd40bd225b82b9b9b840ade3d4d3ece4060dc23c9acc17736d9d"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/context_items.csv",
+      "bytes": 16316,
+      "sha256": "f067b0c1c3110d3b45eec394887638dc017aae95256072de8ba49b676633b421"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/context_trials.csv",
+      "bytes": 769372,
+      "sha256": "3c6425d979ff52f5aa45118a9451eedcdca4392669fc70fd6d429257d8394dba"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/induction_items.csv",
+      "bytes": 279229,
+      "sha256": "f0d12cf3a047aa13115467b7737d708e378756bfc767ca74747b20293980089c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/induction_trials.csv",
+      "bytes": 240185,
+      "sha256": "85ec4eba03f6d1791577af09ed20756ada1e4ccd9aa0403170e63898fae47b3a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "21ad6df600bf411ad83c4c7117a1be6b603417c49a635f4f570807a88ff78339"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21792,
+      "sha256": "154d86e3cc2501bdf5ad1a0dfe026c3fd7a8ab743431fdd634e32963edc22401"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257907,
+      "sha256": "60e015496216db84ed3249e17a8cd241f211b25b00251601b61b3906756b0ed2"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/paper_participant_predictions.csv",
+      "bytes": 6947,
+      "sha256": "b3ff61f52a0234e12d1b90a9c65242c8aabbdc6a5cc91d0157202cb6ea7ab7f6"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/phenomena_items.csv",
+      "bytes": 1577838,
+      "sha256": "5a11fe27ab140e1ad5d9e76b1e95a72fe7f67ddad0159fcd4f67ebe1d8600dd9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/phenomena_trials.csv",
+      "bytes": 1563800,
+      "sha256": "34e1605a672c9d92ccda36deae6cd52fc746a8729f450d80dba7ab7fbabe375e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/similarity_items.csv",
+      "bytes": 694380,
+      "sha256": "ca8c17c73822ac514f1c9974f05cc1d1d78149e6525002ab7e7f90058d66f347"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/similarity_trials.csv",
+      "bytes": 13868054,
+      "sha256": "80bd0fe12d82295ee6e35358977092ef3eac4784be3e0b0b028ce9e347bfdf99"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/thematic_items.csv",
+      "bytes": 15010,
+      "sha256": "7b1f114d28e85a752fa970bbcad2b4f9e06717299708e3050a43ba88e991d28f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/thematic_trials.csv",
+      "bytes": 433336,
+      "sha256": "cef514541399b14501b4fa6d2e44c9861eecd24d24aaed1b398dc02cef3733e0"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0400_seed_0/trial_statistics.csv",
+      "bytes": 1737,
+      "sha256": "0d35cf2cb0dbc24fbb085536e621e122fce6b863b3f77c2baf634ebbe53ae79d"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/asymmetry_items.csv",
+      "bytes": 13899,
+      "sha256": "5ea9a050a02fbc562b39c281f4646f2400d036311c8a1ac1fd193146b61a236f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/asymmetry_trials.csv",
+      "bytes": 464437,
+      "sha256": "ec2056a5074c957bde75fe01a6d892f19a65b3dc36f4a4a1a844e8c56a841358"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/context_items.csv",
+      "bytes": 16248,
+      "sha256": "88de7b493c32187b26b548ccb3bebb584cdbfe437d10bdada828d814147645e9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/context_trials.csv",
+      "bytes": 769453,
+      "sha256": "5bbb28f8234b853a46422986bf0911855356ad1bf43b7ed64483976925dd3829"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/induction_items.csv",
+      "bytes": 278661,
+      "sha256": "420b9e279f3ede162e3f1868cb72c459c24c382fbfaab421af3ba8b132c4cc08"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/induction_trials.csv",
+      "bytes": 240074,
+      "sha256": "fc672565c2402882a94dce1edf52f55c029260045706fe9fa2e461a1065d134b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "63464758a4c6b6e5a61551f1bc8eb6b16988002017a56fd78a0b795902117d2b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21765,
+      "sha256": "618ca3eaf7b1a7af357ae8cc93f2861bedc7ad9a556e535c9e277db440d89262"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 258020,
+      "sha256": "2c6c21e5f374ad44f2613a4c1ccd9971b2bd429a89751e7fffd71271afc0bab4"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/paper_participant_predictions.csv",
+      "bytes": 6958,
+      "sha256": "f7f1c9385d2bd177a292aa1855d1cecd2904ac9cbd69894b573e820b7b234b38"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/phenomena_items.csv",
+      "bytes": 1579831,
+      "sha256": "44232acccbae239731b69c3b521aeda8c593dada8f8578059a8f96ac5798e15c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/phenomena_trials.csv",
+      "bytes": 1565793,
+      "sha256": "b0bcf6dc773fb6780c5ec4c06cee3553d6393d1608d2ed29bb115eecdc44614e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/similarity_items.csv",
+      "bytes": 695757,
+      "sha256": "809d3ac27e42850ac98df73412549333ac07257b3eb4cd7087211e1bf6220a04"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/similarity_trials.csv",
+      "bytes": 13881365,
+      "sha256": "06acc325c3074e42909c3bc534da6296335dfac7db7636ed639455eb2b576d7b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/thematic_items.csv",
+      "bytes": 15006,
+      "sha256": "516e9b4175ece2a92d01e257d53e7b0f2d2d2eba6225c32dc8ef666c7cd11458"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/thematic_trials.csv",
+      "bytes": 433240,
+      "sha256": "f14a15238f5012fbc35c076d2cc1047c8df25ce089c2e6451af34f6afafda164"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e0800_seed_0/trial_statistics.csv",
+      "bytes": 1740,
+      "sha256": "8e9684b50584348d1ff9d219826ccf3f578eb4569bbd6af28a6e1068a0db423a"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/asymmetry_items.csv",
+      "bytes": 13831,
+      "sha256": "5359bb630ec98aa4ca4d54116c3c4f67dff8388f6782534236abf8260686de41"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/asymmetry_trials.csv",
+      "bytes": 464520,
+      "sha256": "4fe9d615d00624cc468678aa6cc41a0848eef140de6298864730c266da084dd7"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/context_items.csv",
+      "bytes": 16309,
+      "sha256": "d95ce100cfb81219967233e3163bdf2d250d44d48df7f6b7de1d96e3fcfe0dc9"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/context_trials.csv",
+      "bytes": 770375,
+      "sha256": "8577818c07eba95388a63fcade7334380f46d8e39b71b79934d7405f566756b1"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/induction_items.csv",
+      "bytes": 279110,
+      "sha256": "aecd89f8b821d75760c145807f26587d158f803f87f4d37a08e664c741ca86ff"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/induction_trials.csv",
+      "bytes": 240183,
+      "sha256": "7fbd9572c972213fa1ac8767f987307ee35b2187c3fd41c91999228adb5c836c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "86d24b2620528a913c3d1f4f16de2d4f67e4524b6f9aee60fb08648a21242814"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21693,
+      "sha256": "cf401c3a64914ee12c2e4fc2a5c7af4e624d1c6214c31c8903a27161a65f140c"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257682,
+      "sha256": "43546538a62ad99f4b0de94a287f88985c923a1cfdab45cce8ec7764d2de847d"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/paper_participant_predictions.csv",
+      "bytes": 6873,
+      "sha256": "303f4e34e1175eeb161e255e087daa2ac262a20d4809317774c969d33eb3d785"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/phenomena_items.csv",
+      "bytes": 1579311,
+      "sha256": "31031831db51daa47aa876d2914ef2b211fca649c1e01cb0e2c4a00f751df328"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/phenomena_trials.csv",
+      "bytes": 1565273,
+      "sha256": "68c13802c592a5ec3163c057dbed51237c5d7efac2f0933f7dfe22c9edbfcd06"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/similarity_items.csv",
+      "bytes": 694599,
+      "sha256": "9721d1a387826dbc99aa5a0ac47b4f129c35955cd26e6b287bf5fcb49f7ac1cd"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/similarity_trials.csv",
+      "bytes": 13869623,
+      "sha256": "c84613f8babdb426601a5197a359799249445a19b6b4da27ad1505eb84ecdb4f"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/thematic_items.csv",
+      "bytes": 15045,
+      "sha256": "371dae82c7fdf03fa83fdce19a57acc29d4a2236ec6245daa96a5a8c470bfccf"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/thematic_trials.csv",
+      "bytes": 433813,
+      "sha256": "e499375316b1094105386756fa035a77fd777c6a45a17c055995102927ce5fde"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1200_seed_0/trial_statistics.csv",
+      "bytes": 1739,
+      "sha256": "7f5425ed65b03accc81105f0e67fa8692cc42d5aa96b779dfca3bda1c0e62cd5"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/asymmetry_items.csv",
+      "bytes": 13843,
+      "sha256": "c3886275b368af1ce3c8d7a3e42dd68b581b7a79fcf87b05651cc5268bc4d714"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/asymmetry_trials.csv",
+      "bytes": 464286,
+      "sha256": "251bab615ffcd8996de0562ec911167ae88aec8fd91419b7db8951ade9f8a777"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/context_items.csv",
+      "bytes": 16407,
+      "sha256": "7c696a18740a380d943dacfd2eddf1b7666dc1dc74b5e8d2e4050911241cc362"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/context_trials.csv",
+      "bytes": 774487,
+      "sha256": "a08cb645ff31bfd7dcca8770f040527b9ba8fa50a30c07e1417bfa6586e186ac"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/induction_items.csv",
+      "bytes": 279248,
+      "sha256": "cb9f58e7f4b0f62f4835767b135f9f6ea08e3d5ccefcc2e3c2cfa415a1bf9b0e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/induction_trials.csv",
+      "bytes": 240104,
+      "sha256": "2f27c8a077018c1a98749a5165f905a64485ac4cd343f4e236d2572ce1c5e89b"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/manifest.json",
+      "bytes": 9931,
+      "sha256": "8722dc482248570792740708195fd4dfca59bbdf04e699674b6ae8c6fe2baeea"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/nonmonotonicity_items.csv",
+      "bytes": 21745,
+      "sha256": "a504b6523bad514c59c4139d170cc65c010696f9d09b6ee971a1ade9ef10fffa"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/nonmonotonicity_trials.csv",
+      "bytes": 257947,
+      "sha256": "a6e505e5571b9b66a99c5af7a8cba0418f8befb4cfca08c0a68fdc02bbb02bfd"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/paper_participant_predictions.csv",
+      "bytes": 6832,
+      "sha256": "20195a038dbacea3c23ca807d55711913998e470441ad9296bdd3be11fa6931e"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/phenomena_items.csv",
+      "bytes": 1578759,
+      "sha256": "8b7ea4f0696b5d78fc342bfb311ec63ec5672df6d1cc3fbfa747f093de73d502"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/phenomena_trials.csv",
+      "bytes": 1564721,
+      "sha256": "f2dcc6f57ec7d5601d14adee7476e45158cdfdaa5f57803b0baf1a79c3e5e013"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/similarity_items.csv",
+      "bytes": 694485,
+      "sha256": "5912447d2213eee41e4b327d043d2155fae73cfb2211f6751005aa471ae17ebe"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/similarity_trials.csv",
+      "bytes": 13868014,
+      "sha256": "0533f88623d8b6a0be3e84bf4f690d0d70ef30d1525758ded257910f6838d7d1"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/thematic_items.csv",
+      "bytes": 15019,
+      "sha256": "8e947b6b8bcf1d9b2fd1d31141e00fd61c4f8cae98517575c34b7f7f2c143c23"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/thematic_trials.csv",
+      "bytes": 433670,
+      "sha256": "498216ff14fe2fd9259b2d1d7153cf524144bca7086f6c6a576f89315b70b10d"
+    },
+    {
+      "path": "ISC-CI_LLM_validation/reports/semantic_retraining_capacity_exposure_20261207_v1/behavior/per_model/d512_e1600_seed_0/trial_statistics.csv",
+      "bytes": 1745,
+      "sha256": "283d77c390fdde85f79c189669b06e14dcc8f9c8385be8c91706ade32e52adc0"
+    }
+  ],
+  "exclusions": [
+    "Short-profile diagnostic weights and optimizer states",
+    "Live process logs/launch records",
+    "Regenerable model_outputs probe tensors"
+  ],
+  "dependencies": [
+    "Earlier no-prevalence archive for frozen matrix and baseline weights",
+    "Earlier ISC40 archive for frozen semantic embeddings and original references"
+  ],
+  "historical_paths": "Original absolute paths retained in historical manifests; restore into clean clone and explicitly resolve paths before execution"
+}

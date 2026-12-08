@@ -1,0 +1,7 @@
+{
+  "all_weights_bitwise_equal": true,
+  "baseline_sha256": "c7e22453e6ffa0ec4ff7cffb58ffbd716e4b5d1eaf985977396748f5db25770d",
+  "metrics_maximum_absolute_error": 1.7763568394002505e-15,
+  "passed": true,
+  "replayed400_sha256": "b807ddea9b924ee860b66a39081cf55219117c98ba27bff892439f7687a6e85b"
+}

@@ -1,0 +1,71 @@
+{
+  "baseline": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/semantic_retraining_no_prevalence_20261207_v1/models/v4_source_v3_1_B_locked/seed_0",
+  "config": {
+    "analysis_seed": 20261207,
+    "bootstrap_repetitions": 2000,
+    "condition": "v4_source_v3_1_B_locked",
+    "epochs": [
+      400,
+      1600
+    ],
+    "evaluation_protocol": "configs/v4_human_behavior_validation.json",
+    "expected_features": 12434,
+    "feature_probe_seed": 20261207,
+    "human_evaluation_epochs": [
+      100,
+      200,
+      400,
+      800,
+      1200,
+      1600
+    ],
+    "maximum_profile_peak_gib": 4,
+    "maximum_projected_training_hours": 6,
+    "milestones": [
+      25,
+      50,
+      100,
+      200,
+      400,
+      800,
+      1200,
+      1600
+    ],
+    "output_directory": "artifacts/semantic_retraining_capacity_exposure_20261207_v1",
+    "parent": "artifacts/semantic_retraining_no_prevalence_20261207_v1",
+    "parent_report": "reports/semantic_retraining_no_prevalence_20261207_v1",
+    "policy": "Exploratory single-seed factorial; unchanged judgments, embeddings, capped sampler and zero padding. No automatic multi-seed or feature-space sweep.",
+    "profile_epochs": 8,
+    "report_directory": "reports/semantic_retraining_capacity_exposure_20261207_v1",
+    "seed": 0,
+    "training": {
+      "batch_size": 128,
+      "episodes_per_epoch": 1024,
+      "freeze_semantic_embedding": true,
+      "learning_rate": 0.001,
+      "support_sizes": [
+        1,
+        2
+      ],
+      "task_loss_weight": 0.5
+    },
+    "version": "v4b-capacity-exposure-single-seed-1",
+    "widths": [
+      128,
+      512
+    ]
+  },
+  "feature_diagnostic": "Fixed local-RNG one- and requested-two-shot contexts per feature; held-out real queries exclude support and padding. Singleton query recall undefined, not zero.",
+  "input_shape": [
+    293,
+    12434
+  ],
+  "no_coordinate_alignment": true,
+  "no_paid_calls": true,
+  "no_retraining_isc": true,
+  "original_sampler": "Unchanged capped singleton sampler from completed no-prevalence run",
+  "original_support_padding": "Unchanged zero embedding, always2 slots",
+  "source_matrix_sha256": "f59691b5353905ea0d400ccd3fe4c8731f9580b84ea5c3545a080bb9f31daba2",
+  "training_reuse": "Replay128 through400 because original Adam/RNG absent; require exact weight and metric parity before continuing.512/400 is a prefix of512/1600.",
+  "uncertainty": "Single seed only; bootstrap intervals reflect human items, not between-seed uncertainty"
+}
