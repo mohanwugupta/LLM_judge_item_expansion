@@ -1,0 +1,8 @@
+{
+  "nli_accepted_below_profile050": 995,
+  "nli_accepted_embedding085_pairs": 2641,
+  "nli_accepted_zero_profile": 702,
+  "nonlexical_nli_below_profile050": 535,
+  "nonlexical_nli_pairs": 1376,
+  "nonlexical_nli_zero_profile": 421
+}

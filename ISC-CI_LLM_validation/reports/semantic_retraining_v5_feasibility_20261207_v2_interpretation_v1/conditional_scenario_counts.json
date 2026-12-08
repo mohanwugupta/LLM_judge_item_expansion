@@ -1,0 +1,20 @@
+{
+  "v3_1_B_full": {
+    "after_features_if_all_selected_edges_confirmed": 12496,
+    "after_ge4_if_all_selected_edges_confirmed": 626,
+    "after_singletons_if_all_selected_edges_confirmed": 10048,
+    "before_features": 15145,
+    "before_ge4": 598,
+    "before_singletons": 12773,
+    "unverified_conditional_scenario": true
+  },
+  "v4_B_active": {
+    "after_features_if_all_selected_edges_confirmed": 12142,
+    "after_ge4_if_all_selected_edges_confirmed": 612,
+    "after_singletons_if_all_selected_edges_confirmed": 9729,
+    "before_features": 14737,
+    "before_ge4": 584,
+    "before_singletons": 12403,
+    "unverified_conditional_scenario": true
+  }
+}

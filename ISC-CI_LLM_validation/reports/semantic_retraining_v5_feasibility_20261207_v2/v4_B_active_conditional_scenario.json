@@ -1,0 +1,9 @@
+{
+  "disjoint_pairs": 2595,
+  "hypothetical_feature_count_reduction": 2595,
+  "no_actual_merges": true,
+  "pairs_touching_singleton": 2357,
+  "pairs_union_ge4": 330,
+  "scenario": "IF every selected screened edge were adjudicated equivalent; disjoint greedy pairs, no transitive closure",
+  "unverified": true
+}

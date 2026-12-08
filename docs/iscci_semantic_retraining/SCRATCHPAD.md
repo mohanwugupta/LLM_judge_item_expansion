@@ -5258,3 +5258,161 @@ catalog and projection parameters, code/tests and documentation; omit earlier
 display drafts. Verified8 source hashes and19 report outputs. Combined inventory
 and capacity-pilot tests10 passed6.44s. No API credentials, live ledgers, training
 weights or unrelated outputs included. Historical scientific artifacts unchanged.
+
+### December 7: Provisional V5 Offline Semantic Consolidation Feasibility
+
+User requested full350-object V3.1-B/V4-B embeddings, exhaustive and kNN retrieval,
+candidate examples, ledger-based adjudication forecast and singleton coverage
+opportunities. No paid API calls, feature merges/edits or ISC training authorized.
+
+Used cached all-MiniLM-L6-v2 revision c9745ed1d9f207416be6d2e6f8de32d1f16199bf,
+384D,float32,L2,CPU1thread.15,145 unique descriptions,10.56s encoding, no truncation.
+Exact model/file hashes and library versions saved. All optional dependencies
+recovered from existing cached pip wheel bodies into isolated /private/tmp
+directory; no network/model downloads or base .venv changes. Cached GPT2 supplies
+ONLY a surrogate count of actual prompt payloads, not Luna tokenization.
+
+TDD RED missing v5_semantic_feasibility0.64s; GREEN6 tests0.80s, later8 tests
+plus4 inventory tests12 passed2.58s. Covers canonical unordered pairs, exact
+blocked search, stable top-k ties, polarity/qualifier/opposition/number/part-term
+caution, no transitive coverage, actual payload byte policy, three-prior costs,
+read-only ledger with uncertain charges retained.256 direct serialized-payload
+tokenization checks per scope zero additive GPT2-count error. Prompts/schema and
+bounded prior-response costs saved. Never call these exact Luna tokens.
+
+Full15,145 features share text across V3.1 and V4; do not double-count duplicate
+judgments. V4 active14737 after408 zero-positive columns. Exact114,677,940 cosine
+comparisons and kNN/token accounting about8s per nonidentical pool. Threshold
+.60/.70/.75/.80/.85/.90/.95 pairs196181/64344/38167/22652/12786/6004/1631.
+Active V4 k3/5/10/20 pairs30279/50014/100916/204852. All117 scope/config cost and
+opportunity rows exported, including threshold x k intersections. No dense917MB
+similarity matrix retained; cached canonical pairs plus embeddings reconstruct
+requested results. v1 stopped for unavailable parquet engine; complete v2 uses
+NPZ and verified prior embedding cache, without changing descriptions/weights.
+
+Ledger read mode=ro/query_only before/after EXACT snapshot equality: cap
+87.81508975, settled84.086091875,reserved0.087525375,remaining3.6414725;
+468736 jobs (468621 complete,115 abandoned_reserved). No accounting mutations,
+reservation releases or new authorization. Historical rates input upper.125/M,
+output.5/M; no live verification. Scenario160/200 output tokens,20% escalation,
+2% retry; bounds512/700 caps with all escalation/retries. None of all-worst
+configs fits remaining balance. Tight one-pass .90 full6004pairs: scenario
+$1.03,offline byte-bound$3.22; .95 scenario$.28,bound$.88. Not guaranteed billing
+or permission to spend. Original provider-count transactional controls still
+mandatory for any separately authorized production.
+
+Cross-object .90 active V4 raw2152 singleton opportunities; caution-screen1729
+of12403(13.9%);318 can conditionally reach>=4 with ONE partner. Not verified
+equivalences, not total semantic recall bounds. Disjoint conditional illustration
+14737->12142 features,12403->9729 singletons,584->612 >=4 features IF every
+chosen edge confirmed. No transitive clustering, canonicalization or matrices.
+Examples: venomous/not venomous cosine.913; warm/cold weather.964; fast/veryfast
+.977. Likely paraphrases also occur below.80. Lexical guards have false positives
+(cannot-fly/flightless), so high scores/guards cannot authorize automatic merges.
+
+Base report semantic_retraining_v5_feasibility_20261207_v2, separate preserved
+interpretation_v1 with13 illustrative assistant interpretations (NOT gold/Luna
+labels), conditional scenario counts and source manifests. Verified13 sources/
+31 base outputs and11 sources/3 interpretation outputs; figure visually checked.
+Repro/dependencies/caveats: V5_OFFLINE_FEASIBILITY.md. No paid pilot, merger or
+training follow-up launched. Current outcome: computationally feasible and cheap
+for tight retrieval, but semantic yield and budget worst cases remain unresolved.
+
+Final validation: cached-wheel recovery utility tested with synthetic compatible
+wheel plus missing-package failure; combined13 tests passed2.14s, saved under
+semantic_retraining_v5_feasibility_validation_20261207_v1/offline_tests.json.
+Recovered18 pinned real wheels without network or installation; reproducible
+offline requirements/bootstrap utility saved. Full-inventory k3/5/10/20 counts
+31106/51409/103751/210567 (distinct from active-only V4 counts above). Real100-pair
+cosine spot-check maxerror1.221e-15; canonical cache has no self/reciprocal
+duplicates. Completed main replay verified original sources, embedding cache and
+all31 outputs; separate interpretation manifests also verified. No cognitive
+behavioral improvement inferred; no paid calls, matrix edits or model training.
+
+## 2026-12-07/08: Full350 V3.1-B Offline Consolidation Comparison
+
+User authorized one public NLI weight download for local-only inference. No
+paid API calls, human annotation/review, or ISC retraining. Original source
+matrices, results and iscci_validation/consolidation.py remain unchanged.
+Scope:15,145 descriptions,350 objects,7000 responses,20 slots/object,62251 raw
+mentions. Existing counts and binary matrix reconstructed exactly before use.
+
+Reuse original profile/neighbor/UnionFind/all-cross-pair/assignment/counting
+functions. Important audit: unconditional lexical-signature unions strip
+can/usually/etc and bypass cosine/profile gates. Preserve literal proposals as
+audit-only; numeric literal reference11466features,81.8%singletons,rho.3752.
+Final-policy audit flags2532 unsafe internal pairs, not necessarily2532 proven
+semantic errors. Safety-repaired original reference is explicitly not exact
+literal behavior. Add strict .85/.50 all-pair control to isolate profile gate.
+
+Cached MiniLM384D reused, revisionc9745ed1d9f207416be6d2e6f8de32d1f16199bf.
+Independent tokenizer check: all15145 raw vs lowercase/whitespace-normalized
+phrases exactly same token IDs. Original full350x2541 semantic reference uses
+approved full-target parser;37683positive cells;355 auxiliary dimensions excluded.
+No reduced293x385 reference or behavioral validity claim.
+
+Public cross-encoder/nli-deberta-v3-small pinned revision
+fa2804872c3b4bd748f38c0185cc85775361e735,softmax labels contradiction/entailment/
+neutral,CPUfloat32,4threads,batch32,no truncation,no remote code. Embedding>=.80,
+both-direction entailment>=.90. Initial8644pairs/17288directions;256directions
+1.3145s,peakprocessRSS1.0915GB at that point,88.77s extrapolated not measured
+fullruntime. All probabilities/model hashes saved; later stricter guards reuse
+cache,zero new inference. No spending ledger mutation.
+
+Exploratory safety iteration preserved every version: v1 exposed steel/metal,
+big/long-tail and in/on-water mergers;v2 conservatively protects material,
+degree/dimension,location,tense;v3 additionally protects and/or/if/etc after
+NLI high-confidence logical-counterexample audit. No human RDM optimization.
+Lexical guards and NLI remain fallible; do not treat provisional matrices as
+verified norms. User asked no manual-review requirement; none introduced.
+
+TDD RED missingcomparison0.66s ->11GREEN3.29s. Specificity RED0.10s ->24GREEN
+3.45s; independentaudit RED0.20s ->36GREEN2.95s; logicalRED0.11s ->42GREEN3.60s.
+Tests cover polarity/modality/qualifier/logic/specificity,profile gate,all-pair
+nontransitivity,bidirectional NLI and participant dedup. Focused suite only.
+No change to frozenbase wrappers during execution; newversion wrappers retain
+earlier results. Independent full-data audit checks15238 internal memberpairs
+across8conditions,all NLIcluster memberpairs independently accepted,baseline
+counts/provenance and all source/output hashes.
+
+Final v3 results featurecount / singletonfraction / human featureRDM Spearman:
+unchanged15145/.8434/.3611;originalsafety13135/.8280/.3721;
+strictprofile13591/.8350/.3618;embedding.80:12096/.7941/.3751;
+.85:12873/.8129/.3717;.90:13719/.8251/.3698;.95:14512/.8347/.3623;
+NLI12715/.8106/.3715. NLI removes16.0% dimensions but10307singletons remain.
+Of2591NLIaccepted>=.85 pairs,967profile<.5 and680profile0. Excluding original
+lexicalmatches:1326pairs,507(38.2%)profile<.5,399(30.1%)profile0. Supports
+cross-object paraphrase suppression hypothesis,not a dramatic sparsity solution.
+Strict.85profilevsno-profile difference718dimensions,rho.3618->.3717.
+No claim of significance,semanticequivalence guarantee or behavioral improvement.
+
+Every condition saves assignments,participantcounts,presence,responseprovenance,
+original-cutoff sensitivity. Primarycount>0 matches current fullinventory;no
+prevalencefilter. Secondarystrictparticipant>3/object>3 kept separate. Counts
+dedup participant/object/cluster;all rawmentions retained with counted_once.
+New combinedpresence is union of observedmentions,not new applicabilityjudgment.
+
+Final report/artifacts: semantic_retraining_v5_consolidation_20261207_v3;
+independent literalreference/safety audit: same reportname plus_audit_v1.
+Comparison/prevalence PNG/PDF and all memberclusters/metrics saved;comparison
+figure visually inspected. Reproduction/dependencies/caveats in
+V5_CONSOLIDATION_COMPARISON.md. Authoritative command:
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4
+MPLCONFIGDIR=/private/tmp/iscci-compression-mpl .venv/bin/python
+ISC-CI_LLM_validation/v5_consolidation_comparison_v3.py
+Repeat with --audit for independent checks. Inherited autogenerated report
+prints base-v1 command;use v3 command above for finalguard policy. All thresholds
+fixed before comparison;guard extensions based on semantic counterexamples.
+No automatic paid judging,condition selection,or ISC follow-up launched.
+
+## 2026-12-08: Publish V5 Offline Results
+
+User requested pushing the completed comparison to the repository. Include the
+V5 feasibility/consolidation source dependencies, focused tests, documentation,
+reports, figures, and audit tables. Package completed artifact revisions and
+cached embeddings/NLI probabilities in the Git LFS archive
+inputs/v5_offline_consolidation_20261208_outputs.tar.gz. Exclude downloadable
+NLI model weights, Python environments, and incomplete feasibility runs.
+Keep original scientific outputs and manifests unchanged; publication/extraction
+commands documented in V5_CONSOLIDATION_COMPARISON.md. No new scientific runs,
+paid API requests, or training authorized or launched for publication.

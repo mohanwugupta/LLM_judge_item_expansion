@@ -1,0 +1,15 @@
+[
+  {"A":"They are usually made of metal","B":"Usually made of ceramic","interpretation":"related_not_equivalent","reason":"Different materials; shared sentence frame is not property equivalence."},
+  {"A":"lives in freshwater streams","B":"It lives in water","interpretation":"related_not_equivalent","reason":"Freshwater streams is narrower than water; one-way implication is insufficient."},
+  {"A":"It cannot fly","B":"It flies","interpretation":"potential_contradiction","reason":"Opposite flight polarity; should not be merged."},
+  {"A":"short leg length","B":"Has short legs","interpretation":"likely_paraphrase","reason":"Likely the same short-leg property; still provisional, not an adjudicated label."},
+  {"A":"often used for cooking","B":"Used for stir-frying","interpretation":"related_not_equivalent","reason":"Stir-frying is a narrower function and the frequency qualifier also differs."},
+  {"A":"sounds reedy","B":"makes a reedy sound","interpretation":"likely_paraphrase","reason":"Likely the same acoustic property."},
+  {"A":"It has a strong beak","B":"It has a big beak","interpretation":"related_not_equivalent","reason":"Strength and size are different attributes."},
+  {"A":"They’re often eaten with rice","B":"often eaten with rice","interpretation":"likely_paraphrase","reason":"Only grammatical boilerplate differs; frequency qualifier is preserved."},
+  {"A":"can have seeds","B":"It can have seeds","interpretation":"likely_paraphrase","reason":"Same possibility qualifier and property."},
+  {"A":"venomous","B":"not venomous","interpretation":"potential_contradiction","reason":"Negation reverses the property despite high cosine similarity."},
+  {"A":"A bird that cannot fly","B":"flightless bird","interpretation":"likely_paraphrase_guard_false_positive","reason":"Likely equivalent; lexical negation mismatch flags cannot versus flightless. Shows the guard is not a semantic verdict."},
+  {"A":"It swims fast","B":"It swims very fast","interpretation":"specificity_difference","reason":"Very changes degree; similarity above .95 does not justify removing the modifier."},
+  {"A":"Usually worn in warm weather","B":"usually worn in cold weather","interpretation":"potential_opposition_not_equivalent","reason":"Different temperature conditions; the same garment might satisfy both, so this need not be a logical contradiction."}
+]

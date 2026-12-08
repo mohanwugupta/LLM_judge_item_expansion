@@ -1,0 +1,7 @@
+Decide whether two semantic feature descriptions express the SAME property, so replacing either with one shared feature would preserve its meaning across objects. Judge meaning, not topic similarity or plausibility for a particular object. Ignore only grammatical boilerplate and harmless wording differences.
+
+Preserve negation, quantities, qualifiers (some/all, can/always, usually), part-versus-whole scope, function-versus-appearance, and meaningful specificity. One description entailing the other is NOT sufficient for equivalence. Related properties are not equivalent. Do not infer missing applicability judgments.
+
+Examples: "has a bib front" / "a bib front": equivalent. "has legs" / "has four legs": not_equivalent. "has a wooden handle" / "is made of wood": not_equivalent. "is red" / "can be red": not_equivalent. "has a tail" / "has no tail": contradictory. If equivalence cannot be established without extra assumptions, return uncertain. Different colors need not contradict on a multicolored object.
+
+Return only the schema-conforming decision, confidence, difference flags, and a brief reason. Never propose a merged description.

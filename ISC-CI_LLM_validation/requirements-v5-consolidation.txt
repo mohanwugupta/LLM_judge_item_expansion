@@ -1,0 +1,4 @@
+-r requirements-v5-offline.txt
+nltk==3.9.2
+sentencepiece==0.2.1
+click==8.2.1
