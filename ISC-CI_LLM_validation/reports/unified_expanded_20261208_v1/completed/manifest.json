@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "files": {},
+  "no_paid_calls": true,
+  "sources": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/unified_expanded_20261208_v1/registry.json": "d337d83b1ff80ea287f5e9b03168c160ff1b67084eab4dca3108acf55df3ef09",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/unified_expanded_20261208_v1/training_complete.json": "69617810b1045d380ec4acbfe3f56c5c77b0296f213714525fc6334d7213765e",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/semantic_retraining/unified_evaluation.py": "555cba04c976604c484b98cda4e95788b35adebfa1730c824aa71249cadbde93"
+  }
+}

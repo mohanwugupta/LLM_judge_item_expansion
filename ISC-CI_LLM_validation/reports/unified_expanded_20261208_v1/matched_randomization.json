@@ -1,0 +1,76 @@
+{
+  "audit": {
+    "accepted_swaps": 202470,
+    "edge_fraction_changed": 0.32387514199634515,
+    "exact_feature_margins": true,
+    "exact_object_margins": true,
+    "exact_projected_feature_margins": true,
+    "exact_retention_stratum_row_margins": true,
+    "method": "Uniform static eligible row-pair/retention-stratum; uniform checkerboard endpoints; symmetric reversible swaps. Finite chain, structural zeros and irreducibility not guaranteed; no claim of uniform independent null draw.",
+    "proposals": 388190,
+    "seed": 20261220,
+    "static_eligible_row_pairs": 22342,
+    "target_swaps": 202470,
+    "trace": [
+      {
+        "accepted": 20247,
+        "edge_fraction_changed": 0.19654763668691658,
+        "proposals": 38635
+      },
+      {
+        "accepted": 40494,
+        "edge_fraction_changed": 0.2520620338815627,
+        "proposals": 77402
+      },
+      {
+        "accepted": 60741,
+        "edge_fraction_changed": 0.2820664789845409,
+        "proposals": 115800
+      },
+      {
+        "accepted": 80988,
+        "edge_fraction_changed": 0.29772311947449004,
+        "proposals": 154906
+      },
+      {
+        "accepted": 101235,
+        "edge_fraction_changed": 0.3056008297525559,
+        "proposals": 194223
+      },
+      {
+        "accepted": 121482,
+        "edge_fraction_changed": 0.3123425692695214,
+        "proposals": 232940
+      },
+      {
+        "accepted": 141729,
+        "edge_fraction_changed": 0.3176766928433842,
+        "proposals": 271675
+      },
+      {
+        "accepted": 161976,
+        "edge_fraction_changed": 0.3218995406726923,
+        "proposals": 310230
+      },
+      {
+        "accepted": 182223,
+        "edge_fraction_changed": 0.3229614263841557,
+        "proposals": 349517
+      },
+      {
+        "accepted": 202470,
+        "edge_fraction_changed": 0.32387514199634515,
+        "proposals": 388190
+      }
+    ],
+    "uncertainty": "One frozen randomized matrix; four training seeds do not quantify random-matrix variability."
+  },
+  "exact_277_object_and_feature_margins": true,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/unified_expanded_20261208_v1/semantic_matrices/random277.csv": "62d401c26e11fed3fe8f20b7f6c5a6bd9dd3fe8b50cd53f226ba6a89aa20c6a1",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/unified_expanded_20261208_v1/task_labels/random277.csv": "7ad5e63ecafd0d2a2a9fc5c7646849b8b5dda0ab6cd701607344434ba9615783"
+  },
+  "restricted228_feature_margins_also_preserved": true,
+  "source_fixed": true,
+  "structural_zeros": "Frozen original K10 pool"
+}

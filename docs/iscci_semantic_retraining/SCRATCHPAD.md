@@ -6288,3 +6288,163 @@ credential strings. LFS patterns added for the archive and compressed reports.
 Instructions and member inventory in inputs/nova_20261208_README.md and
 nova_20261208_publication_manifest.json. Record remote commit/push outcome only
 after GitHub confirms success.
+
+## 2026-12-08: Unified / Expanded PRD, Supplemental Labels and Training
+
+User approved unattended execution of PRD_UNIFIED_EXPANDED.md, category-aware
+size/category extension, numeric labels for every object, and $20 ADDITIONAL for
+this scope. No human review, null primary labels, new feature generation or new
+applicability calls. Original verified assignments stay unchanged. See
+UNIFIED_EXPANDED_WORKFLOW.md for full decisions, paths and reproduction commands.
+
+Copied supplied PRD byte-for-byte. Prepared immutable core and label plans under
+artifacts/unified_expanded_20261208_v1. Verified original human full-target
+values/task IDs/example order fingerprint exactly equals
+ed14c0f27d00114198c3506111c269e074894749defe84a364b1155ec6ff00fc.
+Original size field is size_for_animal_instrument_dataset, not a universal size
+threshold. All277 verified source auxiliary targets retained. Novel labels use
+source category/size anchors plus object-specific feature profiles; final numeric
+assignments retain confidence, disagreement and inferred meaning/evidence.
+
+NOVA audit787rows/8202columns,331globally empty,7871nonempty. Preserve6993prior
+feature labels plus4exact cached labels; collect874new feature labels and510new
+object auxiliary records. All complete. New labels are AUTOMATED, not human
+validated. Final uncertainty:4037semantic,278out-of-inventory,173size,54category.
+No uncertainty-based exclusions from primary training. Separately prescribed
+verified-only auxiliary sensitivity masks supervision, not objects or label records.
+
+Budget:expected$.3979890825, conservative upper$11.78176, scoped hard cap$20.
+Final accounted$.3401455 across347completed requests; no unresolved reservations.
+Shared ledger amended in place99.17361725->110.290212125, preserving prior job
+hashes and all uncertain liabilities. Backup and amendment receipt retained;
+never reset or discarded ledger. Original API rejects uniqueItems during FREE
+counting; no auxiliary paid request preceded failure. Added transport-only recovery
+wrapper removing unsupported keyword, keeping original local uniqueness validation,
+original prompt/plan/cache and cap. Resumed existing paid receipts, not duplicate
+charges. Free repaired-schema count returned8084 bound,7828actual input tokens.
+
+TDD evidence: each new module first failed import/function tests (RED) before
+implementation. Core3GREEN;labels3GREEN;collector3GREEN;registry3GREEN plus new
+missing-alias-name test RED->GREEN;training2GREEN;evaluation2GREEN;controls1GREEN;
+reporting1GREEN;transport recovery1GREEN. Collection preflight19passed1.26s;
+transport recovery17passed1.00s. Final training preflight32passed4.33s, including
+existing exact native ISC prefix/Adam/RNG resume and ISC-CI prefix tests. Original
+source files/scientific configs/results unchanged; only new versioned outputs.
+
+Frozen registry counts BEFORE new primary training:ISC40total40,reuse15,new25;
+ISC-CI400total240,reuse16,new224. Original-task control adaptations120total,
+24reused,96new. Source/order/target signatures verify seed0matched human/V5/V6
+reuse; all4NOVA277 encoders reused. Historical V6/NOVA restricted context reuse
+also passes settings,matrix hash,object/feature order and exact embedding checks.
+New matched random keeps exact277row/column margins and228feature margins,
+K10 structural zeros,V5source positives;202470accepted swaps/388190proposals,
+32.39%edge change. No uniform-mixing claim. Completed all3matched-human seed0
+native control adaptations as an engineering check before main queue.
+
+Largest-shape profile ISC8.057s/epoch,CI.580s/epoch;2.666GB peak RSS;
+18.05GB estimated checkpoint disk,507.9GB free. Primary two-worker forecast8.3h,
+conservative16.7h, PLUS control/evaluation/bootstrap costs. Profile weights
+discarded, constant-embedding CI timing proxy explicitly identified.
+
+Detached coordinator launched PID70097 (caffeinate parent) with2workers,
+one thread/fit. First human277seed1/seed2 epoch005 snapshots observed, confirming
+actual progress. Native schedules remain40/400; frozen sigmoid hubs, original
+zero padding, capped support sampler and losses unchanged. Native ISC snapshots
+5/10/20/30/40; new CI snapshots100/200/300/400; optimizer/RNG retained. Source
+manifests/preflight frozen before dispatch. No further paid calls in training.
+
+Behavior/common and per-condition maximum-coverage trials frozen BEFORE new
+predictions, including exclusion identities and retained/excluded human
+distributions. Existing original scorer, CV mapping and2000crossed item/seed
+bootstrap reused. No hidden-unit alignment/averaging. Report continuous and paper
+preference statistics separately, with constant argument baselines. Native control
+tasks use represented original stimuli and explicit exclusions. NOVA1424selected
+human triplets absent from public matrix repository; never manufacture responses.
+
+Training, final evaluations and figures are RUNNING/PENDING, not completed.
+Do not treat this implementation or a progressing queue as evidence of recovery.
+No results pushed yet for this new PRD; publish only verified completed artifacts.
+
+Reproduction:
+```
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.unified_collection --stage preflight
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.unified_collection_recovery --live
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python ISC-CI_LLM_validation/run_unified_expansion.py --stage preflight
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python ISC-CI_LLM_validation/run_unified_expansion.py --stage run --workers 2
+```
+Do not start a duplicate live collector/coordinator; locks prevent double dispatch.
+
+Post-launch combined regression run:43passed5.59s across all unified modules,
+transport recovery, native ISC training/resume, capacity-exposure, NOVA common-item
+comparison and shared transactional V6 collection tests. `git diff --check` clean.
+Eight of25new semantic fits had completed at the last observed status update;
+the coordinator remained in the semantic phase. No new behavioral results yet.
+
+## 2026-12-09: Completed Training and Evaluation-Only Recovery
+
+User requested fixing the report failure and continuing evaluation. Confirmed
+25/25newISC40 and224/224newCI400 completion markers. All40 semantic checkpoint
+control jobs completed all3procedures; all40behavioral control fits reached.18
+criterion,0capped. Native reporter had generated all control numerical tables,
+ANOVAs and figures; it failed only at its final manifest hash because the unified
+wrapper omitted controls/protocol.json. Main training_complete.json is present;
+evaluation was not complete. No need to retrain any model.
+
+TDD: test_unified_evaluation_recovery REDmissingmodule(.97s); implementation
+GREEN3tests in the recovery preflight (11total regression tests passed1.83s).
+Recovery rejects summary-only partial output, duplicate/missing seed/measure rows,
+and missing original ANOVAs. Validated hashes for all120adaptation records and
+source encoder checkpoints, then reconstructed protocol metadata explicitly
+POSTHOC from frozen code/registry/completions. Added correct actual-registry scope
+note to controls report; original generic V4-only text and numerical files remain
+untouched. Finalized controls manifest/status with120actualadaptations, not the
+reused routine's unrelated hardcoded168fit count.
+
+New recovery module leaves frozen training, evaluation and reporting modules
+unchanged. Calls existing scorer/CV/bootstrap/geometry functions; no training,
+new labels or paid calls. Captures all280registered model checkpoint hashes
+before evaluation and checks again afterward. Freezes separate recovery
+preflight sources; original scientific source manifests remain valid.
+
+Detached evaluation-only coordinator launched through caffeinate, PID1087(parent),
+2workers. Log artifacts/unified_expanded_20261208_v1/evaluation_recovery_v2.log.
+pipeline_status now says training_complete=true,evaluation_complete=false,
+stage=evaluation,recovery=true. End-to-end behavioral conclusions remain pending.
+
+Reproduction:
+```
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.unified_evaluation_recovery --stage preflight
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.unified_evaluation_recovery --stage run --workers 2
+```
+
+## 2026-12-09: Unified Evaluation Complete and Publication Authorized
+
+Confirmed pipeline_status complete for training and evaluation. All240registered
+context checkpoint evaluations,240representation caches and240membership outputs
+completed. All64common-item condition summaries,103paired contrasts and60maximum-
+coverage summaries completed. Consolidated report and14figures generated. Recovery
+verified all280registered encoder/context checkpoint hashes after evaluation.
+NOVA expansion did not consistently improve similarity/induction descriptively;
+condition-level conclusions require the saved paired intervals, not just means.
+
+User explicitly requested pushing all this work to the repository. Starting main
+matched origin/main at1626415; initial staging area empty. Publication includes new
+unified code/configs/tests, PRD/workflow/scratchpad, completed direct reports,
+label/matrix/registry/probe provenance, new model weights, semantic milestones,
+finalCI optimizer/RNG states and controls. Also include3reused matched seed0
+encoders omitted by the prior cancelled-sweep publication selector. Reused older
+human/V6/NOVA models remain dependencies of their existing published bundles.
+
+Exclude live ledgers/backups/credentials/.env/raw provider receipts, runtime locks,
+redundant raw prediction/representation caches and intermediateCI100/200/300
+states. These remain untouched locally. Keep final per-item outputs and frozen
+probes; caches can be regenerated without training or paid calls. Archive symlinks
+are recorded as dependency pointers, never followed. Split regular-file archives
+at1GBuncompressed groups to stay below1.9GBGitLFS per-object safety ceiling.
+Each archived member's actual bytes are SHA256-verified after compression.
+
+Publication selector TDD REDmissingmodule(.13s)->3GREEN1.83s. Combined regression
+49passed6.38s, including native prefix/resume, evaluation recovery, transactional
+collection and publication selection. Full checkpoint/scientific source/report/
+figure manifests checked before bundling. No new labels, training or paid calls.
+Record commit and remote push confirmation only after GitHub reports success.

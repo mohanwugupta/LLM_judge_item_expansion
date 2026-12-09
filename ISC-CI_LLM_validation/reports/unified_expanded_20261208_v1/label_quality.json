@@ -1,0 +1,24 @@
+{
+  "accounted_collection": {
+    "accounted_usd": 0.3401455,
+    "remaining_usd": 19.6598545,
+    "requests": 347,
+    "reserved_usd": 0.0,
+    "run_cap_usd": 20.0,
+    "settled_usd": 0.3401455,
+    "states": {
+      "complete": 347
+    }
+  },
+  "automated_not_human_validated": true,
+  "category_uncertain": 54,
+  "numeric_auxiliary_complete": true,
+  "objects": 787,
+  "previous_task_assignments_preserved": 6997,
+  "semantic_features": 7871,
+  "semantic_out_of_inventory": 278,
+  "semantic_uncertain": 4037,
+  "size_uncertain": 173,
+  "uncertainty_not_used_to_exclude_primary_objects": true,
+  "verified_source_targets_preserved": 277
+}

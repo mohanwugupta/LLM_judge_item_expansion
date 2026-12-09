@@ -1,0 +1,23 @@
+{
+  "version": "unified-expanded-20261208-v1",
+  "reference_commit": "1626415f003c5756c11f295ecd3a319e8b61c9b8",
+  "output_directory": "artifacts/unified_expanded_20261208_v1",
+  "report_directory": "reports/unified_expanded_20261208_v1",
+  "seeds": [0, 1, 2, 3],
+  "isc": {"epochs": 40, "hub": 64, "task": 16, "dependent": 128, "learning_rate": 0.05, "batch_size": 64, "semantic_tasks": 33, "auxiliary_tasks": 3},
+  "iscci": {"epochs": 400, "context": 128, "dependent": 128, "episodes": 1024, "batch_size": 128, "learning_rate": 0.001, "task_loss_weight": 0.5, "support_sizes": [1, 2], "frozen_encoder": true, "zero_padding": true},
+  "minimum_positive_rows": [4, 1],
+  "matched_objects": 277,
+  "matched_restricted_objects": 228,
+  "full_nova_objects": 787,
+  "published_nova_columns": 8202,
+  "collection_run_cap_usd": 20,
+  "authorization": "User supplied Unified and Expanded ISC-ISC-CI PRD and explicitly granted $20 for extra NOVA labelling, including additional semantic-task and compatible auxiliary classification, retries and adjudication.",
+  "collect_semantic_labels": true,
+  "auxiliary_extension_policy": "pending_scientific_scope_reply",
+  "no_feature_generation_or_applicability_calls": true,
+  "randomization_seed": 20261220,
+  "analysis_seed": 20261221,
+  "bootstrap_repetitions": 2000,
+  "automatic_architecture_or_duration_sweep": false
+}

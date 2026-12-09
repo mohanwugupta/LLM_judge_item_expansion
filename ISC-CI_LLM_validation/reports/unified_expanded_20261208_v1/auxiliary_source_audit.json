@@ -1,0 +1,58 @@
+{
+  "category_outputs": 3,
+  "category_rule": "Source categories bird/fish/mammal/reptile=>0,instrument=>1,all other source categories=>2; source folk categories include squid under fish",
+  "no_unverified_original_targets_imported": true,
+  "novel_auxiliary_objects": 510,
+  "novel_auxiliary_policy_pending": true,
+  "original_examples": [
+    {
+      "category": "fish",
+      "name": "orca",
+      "size_7_rank": 6,
+      "size_biggerthan_diningroom_table": 0,
+      "size_for_animal_instrument_dataset": 0,
+      "size_in_category": 0,
+      "size_rank_in_category": 21.0
+    },
+    {
+      "category": "fish",
+      "name": "whale",
+      "size_7_rank": 6,
+      "size_biggerthan_diningroom_table": 1,
+      "size_for_animal_instrument_dataset": 1,
+      "size_in_category": 1,
+      "size_rank_in_category": 23.0
+    },
+    {
+      "category": "instrument",
+      "name": "cello",
+      "size_7_rank": 5,
+      "size_biggerthan_diningroom_table": 0,
+      "size_for_animal_instrument_dataset": 1,
+      "size_in_category": 1,
+      "size_rank_in_category": 22.0
+    },
+    {
+      "category": "instrument",
+      "name": "saxophone",
+      "size_7_rank": 4,
+      "size_biggerthan_diningroom_table": 0,
+      "size_for_animal_instrument_dataset": 1,
+      "size_in_category": 1,
+      "size_rank_in_category": 21.0
+    },
+    {
+      "category": "instrument",
+      "name": "trombone",
+      "size_7_rank": 3,
+      "size_biggerthan_diningroom_table": 0,
+      "size_for_animal_instrument_dataset": 0,
+      "size_in_category": 0,
+      "size_rank_in_category": 14.0
+    }
+  ],
+  "size_field": "size_for_animal_instrument_dataset",
+  "size_not_equal_to_dining_table_rule": 15,
+  "size_outputs": 2,
+  "verified_original_targets_reusable": 277
+}

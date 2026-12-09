@@ -1,0 +1,32 @@
+{
+  "approximate_serial_hours": 16.664182713151806,
+  "approximate_two_worker_hours": 8.332091356575903,
+  "caveats": "Largest shape extrapolation, not a runtime guarantee; includes diagnostics but actual I/O and support prevalence differ. Four seeds; no behavioral selection.",
+  "conservative_two_worker_hours": 16.664182713151806,
+  "context_profile": {
+    "condition": "nova787_expanded787_min1",
+    "constant_embedding_proxy": true,
+    "measured_seconds_per_epoch": 0.5796194375143386,
+    "profile_weights_discarded": true
+  },
+  "counts": {
+    "control_adaptations_new": 96,
+    "control_adaptations_reused": 24,
+    "control_adaptations_total": 120,
+    "isc_new": 25,
+    "isc_reused": 15,
+    "isc_total": 40,
+    "iscci_new": 224,
+    "iscci_reused": 16,
+    "iscci_total": 240
+  },
+  "estimated_checkpoint_bytes": 18047733760,
+  "free_disk_bytes": 507904000000,
+  "peak_profile_rss_bytes": 2666283008,
+  "semantic_profile": {
+    "condition": "nova787",
+    "measured_seconds_per_epoch": 8.057156166061759
+  },
+  "threads_per_fit": 1,
+  "workers": 2
+}

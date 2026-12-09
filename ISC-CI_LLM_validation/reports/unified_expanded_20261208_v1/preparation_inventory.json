@@ -1,0 +1,13 @@
+{
+  "exact_additional_reuse": 4,
+  "full_nonempty_features": 7871,
+  "globally_empty_columns": 331,
+  "new_semantic_labels": 874,
+  "no_matrix_memberships_changed": true,
+  "no_training_started": true,
+  "novel_auxiliary_objects": 510,
+  "prior_labels": 6993,
+  "published_columns": 8202,
+  "published_objects": 787,
+  "zero_columns_excluded_without_api_calls": true
+}

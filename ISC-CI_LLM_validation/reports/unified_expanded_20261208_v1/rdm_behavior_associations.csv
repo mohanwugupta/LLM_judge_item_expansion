@@ -1,0 +1,5 @@
+task,representation_metric,conditions,spearman,caution
+induction,input_human_rdm_spearman,60,0.3778744751658311,"Descriptive dependent-condition association; shared encoders, feature inventories and training domains preclude an independent causal interpretation"
+induction,semantic_human_rdm_spearman,60,-0.13946087039276842,"Descriptive dependent-condition association; shared encoders, feature inventories and training domains preclude an independent causal interpretation"
+similarity,input_human_rdm_spearman,60,0.6043903898370614,"Descriptive dependent-condition association; shared encoders, feature inventories and training domains preclude an independent causal interpretation"
+similarity,semantic_human_rdm_spearman,60,0.011854733168912153,"Descriptive dependent-condition association; shared encoders, feature inventories and training domains preclude an independent causal interpretation"
