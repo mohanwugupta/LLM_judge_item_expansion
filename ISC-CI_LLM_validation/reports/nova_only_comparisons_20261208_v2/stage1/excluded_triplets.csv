@@ -1,0 +1,401 @@
+variant,item,missing_stimuli
+0,cockroach_harp_screwdriver,['harp']
+0,northern pike_dinosaur_sardine,"['northern pike', 'dinosaur']"
+0,whale_passionfruit_shark,['passionfruit']
+0,piranha_boat_jar,['jar']
+0,dinosaur_cobra_gecko,['dinosaur']
+0,alligator_python_rhinoceros,['alligator']
+0,penguin_blackbird_parakeet,['parakeet']
+0,chicken_heron_wasp,['wasp']
+0,turkey_blackberry_spoon,['turkey']
+0,brown bat_parakeet_polar bear,"['brown bat', 'parakeet', 'polar bear']"
+0,cow_brussels sprouts_halter top,['brussels sprouts']
+0,pineapple_clementine_kiwi,['kiwi']
+0,spanner_chisel_oilcan,"['spanner', 'oilcan']"
+0,spanner_putty knife_scooter,"['spanner', 'putty knife']"
+0,screwdriver_carpenter's level_raspberry,"[""carpenter's level""]"
+0,oilcan_t-shirt_tractor,['oilcan']
+0,wrench_mango_neck tie,['wrench']
+0,placemat_mug_socks,['placemat']
+0,can opener_bottle_fig,['can opener']
+0,dish towel_bagpipe_drumset,['drumset']
+0,furnace_papaya_plum,['furnace']
+0,drumset_harp_tambourine,"['drumset', 'harp']"
+0,violin_bass guitar_lion,['bass guitar']
+0,bagpipe_axe_polar bear,"['axe', 'polar bear']"
+0,coat_chisel_club,['club']
+0,club_shield_spear,['club']
+0,machine gun_scarf_shield,['machine gun']
+0,shield_bass guitar_toaster,['bass guitar']
+0,machine gun_lemon_putty knife,"['machine gun', 'putty knife']"
+0,rocket_mouse_truck,['mouse']
+0,hot air balloon_bathing suit_shovel,"['hot air balloon', 'bathing suit']"
+0,mo-ped_beetle_robin,['mo-ped']
+0,moth_dinosaur_nectarine,['dinosaur']
+0,goldfish_northern pike_orca,['northern pike']
+0,northern pike_canary_ostrich,['northern pike']
+0,alligator_frog_toad,['alligator']
+0,dinosaur_archery bow_tortoise,"['dinosaur', 'archery bow']"
+0,ostrich_bean_orange,['orange']
+0,giraffe_blouse_wasp,['wasp']
+0,cow_blouse_mo-ped,['mo-ped']
+0,fig_snake_wire brush,['wire brush']
+0,zucchini_lychee_watercress,['lychee']
+0,brussels sprouts_bathing suit_eggplant,"['brussels sprouts', 'bathing suit']"
+0,garlic_dried date_lime,['dried date']
+0,brussels sprouts_cricket_pumpkin,"['brussels sprouts', 'cricket']"
+0,hammer_axe_prybar,['axe']
+0,wrench_pepper_putty knife,"['wrench', 'putty knife']"
+0,wood saw_polar bear_whale,['polar bear']
+0,furnace_plate_whisk,"['furnace', 'whisk']"
+0,coffee maker_hat_microwave,"['coffee maker', 'microwave']"
+0,can opener_skirt_socks,['can opener']
+0,fridge_bathing suit_pear,['bathing suit']
+0,pan pipe_organ_vacuum,"['pan pipe', 'vacuum']"
+0,sweater_slingshot_van,['van']
+0,club_army tank_sword,"['club', 'army tank']"
+0,club_grenade_lawnmower,"['club', 'lawnmower']"
+0,rope_mittens_truck,['rope']
+0,trailer_mo-ped_submarine,['mo-ped']
+0,car_bathing suit_truck,['bathing suit']
+0,truck_furnace_screwdriver,['furnace']
+0,hot air balloon_fig_leek,['hot air balloon']
+0,horsefly_butterfly_turkey,['turkey']
+0,moth_ladybug_passionfruit,['passionfruit']
+0,wasp_deer_mouse,"['wasp', 'mouse']"
+0,northern pike_sperm whale_tomato,"['northern pike', 'sperm whale']"
+0,sperm whale_organ_pepper,['sperm whale']
+0,alligator_boa constrictor_ostrich,['alligator']
+0,dinosaur_brown bat_pelican,"['dinosaur', 'brown bat']"
+0,heron_mo-ped_stork,['mo-ped']
+0,brown bat_ladybug_tiger,['brown bat']
+0,tiger_hedgehog_vacuum,['vacuum']
+0,elephant_sperm whale_swan,['sperm whale']
+0,nectarine_cauliflower_orange,['orange']
+0,grape_club_passionfruit,"['club', 'passionfruit']"
+0,dried date_cauliflower_mushroom,['dried date']
+0,papaya_gherkin_paintbrush,['paintbrush']
+0,lime_alligator_turkey,"['alligator', 'turkey']"
+0,potato_orange_peach,['orange']
+0,onion_parakeet_pumpkin,['parakeet']
+0,onion_slingshot_van,['van']
+0,plough_axe_knife,['axe']
+0,wire brush_putty knife_shield,"['wire brush', 'putty knife']"
+0,hammer_archery bow_electric kettle,"['archery bow', 'electric kettle']"
+0,wood saw_costume_whale,['costume']
+0,putty knife_beetle_hamster,['putty knife']
+0,oven_grater_whisk,['whisk']
+0,furnace_camel_wok,['furnace']
+0,jar_coat_pyjamas,['jar']
+0,pan pipe_harmonica_toaster,['pan pipe']
+0,flute_electric kettle_machine gun,"['electric kettle', 'machine gun']"
+0,flute_archery bow_dog,['archery bow']
+0,bathing suit_accordion_archery bow,"['bathing suit', 'archery bow']"
+0,hat_cannon_toad,['cannon']
+0,machine gun_cannon_club,"['machine gun', 'cannon', 'club']"
+0,army tank_cap_rope,"['army tank', 'cap', 'rope']"
+0,dagger_oilcan_prybar,['oilcan']
+0,cannon_bee_blackbird,['cannon']
+0,mo-ped_electric kettle_hovercraft,"['mo-ped', 'electric kettle']"
+0,tractor_orange_rabbit,['orange']
+1,cockroach_harp_screwdriver,['harp']
+1,northern pike_dinosaur_sardine,"['northern pike', 'dinosaur']"
+1,whale_passionfruit_shark,['passionfruit']
+1,piranha_boat_jar,['jar']
+1,dinosaur_cobra_gecko,['dinosaur']
+1,alligator_python_rhinoceros,['alligator']
+1,penguin_blackbird_parakeet,['parakeet']
+1,chicken_heron_wasp,['wasp']
+1,turkey_blackberry_spoon,['turkey']
+1,brown bat_parakeet_polar bear,"['brown bat', 'parakeet', 'polar bear']"
+1,cow_brussels sprouts_halter top,['brussels sprouts']
+1,pineapple_clementine_kiwi,['kiwi']
+1,spanner_chisel_oilcan,"['spanner', 'oilcan']"
+1,spanner_putty knife_scooter,"['spanner', 'putty knife']"
+1,screwdriver_carpenter's level_raspberry,"[""carpenter's level""]"
+1,oilcan_t-shirt_tractor,['oilcan']
+1,wrench_mango_neck tie,['wrench']
+1,placemat_mug_socks,['placemat']
+1,can opener_bottle_fig,['can opener']
+1,dish towel_bagpipe_drumset,['drumset']
+1,furnace_papaya_plum,['furnace']
+1,drumset_harp_tambourine,"['drumset', 'harp']"
+1,violin_bass guitar_lion,['bass guitar']
+1,bagpipe_axe_polar bear,"['axe', 'polar bear']"
+1,sweat shirt_hat_pyjamas,['sweat shirt']
+1,sweat shirt_skirt_submarine,['sweat shirt']
+1,coat_chisel_club,['club']
+1,club_shield_spear,['club']
+1,machine gun_scarf_shield,['machine gun']
+1,shield_bass guitar_toaster,['bass guitar']
+1,machine gun_lemon_putty knife,"['machine gun', 'putty knife']"
+1,rocket_mouse_truck,['mouse']
+1,hot air balloon_bathing suit_shovel,"['hot air balloon', 'bathing suit']"
+1,mo-ped_beetle_robin,['mo-ped']
+1,moth_dinosaur_nectarine,['dinosaur']
+1,goldfish_northern pike_orca,['northern pike']
+1,northern pike_canary_ostrich,['northern pike']
+1,alligator_frog_toad,['alligator']
+1,dinosaur_archery bow_tortoise,"['dinosaur', 'archery bow']"
+1,ostrich_bean_orange,['orange']
+1,giraffe_blouse_wasp,['wasp']
+1,cow_blouse_mo-ped,['mo-ped']
+1,fig_snake_wire brush,['wire brush']
+1,zucchini_lychee_watercress,['lychee']
+1,brussels sprouts_bathing suit_eggplant,"['brussels sprouts', 'bathing suit']"
+1,garlic_dried date_lime,['dried date']
+1,brussels sprouts_cricket_pumpkin,"['brussels sprouts', 'cricket']"
+1,hammer_axe_prybar,['axe']
+1,wrench_pepper_putty knife,"['wrench', 'putty knife']"
+1,wood saw_polar bear_whale,['polar bear']
+1,furnace_plate_whisk,"['furnace', 'whisk']"
+1,coffee maker_hat_microwave,"['coffee maker', 'microwave']"
+1,can opener_skirt_socks,['can opener']
+1,fridge_bathing suit_pear,['bathing suit']
+1,pan pipe_organ_vacuum,"['pan pipe', 'vacuum']"
+1,sweater_slingshot_van,['van']
+1,club_army tank_sword,"['club', 'army tank']"
+1,club_grenade_lawnmower,"['club', 'lawnmower']"
+1,rope_mittens_truck,['rope']
+1,trailer_mo-ped_submarine,['mo-ped']
+1,car_bathing suit_truck,['bathing suit']
+1,truck_furnace_screwdriver,['furnace']
+1,hot air balloon_fig_leek,['hot air balloon']
+1,horsefly_butterfly_turkey,['turkey']
+1,moth_ladybug_passionfruit,['passionfruit']
+1,wasp_deer_mouse,"['wasp', 'mouse']"
+1,northern pike_sperm whale_tomato,"['northern pike', 'sperm whale']"
+1,sperm whale_organ_pepper,['sperm whale']
+1,alligator_boa constrictor_ostrich,['alligator']
+1,dinosaur_brown bat_pelican,"['dinosaur', 'brown bat']"
+1,heron_mo-ped_stork,['mo-ped']
+1,brown bat_ladybug_tiger,['brown bat']
+1,tiger_hedgehog_vacuum,['vacuum']
+1,elephant_sperm whale_swan,['sperm whale']
+1,nectarine_cauliflower_orange,['orange']
+1,grape_club_passionfruit,"['club', 'passionfruit']"
+1,dried date_cauliflower_mushroom,['dried date']
+1,papaya_gherkin_paintbrush,['paintbrush']
+1,lime_alligator_turkey,"['alligator', 'turkey']"
+1,potato_orange_peach,['orange']
+1,onion_parakeet_pumpkin,['parakeet']
+1,onion_slingshot_van,['van']
+1,plough_axe_knife,['axe']
+1,wire brush_putty knife_shield,"['wire brush', 'putty knife']"
+1,hammer_archery bow_electric kettle,"['archery bow', 'electric kettle']"
+1,wood saw_costume_whale,['costume']
+1,putty knife_beetle_hamster,['putty knife']
+1,oven_grater_whisk,['whisk']
+1,furnace_camel_wok,['furnace']
+1,jar_coat_pyjamas,['jar']
+1,pan pipe_harmonica_toaster,['pan pipe']
+1,flute_electric kettle_machine gun,"['electric kettle', 'machine gun']"
+1,flute_archery bow_dog,['archery bow']
+1,bathing suit_accordion_archery bow,"['bathing suit', 'archery bow']"
+1,hat_cannon_toad,['cannon']
+1,machine gun_cannon_club,"['machine gun', 'cannon', 'club']"
+1,army tank_cap_rope,"['army tank', 'cap', 'rope']"
+1,dagger_oilcan_prybar,['oilcan']
+1,cannon_bee_blackbird,['cannon']
+1,mo-ped_electric kettle_hovercraft,"['mo-ped', 'electric kettle']"
+1,tractor_orange_rabbit,['orange']
+2,cockroach_harp_screwdriver,['harp']
+2,northern pike_dinosaur_sardine,"['northern pike', 'dinosaur']"
+2,whale_passionfruit_shark,['passionfruit']
+2,piranha_boat_jar,['jar']
+2,dinosaur_cobra_gecko,['dinosaur']
+2,alligator_python_rhinoceros,['alligator']
+2,penguin_blackbird_parakeet,['parakeet']
+2,chicken_heron_wasp,['wasp']
+2,turkey_blackberry_spoon,['turkey']
+2,brown bat_parakeet_polar bear,"['brown bat', 'parakeet', 'polar bear']"
+2,cow_brussels sprouts_halter top,['brussels sprouts']
+2,pineapple_clementine_kiwi,['kiwi']
+2,spanner_chisel_oilcan,"['spanner', 'oilcan']"
+2,spanner_putty knife_scooter,"['spanner', 'putty knife']"
+2,screwdriver_carpenter's level_raspberry,"[""carpenter's level""]"
+2,oilcan_t-shirt_tractor,['oilcan']
+2,wrench_mango_neck tie,['wrench']
+2,placemat_mug_socks,['placemat']
+2,can opener_bottle_fig,['can opener']
+2,dish towel_bagpipe_drumset,['drumset']
+2,furnace_papaya_plum,['furnace']
+2,drumset_harp_tambourine,"['drumset', 'harp']"
+2,violin_bass guitar_lion,['bass guitar']
+2,bagpipe_axe_polar bear,"['axe', 'polar bear']"
+2,coat_chisel_club,['club']
+2,club_shield_spear,['club']
+2,machine gun_scarf_shield,['machine gun']
+2,shield_bass guitar_toaster,['bass guitar']
+2,machine gun_lemon_putty knife,"['machine gun', 'putty knife']"
+2,rocket_mouse_truck,['mouse']
+2,hot air balloon_bathing suit_shovel,"['hot air balloon', 'bathing suit']"
+2,mo-ped_beetle_robin,['mo-ped']
+2,moth_dinosaur_nectarine,['dinosaur']
+2,goldfish_northern pike_orca,['northern pike']
+2,northern pike_canary_ostrich,['northern pike']
+2,alligator_frog_toad,['alligator']
+2,dinosaur_archery bow_tortoise,"['dinosaur', 'archery bow']"
+2,ostrich_bean_orange,['orange']
+2,giraffe_blouse_wasp,['wasp']
+2,cow_blouse_mo-ped,['mo-ped']
+2,fig_snake_wire brush,['wire brush']
+2,zucchini_lychee_watercress,['lychee']
+2,brussels sprouts_bathing suit_eggplant,"['brussels sprouts', 'bathing suit']"
+2,garlic_dried date_lime,['dried date']
+2,brussels sprouts_cricket_pumpkin,"['brussels sprouts', 'cricket']"
+2,hammer_axe_prybar,"['axe', 'prybar']"
+2,wrench_pepper_putty knife,"['wrench', 'putty knife']"
+2,wood saw_polar bear_whale,['polar bear']
+2,furnace_plate_whisk,"['furnace', 'whisk']"
+2,coffee maker_hat_microwave,"['coffee maker', 'microwave']"
+2,can opener_skirt_socks,['can opener']
+2,fridge_bathing suit_pear,['bathing suit']
+2,pan pipe_organ_vacuum,"['pan pipe', 'vacuum']"
+2,sweater_slingshot_van,['van']
+2,club_army tank_sword,"['club', 'army tank']"
+2,club_grenade_lawnmower,"['club', 'lawnmower']"
+2,rope_mittens_truck,['rope']
+2,trailer_mo-ped_submarine,['mo-ped']
+2,car_bathing suit_truck,['bathing suit']
+2,truck_furnace_screwdriver,['furnace']
+2,hot air balloon_fig_leek,['hot air balloon']
+2,horsefly_butterfly_turkey,['turkey']
+2,moth_ladybug_passionfruit,['passionfruit']
+2,wasp_deer_mouse,"['wasp', 'mouse']"
+2,northern pike_sperm whale_tomato,"['northern pike', 'sperm whale']"
+2,sperm whale_organ_pepper,['sperm whale']
+2,alligator_boa constrictor_ostrich,['alligator']
+2,dinosaur_brown bat_pelican,"['dinosaur', 'brown bat']"
+2,heron_mo-ped_stork,['mo-ped']
+2,brown bat_ladybug_tiger,['brown bat']
+2,tiger_hedgehog_vacuum,['vacuum']
+2,elephant_sperm whale_swan,['sperm whale']
+2,nectarine_cauliflower_orange,['orange']
+2,grape_club_passionfruit,"['club', 'passionfruit']"
+2,dried date_cauliflower_mushroom,['dried date']
+2,papaya_gherkin_paintbrush,['paintbrush']
+2,lime_alligator_turkey,"['alligator', 'turkey']"
+2,potato_orange_peach,['orange']
+2,onion_parakeet_pumpkin,['parakeet']
+2,onion_slingshot_van,['van']
+2,plough_axe_knife,['axe']
+2,wire brush_putty knife_shield,"['wire brush', 'putty knife']"
+2,hammer_archery bow_electric kettle,"['archery bow', 'electric kettle']"
+2,wood saw_costume_whale,['costume']
+2,putty knife_beetle_hamster,['putty knife']
+2,oven_grater_whisk,['whisk']
+2,furnace_camel_wok,['furnace']
+2,jar_coat_pyjamas,['jar']
+2,pan pipe_harmonica_toaster,['pan pipe']
+2,flute_electric kettle_machine gun,"['electric kettle', 'machine gun']"
+2,flute_archery bow_dog,['archery bow']
+2,bathing suit_accordion_archery bow,"['bathing suit', 'archery bow']"
+2,hat_cannon_toad,['cannon']
+2,machine gun_cannon_club,"['machine gun', 'cannon', 'club']"
+2,army tank_cap_rope,"['army tank', 'cap', 'rope']"
+2,dagger_oilcan_prybar,"['oilcan', 'prybar']"
+2,cannon_bee_blackbird,['cannon']
+2,mo-ped_electric kettle_hovercraft,"['mo-ped', 'electric kettle']"
+2,tractor_orange_rabbit,['orange']
+3,cockroach_harp_screwdriver,['harp']
+3,northern pike_dinosaur_sardine,"['northern pike', 'dinosaur']"
+3,whale_passionfruit_shark,['passionfruit']
+3,piranha_boat_jar,['jar']
+3,dinosaur_cobra_gecko,['dinosaur']
+3,alligator_python_rhinoceros,['alligator']
+3,penguin_blackbird_parakeet,['parakeet']
+3,chicken_heron_wasp,['wasp']
+3,turkey_blackberry_spoon,['turkey']
+3,brown bat_parakeet_polar bear,"['brown bat', 'parakeet', 'polar bear']"
+3,cow_brussels sprouts_halter top,['brussels sprouts']
+3,pineapple_clementine_kiwi,['kiwi']
+3,spanner_chisel_oilcan,"['spanner', 'oilcan']"
+3,spanner_putty knife_scooter,"['spanner', 'putty knife']"
+3,screwdriver_carpenter's level_raspberry,"[""carpenter's level""]"
+3,oilcan_t-shirt_tractor,['oilcan']
+3,wrench_mango_neck tie,['wrench']
+3,placemat_mug_socks,['placemat']
+3,can opener_bottle_fig,['can opener']
+3,dish towel_bagpipe_drumset,['drumset']
+3,furnace_papaya_plum,['furnace']
+3,drumset_harp_tambourine,"['drumset', 'harp']"
+3,violin_bass guitar_lion,['bass guitar']
+3,bagpipe_axe_polar bear,"['axe', 'polar bear']"
+3,sweat shirt_hat_pyjamas,['sweat shirt']
+3,sweat shirt_skirt_submarine,['sweat shirt']
+3,coat_chisel_club,['club']
+3,club_shield_spear,['club']
+3,machine gun_scarf_shield,['machine gun']
+3,shield_bass guitar_toaster,['bass guitar']
+3,machine gun_lemon_putty knife,"['machine gun', 'putty knife']"
+3,rocket_mouse_truck,['mouse']
+3,hot air balloon_bathing suit_shovel,"['hot air balloon', 'bathing suit']"
+3,mo-ped_beetle_robin,['mo-ped']
+3,moth_dinosaur_nectarine,['dinosaur']
+3,goldfish_northern pike_orca,['northern pike']
+3,northern pike_canary_ostrich,['northern pike']
+3,alligator_frog_toad,['alligator']
+3,dinosaur_archery bow_tortoise,"['dinosaur', 'archery bow']"
+3,ostrich_bean_orange,['orange']
+3,giraffe_blouse_wasp,['wasp']
+3,cow_blouse_mo-ped,['mo-ped']
+3,fig_snake_wire brush,['wire brush']
+3,zucchini_lychee_watercress,['lychee']
+3,brussels sprouts_bathing suit_eggplant,"['brussels sprouts', 'bathing suit']"
+3,garlic_dried date_lime,['dried date']
+3,brussels sprouts_cricket_pumpkin,"['brussels sprouts', 'cricket']"
+3,hammer_axe_prybar,"['axe', 'prybar']"
+3,wrench_pepper_putty knife,"['wrench', 'putty knife']"
+3,wood saw_polar bear_whale,['polar bear']
+3,furnace_plate_whisk,"['furnace', 'whisk']"
+3,coffee maker_hat_microwave,"['coffee maker', 'microwave']"
+3,can opener_skirt_socks,['can opener']
+3,fridge_bathing suit_pear,['bathing suit']
+3,pan pipe_organ_vacuum,"['pan pipe', 'vacuum']"
+3,sweater_slingshot_van,['van']
+3,club_army tank_sword,"['club', 'army tank']"
+3,club_grenade_lawnmower,"['club', 'lawnmower']"
+3,rope_mittens_truck,['rope']
+3,trailer_mo-ped_submarine,['mo-ped']
+3,car_bathing suit_truck,['bathing suit']
+3,truck_furnace_screwdriver,['furnace']
+3,hot air balloon_fig_leek,['hot air balloon']
+3,horsefly_butterfly_turkey,['turkey']
+3,moth_ladybug_passionfruit,['passionfruit']
+3,wasp_deer_mouse,"['wasp', 'mouse']"
+3,northern pike_sperm whale_tomato,"['northern pike', 'sperm whale']"
+3,sperm whale_organ_pepper,['sperm whale']
+3,alligator_boa constrictor_ostrich,['alligator']
+3,dinosaur_brown bat_pelican,"['dinosaur', 'brown bat']"
+3,heron_mo-ped_stork,['mo-ped']
+3,brown bat_ladybug_tiger,['brown bat']
+3,tiger_hedgehog_vacuum,['vacuum']
+3,elephant_sperm whale_swan,['sperm whale']
+3,nectarine_cauliflower_orange,['orange']
+3,grape_club_passionfruit,"['club', 'passionfruit']"
+3,dried date_cauliflower_mushroom,['dried date']
+3,papaya_gherkin_paintbrush,['paintbrush']
+3,lime_alligator_turkey,"['alligator', 'turkey']"
+3,potato_orange_peach,['orange']
+3,onion_parakeet_pumpkin,['parakeet']
+3,onion_slingshot_van,['van']
+3,plough_axe_knife,['axe']
+3,wire brush_putty knife_shield,"['wire brush', 'putty knife']"
+3,hammer_archery bow_electric kettle,"['archery bow', 'electric kettle']"
+3,wood saw_costume_whale,['costume']
+3,putty knife_beetle_hamster,['putty knife']
+3,oven_grater_whisk,['whisk']
+3,furnace_camel_wok,['furnace']
+3,jar_coat_pyjamas,['jar']
+3,pan pipe_harmonica_toaster,['pan pipe']
+3,flute_electric kettle_machine gun,"['electric kettle', 'machine gun']"
+3,flute_archery bow_dog,['archery bow']
+3,bathing suit_accordion_archery bow,"['bathing suit', 'archery bow']"
+3,hat_cannon_toad,['cannon']
+3,machine gun_cannon_club,"['machine gun', 'cannon', 'club']"
+3,army tank_cap_rope,"['army tank', 'cap', 'rope']"
+3,dagger_oilcan_prybar,"['oilcan', 'prybar']"
+3,cannon_bee_blackbird,['cannon']
+3,mo-ped_electric kettle_hovercraft,"['mo-ped', 'electric kettle']"
+3,tractor_orange_rabbit,['orange']

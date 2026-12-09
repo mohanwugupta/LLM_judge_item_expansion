@@ -5896,3 +5896,395 @@ downloaded public models/NOVA source files,live ledger,credentials,provider
 receipts and redundant epoch optimizer states. Keep initial partial reports and
 their recovered successor clearly versioned. No new calls or model training.
 Record the final publication outcome only after the remote push succeeds.
+
+## 2026-12-08: NOVA Matched-Domain PRD, Preparation and Cost Gate
+
+New user PRD saved verbatim as `PRD_NOVA_MATCHED.md`; reference commit50d0dc0.
+No paid classification authorization is conveyed by this PRD. Previous paid
+collection allowances are not automatically reusable. No ledger mutation,
+reservation, paid request, new feature generation or applicability judgment.
+No new primary ISC/ISC-CI model has trained. Synthetic parity tests only.
+
+Implemented versioned matched-data preparation, exact-label reuse audit,
+classification payload/cost forecast, native variable-domain ISC40 and matched
+ISC-CI400 training entry points, optimizer/RNG snapshots, all-source seed0
+engineering gate, source-bound offline preflight, offline ablation primitives
+and frozen grouping/pilot rules. Added `run_nova_matched.py` and
+`NOVA_MATCHED_WORKFLOW.md`. Training/evaluation work remains staged, not complete.
+
+Independently reconstructed the conservative mapping from original metadata and
+the public NOVA names; recovered277 original ISC objects and228 independently
+verified original ISC-CI objects. Checked original size/category targets and
+compact277-object name identities against the full original corrected dataset.
+Pinned NOVA commitf79c0936fbdff695bf7d33d018b050603466b324; source787x8202,
+binary/no missing/no duplicate headers or objects. Paper786 discrepancy remains
+unresolved; no arbitrary deletion. Paper provenance: retained human positives,
+Flan candidate screening, GPT verification of proposed additions; not every cell
+is an independent human/GPT judgment. Paper DOI10.1111/tops.70037.
+
+Stage1 source statistics (277 shared rows, zero-positive columns excluded):
+human2460features/29947positives; V5 10239/14634; V6 11252/55128;
+V6-Random11252/55128; NOVA6993/202267. Raw human-RDM Spearman:
+V5 .38385,V6 .60899,random .62511,NOVA .57679. These are descriptive geometry,
+not learned-model or behavioral results; random correlation does not establish
+semantic/cognitive validity. Raw prevalence and overlap figure saved.
+
+Frozen behavioral eligibility before consulting historical predictions. Every
+support/conclusion/distractor must be in verified228-domain. Retains52/80
+nonmonotonicity,41/58thematic,34/50asymmetry,14/41context items. Similarity tools
+and weapons exclude70.1% and73.7% respectively. Coverage, retained/excluded human
+distributions, missing names and historical models on identical retained items
+saved; historical rating mappings refit by CV on retained data. These are NOT
+full-domain replications. Frozen subset and source matrices hashed.
+
+Human context cell eligibility remains original human response count>3.
+Filtered human325features; NOVA4872. Unfiltered human1036; NOVA6628.
+400*1024 episodes gives1260.3 versus84.1 per filtered feature. Human-equivalent
+NOVA exposure would be5996.3epochs; only a proposed800/1600 checkpoint sensitivity
+is recorded, no extension launched. Original zero padding preserved.
+
+Inherited V6-Random null was matched on the full350 domain, not regenerated here.
+Restriction preserves row counts;2626 feature counts change, L1 difference3122,
+maximum6. Explicitly label this limitation, rather than claiming exact matched
+feature margins or silently substituting a new scientific null. Later NOVA
+degree-preserving ablation nulls operate on the matched domain.
+
+Classification:246 byte-exact cached task labels reused;6747 unresolved of6993,
+no conflicting reused labels. Saved844 initial request payloads (batch8) using
+the existing classifier schema,33-class taxonomy and instructions. No API call.
+Actual cached response lengths plus surrogate tokenizer for expected cost;
+conservative live-admission bounds plus one replacement/phase for upper bound.
+Expected$1.2473324; conservative$9.53159175. Preserve uncertainty, out-of-taxonomy
+flags and disagreements. Automated named33 categories do not establish their
+numeric correspondence to original human task IDs. A separate proposed$10 cap
+must be authorized before implementing/launching paid transport.
+
+TDD RED -> GREEN evidence:
+- nova_matched: missing-module RED(.57s) ->4passed(1.55s).
+- nova_classification: missing-module RED(.53s) ->2passed(1.51s).
+- nova_training: missing-module RED(1.52s) ->2passed(3.84s), exact native synthetic
+  updates and bitwise uninterrupted-vs-resumed optimizer/RNG continuation.
+- nova_ablations: missing-module RED(.24s) ->4passed(2.13s), nested thinning,
+  global/category degree constraints, prevalence and cross-category controls.
+- nova_setup: missing-module RED(.66s) ->3passed(2.37s); added missing smoke-gate
+  function RED(2.25s) ->combined setup/training6passed(3.54s). Failed/stale
+  preflights and changed smoke checkpoint hashes cannot authorize training.
+- Combined source-bound preflight:33passed in4.59s, returncode0. Includes existing
+  native training parity, evaluation-comparison, capacity and rare-feature tests.
+
+Reproduction commands:
+```
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage prepare
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage classification-forecast
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage report
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage preflight
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage status
+```
+
+Manually verified `--stage stage1 --condition human --seed0` (actual CLI uses
+`--seed 0`) exits before model construction with incomplete NOVA classification
+gate. Status:0/20ISC,0/40ISC-CI. No historical scientific artifacts overwritten.
+New artifacts/reports: `nova_matched_20261208_v1`, preparation/RESULTS.md,
+classification_feasibility/forecast.json, ablation_plan.json. Original ISC
+triplet/control adapters, primary model evaluation/uncertainty/figures, paid
+classification adapter, ablation training and final synthesis remain pending;
+do not report the entire PRD as completed. No auto-publish or extra experiments.
+
+## 2026-12-08: NOVA $10 Classification Collector, Execution Blocked
+
+After the explicit question about a separate$10 additional NOVA classification
+cap, the user replied: "yes go ahead and run with the $10 cap". Prepared a new
+classification-only scoped run, nova_matched277_classification_20261208_v1;
+844initial batches, uncertain/out-of-taxonomy features alone adjudicated, at
+most2attempts per phase. Reuse original schema/validation/combine_labels and
+existing Caller/ScopedJournal/durable local ledger runtime. Cached receipts
+replay without new dispatch. Uncertain charges stay reserved. Invalid primary
+batches remain missing; failed adjudications preserve initial uncertainty.
+No generation, applicability judging, model training, or shared cap increase.
+
+Read-only ledger audit: existing shared cap$99.17361725;
+accounted$88.951150125 (including all uncertain reservations);
+remaining$10.222467125.480487prior jobs,131abandoned_reserved,
+480356complete; no sent/unknown/overrun and no shared HALT. Forecast$9.53159175
+fits remaining balance. This run imposes its own transactional$10 limit,
+without resetting/replacing the ledger or releasing any prior liability.
+
+TDD: test_nova_collection.py REDmissingmodule(.10s), then initial collector plus
+legacy budget/replay suite13passed(1.56s). Added scoped$10 preservation and
+two-attempt validation tests. Full source-bound preflight38passed(4.47s).
+Prepared local classification authorization/config/unit/source snapshots;
+verified every initial payload exactly equals its frozen costed counterpart.
+No credential material copied into output files.
+
+Two escalated launches of the same command were rejected before process
+creation. First rejection attributed authorization to older V6; a read-only
+scope audit and second request cited the immediate NOVA-specific question and
+user reply. Second rejection still required explicitly NOVA-named trusted user
+approval. Did NOT bypass the rejection or run the command another way.
+No paid collector process was launched, no new ledger jobs/reservations/charges,
+and no NOVA labels were generated. Await explicit user confirmation naming the
+new paid NOVA classification run before another execution attempt.
+
+Prepared launch command (NOT successfully executed):
+```
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.nova_collection --live --background
+```
+
+## 2026-12-08: NOVA Paid Classification Successfully Launched
+
+User explicitly confirmed the NOVA-named authorization request: "yes i confirm".
+Escalated execution approved; same prepared collector command launched PID85415.
+No workaround to the earlier rejection. Existing$99.17361725 shared cap and all
+prior jobs/liabilities preserved; independent run cap$10 remains enforced.
+Read-only live ledger monitoring verified16 completed API calls and8 sent,
+total scoped accounted$0.0244685 including in-flight reservations. These are API
+calls, not16 completed initial batches (some calls are conditional adjudication).
+This is an initial-launch snapshot, not final completion or settled expenditure.
+No new code/config changes, feature elicitation/applicability calls or training.
+
+Persistent launch record and append-only log:
+`artifacts/nova_matched_20261208_v1/classification/launch.json` and `run.log`.
+Live scoped reservations/receipts stay in the existing durable local ledger and
+the separate NOVA runtime directory. Completed unit results persist in SQLite;
+regular exports/status are written every20 completed units and on safe exit.
+Do not launch another collector while the recorded process is active.
+
+## 2026-12-08: Completed NOVA Handoff Bug Fix, No Paid Rerun
+
+User requested fixing the downstream failure after collection finished. Root
+cause: historical V5/V6 canonical-task CSVs export matrix IDs under `index`, while
+the new loader unconditionally accessed `feature_id`. This was not missing
+classification data and not a model/scientific failure. Normalize that known
+header in memory only for V5/V6/V6-Random; retain exact matrix-column coverage,
+uniqueness, integer task IDs0..32, and all provenance/uncertainty columns.
+Do not use canonical_original_feature_id as the matrix feature ID.
+
+TDD RED: new complete-handoff fixture reproduced the exact AttributeError,
+1failed/2passed in4.78s. GREEN after fix:3passed in4.47s. Test verifies original
+label/matrix CSV bytes stay unchanged, cached uncertainty is preserved, and a
+wrong legacy ID is rejected. Added offline recovery/status regression tests:
+REDmissingnova_handoff(.13s), then5combined tests passed4.53s. Source-bound
+preflight rerun after code changes:41passed in6.04s, returncode0.
+
+Real-data require_labels now passes all5 sources: NOVA6993, human2460,
+V5 10239,V6 11252,V6-Random11252. Frozen inputs verified. Introduced offline
+`--stage finalize-labels` to inspect saved unit results and settled ledger rows
+read-only, without importing a paid transport or constructing a journal. Wrote
+a separate versioned recovery report/status/manifest rather than replacing the
+old840/844 status or failure log. Public CLI status now reports labels_pending0
+and label_handoff_ready=true instead of obsolete pre-collection estimates.
+
+Final collection:844/844 batches complete,6993 labels,0missing/failed batches,
+3466uncertain,226out_of_inventory.1694settled API requests, total$1.339062,
+zero outstanding reservations, within authorized$10. No paid requests made
+during recovery, no labels/matrices altered, no primary training launched.
+Uncertain assignments remain explicitly automated and uncertain, not verified
+human ground truth. Stage1/Stage2 model counts remain0/20 and0/40.
+
+Reproduction:
+```
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage preflight
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage finalize-labels
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage status
+```
+Recovered results:
+`reports/nova_matched_20261208_v1/classification_handoff_recovery_v2/RESULTS.md`.
+
+## 2026-12-08: Primary Matched NOVA Training Started
+
+User requested continuing with next steps and training. Added nova_pipeline.py
+and CLI train/background/profile-stage1/profile-stage2 commands; reuse existing
+fresh-subprocess job runner and lock/resume infrastructure, no paid transport.
+Plan:5sources x4pairedseeds=20ISC40fits; each transfers only to its own source,
+2prevalencevariants x4seeds=40ISC-CI400fits. No cross-source combinations.
+
+Order: largest-output ISC runtime profile; all5seed0ISC fits; largest-output
+ISC-CI runtime profile; all10seed0ISC-CI fits; original scorer parity via smoke;
+only then remaining15ISC and30ISC-CI fits. Gate tests execution/parity, not
+favorable human agreement. Final marker requires60 complete model manifests
+and verifies their checkpoint hashes. It explicitly leaves evaluation pending.
+No ablation sweep, exposure extension, new labels or feature judging.
+
+TDD REDmissingnova_pipeline(.13s); GREEN2planning/order tests(2.20s).
+Combined source-bound preflight43passed6.37s. Expanded training_sources.json
+before any primary fit to freeze native ISC models/data/utils/analysis and
+adapter/resume/embedding helpers alongside all matrices and labels. Architecture,
+optimizer, targets, seeds and epoch schedules unchanged. Prior recovery report
+remains a historical pre-training-code snapshot, not rewritten to mask evolution.
+
+Profile largest Stage1 head V6:277objects,11252semanticfeatures,
+4.05693s/epoch with diagnostics (one measured native epoch, weights discarded),
+peakRSS1028489216bytes. Worst-head linear serial20fit projection3245.55s;
+source-specific convergence/startup/I/O/concurrency can differ. No Stage2 timing
+estimate until matched semantic snapshots exist. Source-bound protocol frozen.
+
+Background coordinator successfully launched PID3430,2concurrent fit processes.
+Observed real progress: humanseed0epoch8,trueBCE.00447870;V5seed0epoch2,
+trueBCE.00287938. These are initial training updates, not completed models or
+human-behavior results. Native checkpoint milestones5/10/20/30/40; downstream
+resume checkpoints every25epochs. First all-source scorer gate still pending.
+
+Launch/status:
+```
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage background --workers 2
+.venv/bin/python ISC-CI_LLM_validation/run_nova_matched.py --stage status
+```
+Artifact root nova_matched_20261208_v1: training_launch.json,training.log,
+logs/,profiles/,stage1/,stage2/. Do not launch duplicate coordinators. Matched
+human behavioral/representation evaluation and original control/triplet adapters
+remain separate pending work; training completion must not be called full PRD
+completion. No further paid calls or ledger changes this turn.
+
+## 2026-12-08: User Superseded All-Source Retraining, NOVA-Only Started
+
+User explicitly instructed: "let's just train the Nova ones" and reuse existing
+non-NOVA models. This supersedes the PRD's20ISC/40ISC-CI matched-domain sweep.
+Explained and retained the training-domain limitation: NOVA277/228 versus the
+reused historical350/293 models. Common human evaluation items remain frozen;
+they do not remove this confound. No request to change scientific training
+settings, object identities, labels, prevalence thresholds or architectures.
+
+Inspected exact PID/PPID/process-group/command identities before stopping
+coordinator3430 and its same-group children4961(V6-Randomseed0) and6819(NOVAseed0)
+with SIGTERM. Native saved checkpoints/curves/manifests and completed Human/V5/V6
+outputs remain intact. NOVA had not yet produced a saved milestone. No unrelated
+processes stopped. Added primary_scope_superseded.json and blocked old automatic
+all-source train/background launch. No scientific artifacts removed or replaced.
+
+Implemented separate NOVA-only execution module/entry point using the unchanged
+native fit_semantic, capped-support fit, checkpoint loaders and original scorer.
+New artifact/report roots nova_only_20261208_v2.4ISC40 and8ISC-CI400 fits, paired
+seeds0..3; filtered>=4objects and unfiltered>=1; same-source only. Seed0NOVA
+encoder+two context models and scorer checks gate seeds1..3 independently of
+human performance. New gate explicitly verifies1semantic/2context models, never
+claims old all-source5/10 gate passed. Completed models reused; valid NOVA native
+milestones may copy/resume after source integrity verification. No paid calls.
+
+TDD: missingnova_only_training RED(.11s); GREEN2scope/gate tests(3.16s).
+Full offline source-bound preflight45passed6.14s. All original training/label
+source hashes verified, new execution protocol separately frozen. Background
+NOVA-only coordinator successfully launched PID7675,2-worker maximum. Observed
+actual NOVAseed0epoch2,trueBCE.01279021, with no errors in worker log. This is
+early training progress, not completed behavioral evaluation. No non-NOVA jobs
+exist in the replacement queue. Old multi-condition coordinator is stopped.
+
+Reproduction/status:
+```
+.venv/bin/python ISC-CI_LLM_validation/run_nova_only.py --stage status
+.venv/bin/python ISC-CI_LLM_validation/run_nova_only.py --stage background --workers 2
+```
+Do not rerun background while current coordinator is active. New logs/weights
+stay in artifacts/nova_only_20261208_v2. Historical comparisons and cognitive
+evaluation remain pending, not automatically claimed complete with training.
+
+## 2026-12-08: NOVA-Only Human Comparisons and Figures Completed
+
+User requested the comparisons/figures after all4ISC40/8ISC-CI400 NOVA fits
+completed. Reused existing34historical condition/variant predictions and trained
+models, not the cancelled277-domain Human/V5/V6/Random fits. New analyses use
+exactly the previously frozen228-object human trial subset, unchanged original
+queries/scoring, simulation seed, five-fold CV measurement mapping and2000-draw
+crossed cluster-item/seed bootstrap.13paired primary contrasts. All36behavioral
+conditions have4seeds (144condition-seed predictions);12primary condition/variants
+receive common named support/query representation probes. Original human
+reliability estimated only where original participant data exists. No new
+behavioral benchmark, thresholds, paid calls or training.
+
+TDD: nova_comparisons REDmissingmodule(.68s), initial3tests GREEN3.19s.
+Added protocol replay regression REDmissingfreeze_protocol3.20s ->4GREEN2.88s.
+Original protocol JSON replay rejected tuple/list representation, not scientific
+settings. Preserved initial V1 scoring outputs; V2 canonicalizes protocol JSON
+and reuses individual prediction caches only after existing exact signature and
+output-hash validation. Does not overwrite V1 or change experimental design.
+nova_stage1_comparisons REDmissingmodule(.13s) ->1GREEN3.85s. Figure/statistic
+helpers REDmissingmodule(.74s), then float-precision assertion corrected with
+pytest.approx (no scientific code change);7combined comparison tests GREEN3.18s.
+Final full source-bound offline preflight52passed5.97s, returncode0.
+
+Results saved in artifacts/reports/nova_only_comparisons_20261208_v2. All8NOVA
+checkpoints passed original item-scorer parity1e-5 on frozen874induction and
+4006qualitative queries. Item/trial native predictions persisted before summary.
+Historical/new item IDs, human values and paper-selection flags explicitly
+validated identical. No full-domain replication claim: NOVA277/228 training,
+historical350/293; context retains14/41items (paper-selected13), nonmonotonicity
+52/80,thematic41/58,asymmetry34/50. Tools/weapons coverage especially limited.
+
+Point estimates, mean across4seeds (similarity/induction unweighted dataset
+means, NOT pooled correlations; full dataset intervals saved separately):
+NOVAfiltered:similarity.494,induction.423,asymmetrypaper.565,contextpaper.962,
+thematicpreference.921,nonmonotonicitypreference.447.
+NOVAunfiltered:.493,.395,.630,.923,.902,.341 respectively.
+Humanfiltered:.580,.463,.761,1.000,.671,.510.
+V6filtered:.515,.516,.533,.981,.177,.486.
+Released:.592,.530,.804,.827,.890,.774.
+Do not treat all paper statistics as accuracies or assume higher preference
+necessarily means better human prediction.
+
+Important thematic qualification: filtered NOVA directional agreement.896
+versus V6 .165 and released.890, but constant argument2 agrees with.97561 of
+the retained human item majorities. Nonmonotonicity constant argument2=.96154.
+Filtered NOVA thematic continuous Pearson point estimate-.246,
+95%crossedbootstrap[-.461,.042];Spearman-.199[-.458,.124]. Released mean Pearson
+.312. Negative NOVA point estimate is not a significant demonstrated
+anticorrelation; the interval includes0. High directional accuracy cannot be
+called recovery of item-level judgment structure. All metrics/figures retained.
+
+Original ISC triplets evaluated without new mappings: all three original mapped
+objects required in277domain for each documented mapping variant.133-135/234
+items retained depending on variant; historical predictions restricted to same
+items before comparison. NOVAagreement.697-.698,Human.660-.665,
+releasedISC.647-.652,V6.669. CIs overlap and are broad: no equivalence/superiority
+claim. All4variants plotted, no favorable mapping selected. No original ISC
+control-learning Experiment2/3 retraining was performed here.
+
+Representation evaluation:1252 identical named contexts (228singletons plus
+1024pairs),512context-RDM contexts and128dependent-RDM contexts. Padding and
+query indices remapped by identity per model, not assumed to match index228.
+Within-model6cross-seed pairs provide descriptive representational ceilings.
+Never aligned/averaged hidden coordinates; comparisons use RDMs and scalar
+logits. Separately saved raw/semantic direct similarity predictions, NOVA
+checkpoints5/10/20/30/40 geometry, native learning curves, held-out query
+membership precision/recall by prevalence (singleton recall undefined).
+Consolidated table uses common228 raw/semantic geometry; standalone ISC
+trajectory/triplet analysis retains277domain.4/5-source geometry-behavior
+associations descriptive only, with/without human self-reference leverage.
+
+Produced11 PNG/PDF figures plus summary_table.csv, all36condition uncertainty
+tables, paired directional agreement, participant reliability, original ISC
+triplet coverage/predictions and full RESULTS.md. Visually inspected overview
+and thematic-scatter figures; no label overlap/clipping. Model/source manifests
+and unchanged NOVA checkpoint hashes verified after evaluation. No GitHub push
+requested this turn. No V7 collection, exposure extension or ablation training.
+
+Reproduction:
+```
+.venv/bin/python ISC-CI_LLM_validation/run_nova_comparisons.py --stage behavior
+.venv/bin/python ISC-CI_LLM_validation/run_nova_comparisons.py --stage statistics --workers 4
+.venv/bin/python ISC-CI_LLM_validation/run_nova_comparisons.py --stage geometry
+env PYTHONPATH=ISC-CI_LLM_validation:. .venv/bin/python -m semantic_retraining.nova_stage1_comparisons
+.venv/bin/python ISC-CI_LLM_validation/run_nova_comparisons.py --stage figures
+```
+
+## 2026-12-08: NOVA Publication Authorized
+
+After completed comparisons/figures, user explicitly requested "please push these
+results". Authorizes GitHub publication of this NOVA work: code/config/tests,
+documentation, completed predictions and reports, labels/matrices, four NOVA
+encoders and eight NOVA context models. Does not authorize further paid calls,
+new training, ablations or any cancelled non-NOVA sweep.
+
+Confirmed main with empty initial staging area and HEAD equal origin/main after
+fetch. Curated archive excludes credentials/.env, live accounting/SQLite,
+provider receipts, public downloaded weights, cancelled non-NOVA weights and
+redundant context epoch25..375 snapshots. Includes all requested native semantic
+milestones and final context epoch400 optimizer/RNG states. Original scientific
+artifacts remain untouched locally. Final reports committed directly for access.
+
+Publication selector TDD REDmissingmodule(.13s) ->3GREEN4.54s. Full offline
+preflight55passed7.01s. Completed comparison source/file manifests and12NOVA
+checkpoint manifests validated before bundling. Archive builder verifies every
+actual tar member's bytes/hash, rejects symlinks, unexpected members and likely
+credential strings. LFS patterns added for the archive and compressed reports.
+Instructions and member inventory in inputs/nova_20261208_README.md and
+nova_20261208_publication_manifest.json. Record remote commit/push outcome only
+after GitHub confirms success.

@@ -1,0 +1,6 @@
+condition,objects,original_features,nonempty_features,excluded_zero_positive_features,positive_cells
+human,277,2541,2460,81,29947
+v5,277,12715,10239,2476,14634
+v6,277,12715,11252,1463,55128
+v6_random,277,12715,11252,1463,55128
+nova,277,8202,6993,1209,202267

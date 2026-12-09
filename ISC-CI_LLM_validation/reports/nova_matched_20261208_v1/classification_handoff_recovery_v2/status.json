@@ -1,0 +1,33 @@
+{
+  "all_label_files_and_matrices_unchanged": true,
+  "batches_completed": 844,
+  "batches_expected": 844,
+  "budget": {
+    "accounted_usd": 1.339062,
+    "reserved_usd": 0,
+    "run_cap_usd": 10,
+    "settled_usd": 1.339062,
+    "states": {
+      "complete": 1694
+    }
+  },
+  "complete": true,
+  "expected_features": 6993,
+  "failed_batches": 0,
+  "features_labeled": 6993,
+  "label_handoff_ready": true,
+  "labels_pending": 0,
+  "no_new_api_calls": true,
+  "no_training": true,
+  "out_of_inventory_features": 226,
+  "per_condition_labels": {
+    "human": 2460,
+    "nova": 6993,
+    "v5": 10239,
+    "v6": 11252,
+    "v6_random": 11252
+  },
+  "recovery": "Read historical index header as feature_id in memory only; strict matrix-ID coverage checks preserved",
+  "supersedes_stale_status": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/nova_matched_20261208_v1/classification/status.json",
+  "uncertain_features": 3466
+}

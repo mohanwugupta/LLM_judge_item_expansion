@@ -1,0 +1,10 @@
+{
+  "context_training_objects": 293,
+  "cv_measurement_mapping_refit_on_retained_items": true,
+  "historical_not_matched_domain_training": true,
+  "new_context_objects": 228,
+  "new_semantic_objects": 277,
+  "only_evaluation_items_matched": true,
+  "semantic_training_objects": 350,
+  "underlying_model_predictions_unchanged": true
+}

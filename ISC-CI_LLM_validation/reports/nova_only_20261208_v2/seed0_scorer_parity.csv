@@ -1,0 +1,5 @@
+task,queries,max_absolute_error,tolerance,passed,reference,minimum
+induction,874,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,4
+phenomena,4006,9.5367431640625e-07,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,4
+induction,874,0.0,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,1
+phenomena,4006,1.0728836059570312e-06,1e-05,True,unedited upstream models.CICOModel and analysis.calc_argument_strength,1

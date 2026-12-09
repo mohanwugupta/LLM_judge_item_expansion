@@ -1,0 +1,26 @@
+task,dataset,original_items,retained,excluded,excluded_fraction,reason
+induction,Bhatia - Exp 1,132,100,32,0.24242424242424243,At least one original stimulus is not in the verified common228-object projection
+induction,Bhatia - Exp 3,124,72,52,0.41935483870967744,At least one original stimulus is not in the verified common228-object projection
+induction,Han - Exp 2,759,664,95,0.1251646903820817,At least one original stimulus is not in the verified common228-object projection
+induction,Osherson - Exp 4,10,6,4,0.4,At least one original stimulus is not in the verified common228-object projection
+induction,Rips,42,32,10,0.23809523809523808,At least one original stimulus is not in the verified common228-object projection
+phenomena,Conclusion Typicality,1000,518,482,0.482,At least one original stimulus is not in the verified common228-object projection
+phenomena,Monotonicity,1000,564,436,0.436,At least one original stimulus is not in the verified common228-object projection
+phenomena,Non-Monotonicity (Cross-Category),1000,542,458,0.458,At least one original stimulus is not in the verified common228-object projection
+phenomena,Non-Monotonicity (In-Category),1000,579,421,0.421,At least one original stimulus is not in the verified common228-object projection
+phenomena,Premise Diversity,1000,533,467,0.467,At least one original stimulus is not in the verified common228-object projection
+phenomena,Premise-Conclusion Similarity,1000,618,382,0.382,At least one original stimulus is not in the verified common228-object projection
+phenomena,Thematic Match,1000,652,348,0.348,At least one original stimulus is not in the verified common228-object projection
+thematic,thematic,58,41,17,0.29310344827586204,At least one original stimulus is not in the verified common228-object projection
+nonmonotonicity,nonmonotonicity,80,52,28,0.35,At least one original stimulus is not in the verified common228-object projection
+similarity,Birds,435,378,57,0.1310344827586207,At least one original stimulus is not in the verified common228-object projection
+similarity,Clothing,406,253,153,0.3768472906403941,At least one original stimulus is not in the verified common228-object projection
+similarity,Fish,253,171,82,0.3241106719367589,At least one original stimulus is not in the verified common228-object projection
+similarity,Insects,325,210,115,0.35384615384615387,At least one original stimulus is not in the verified common228-object projection
+similarity,Mammals,435,351,84,0.19310344827586207,At least one original stimulus is not in the verified common228-object projection
+similarity,Reptiles,190,120,70,0.3684210526315789,At least one original stimulus is not in the verified common228-object projection
+similarity,Tools,351,105,246,0.7008547008547008,At least one original stimulus is not in the verified common228-object projection
+similarity,Vehicles,351,276,75,0.21367521367521367,At least one original stimulus is not in the verified common228-object projection
+similarity,Weapons,171,45,126,0.7368421052631579,At least one original stimulus is not in the verified common228-object projection
+asymmetry,asymmetry,50,34,16,0.32,At least one original stimulus is not in the verified common228-object projection
+context,context,41,14,27,0.6585365853658537,At least one original stimulus is not in the verified common228-object projection

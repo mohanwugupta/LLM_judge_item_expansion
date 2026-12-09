@@ -1,0 +1,5 @@
+variant,mapping_label,original_items,retained,excluded
+0,prybar=crowbar; sweat shirt=sweater,234,135,99
+1,prybar=crowbar; sweat shirt=sweater2,234,133,101
+2,prybar=crowbar2; sweat shirt=sweater,234,135,99
+3,prybar=crowbar2; sweat shirt=sweater2,234,133,101

@@ -1,0 +1,13 @@
+{
+  "automatic_extension_authorized": false,
+  "equivalent_epochs": 8157.538461538462,
+  "human_filtered_context_features": 325,
+  "interpretation": "Fixed epochs are not equal per-feature exposure; do not launch full equivalent-duration training automatically",
+  "nova_context_features": 6628,
+  "primary_epochs": 400,
+  "proposed_checkpoints": [
+    400,
+    800,
+    1600
+  ]
+}

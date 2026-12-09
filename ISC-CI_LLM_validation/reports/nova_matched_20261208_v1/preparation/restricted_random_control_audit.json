@@ -1,0 +1,10 @@
+{
+  "column_count_l1_difference": 3122,
+  "column_margins_equal": false,
+  "columns_with_changed_counts": 2626,
+  "features_in_union": 11297,
+  "interpretation": "Inherited full350-domain margin-matched completion null, then restricted to the same277 objects; do not claim exact feature-margin matching on this restricted domain.",
+  "maximum_column_count_difference": 6,
+  "objects": 277,
+  "row_margins_equal": true
+}

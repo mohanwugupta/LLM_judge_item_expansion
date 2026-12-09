@@ -1,0 +1,9 @@
+{
+  "batch_size": 8,
+  "conditional_adjudication": true,
+  "no_budget_authorization": true,
+  "no_manual_review_required": true,
+  "original_numeric_correspondence": false,
+  "preserve_uncertainty": true,
+  "source": "Existing stage1_collection.classify_one and luna_automated.combine_labels/adjudicate_one"
+}
