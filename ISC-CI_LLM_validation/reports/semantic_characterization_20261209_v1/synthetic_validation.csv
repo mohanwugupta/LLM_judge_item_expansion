@@ -1,0 +1,4 @@
+environment,connected_bits,conditional_mi_bits,triple_positive,pairwise_margin_error,pairwise_converged
+independent,0.0,0.0,0.125,0.0,True
+parity,1.0,1.0,0.0,0.0,True
+pairwise_Ising,1.346775308230948e-16,0.03476729566218517,0.5899024061563859,2.9142799284898047e-11,True

@@ -1,0 +1,196 @@
+environment,cluster,feature_id,description,prevalence,semantic_equivalence_not_implied,original_description_unavailable
+human_isc,29,H0112,H0112,23,True,True
+human_isc,29,H0123,H0123,23,True,True
+human_isc,29,H0129,H0129,21,True,True
+human_isc,29,H0354,H0354,20,True,True
+human_isc,29,H0559,H0559,23,True,True
+human_isc,29,H0563,H0563,9,True,True
+human_isc,29,H1064,H1064,23,True,True
+human_isc,29,H1619,H1619,24,True,True
+human_isc,58,H0605,H0605,24,True,True
+human_isc,58,H0700,H0700,16,True,True
+human_isc,58,H0933,H0933,14,True,True
+human_isc,58,H1079,H1079,21,True,True
+human_isc,58,H1751,H1751,22,True,True
+human_isc,58,H1976,H1976,15,True,True
+human_isc,58,H2279,H2279,24,True,True
+human_isc,58,H2329,H2329,24,True,True
+human_isc,46,H0433,H0433,19,True,True
+human_isc,46,H1069,H1069,33,True,True
+human_isc,46,H1283,H1283,21,True,True
+human_isc,46,H1689,H1689,21,True,True
+human_isc,46,H1702,H1702,21,True,True
+human_isc,46,H1703,H1703,21,True,True
+human_isc,46,H2113,H2113,16,True,True
+human_isc,46,H2369,H2369,16,True,True
+human_isc,9,H0326,H0326,18,True,True
+human_isc,9,H0632,H0632,19,True,True
+human_isc,9,H0633,H0633,15,True,True
+human_isc,9,H1012,H1012,27,True,True
+human_isc,9,H1013,H1013,27,True,True
+human_isc,9,H1014,H1014,26,True,True
+human_isc,9,H1018,H1018,22,True,True
+human_isc,9,H1030,H1030,14,True,True
+human_isc,37,H0966,H0966,28,True,True
+human_isc,37,H0968,H0968,28,True,True
+human_isc,37,H1160,H1160,28,True,True
+human_isc,37,H2001,H2001,17,True,True
+human_isc,37,H2004,H2004,28,True,True
+human_isc,37,H2005,H2005,19,True,True
+human_isc,37,H2010,H2010,15,True,True
+human_isc,37,H2174,H2174,15,True,True
+v5,39,B_5c5e5a31e0d4,Lays its eggs in other birds’ nests,1,True,False
+v5,39,B_a151b3159ffd,spring,1,True,False
+v5,39,B_d960289a516e,Makes a distinctive cuckoo call,1,True,False
+v5,5,B_78b39f2653fb,Often made of metal,28,True,False
+v5,5,B_8940aa0e2533,Made of metal,23,True,False
+v5,5,B_a9ff273da19e,Usually made of metal,21,True,False
+v5,136,B_39a32ad9c485,hunts,2,True,False
+v5,136,B_8213cc18abe1,often pictured in jungles,1,True,False
+v5,136,B_e936382f3cc5,Eats meat,3,True,False
+v5,84,B_068f014b3403,It can fill a large room,1,True,False
+v5,84,B_592869694a0d,Can be very large,3,True,False
+v5,84,B_bb21bfa250ef,can sound solemn,1,True,False
+v5,95,B_065387bb6824,Often packed in tins,1,True,False
+v5,95,B_617de54a3b09,Small fish,3,True,False
+v5,95,B_ac1833c4d6c8,silvery,2,True,False
+v6,7,B_1a3e3046e888,used in theater,15,True,False
+v6,7,B_3cb9705e1496,Can be made of cotton,23,True,False
+v6,7,B_55f0af75b43f,used in theater or performances,16,True,False
+v6,7,B_67509a2b5af8,It needs washing,21,True,False
+v6,7,B_762a0268ebc2,can be ironed,16,True,False
+v6,7,B_99e4dbc2f9a7,It comes in many styles,19,True,False
+v6,7,B_b79f24324415,can be expensive,32,True,False
+v6,7,B_dab4b7dd9e52,colorful,29,True,False
+v6,36,B_06a19676826b,It is played sitting down,19,True,False
+v6,36,B_1338662c941e,It can play melodies,17,True,False
+v6,36,B_2679a5fc8de5,It needs tuning,16,True,False
+v6,36,B_2f767577b814,It’s used in music,19,True,False
+v6,36,B_57b2e43b53df,Can play melodies,17,True,False
+v6,36,B_5a1d8c66b944,used in classical music,18,True,False
+v6,36,B_6b4688047c8e,It makes high-pitched notes,17,True,False
+v6,36,B_6ffc92fbb1d8,It can sound high-pitched,20,True,False
+v6,6,B_0dfae3df5a27,Worn in winter,16,True,False
+v6,6,B_11e5528465d9,made of light fabric,13,True,False
+v6,6,B_27bf8b3b8017,Has sleeves,8,True,False
+v6,6,B_50c6caa1ecb7,may have sleeves,8,True,False
+v6,6,B_902c7a3eb201,can have stripes,20,True,False
+v6,6,B_944ef7737915,People wear them as part of a uniform.,14,True,False
+v6,6,B_9be0dabd7cce,can be worn with jeans,18,True,False
+v6,6,B_a89d3d7229a0,can be fancy,16,True,False
+v6,19,B_22419061d131,uses fuel,16,True,False
+v6,19,B_48dd0ae057e1,Used for transportation,24,True,False
+v6,19,B_71e0f9863fbd,Often used by the military,7,True,False
+v6,19,B_8f82ae69826b,carries things,21,True,False
+v6,19,B_be7c19d87511,has a seat,18,True,False
+v6,19,B_cd17fd18555a,Carries passengers,16,True,False
+v6,19,B_d1745f6589e9,can be fun,16,True,False
+v6,19,B_d4be9703a96d,It has seats,16,True,False
+v6,109,B_1a884015a6f7,It has a beak,27,True,False
+v6,109,B_39f178efada3,keen eyesight,22,True,False
+v6,109,B_790e3a86bdb2,perches in trees,21,True,False
+v6,109,B_97b17419f33a,Roosts at night,16,True,False
+v6,109,B_c1ea070b9193,Sharp eyesight,22,True,False
+v6,109,B_d88d7236043e,it nests in trees,10,True,False
+random_v6,19,B_0dfae3df5a27,Worn in winter,16,True,False
+random_v6,19,B_11e5528465d9,made of light fabric,13,True,False
+random_v6,19,B_3cb9705e1496,Can be made of cotton,23,True,False
+random_v6,19,B_67509a2b5af8,It needs washing,21,True,False
+random_v6,19,B_762a0268ebc2,can be ironed,16,True,False
+random_v6,19,B_902c7a3eb201,can have stripes,20,True,False
+random_v6,19,B_944ef7737915,People wear them as part of a uniform.,14,True,False
+random_v6,19,B_99e4dbc2f9a7,It comes in many styles,19,True,False
+random_v6,29,B_06a19676826b,It is played sitting down,19,True,False
+random_v6,29,B_075ace299f0a,"It has a long, narrow shape.",12,True,False
+random_v6,29,B_1338662c941e,It can play melodies,17,True,False
+random_v6,29,B_2679a5fc8de5,It needs tuning,16,True,False
+random_v6,29,B_2f767577b814,It’s used in music,19,True,False
+random_v6,29,B_57b2e43b53df,Can play melodies,17,True,False
+random_v6,29,B_5a1d8c66b944,used in classical music,18,True,False
+random_v6,29,B_5c3bbea4a991,It can sound beautiful,14,True,False
+random_v6,150,B_22419061d131,uses fuel,16,True,False
+random_v6,150,B_48dd0ae057e1,Used for transportation,24,True,False
+random_v6,150,B_8f82ae69826b,carries things,21,True,False
+random_v6,150,B_be7c19d87511,has a seat,18,True,False
+random_v6,150,B_d1745f6589e9,can be fun,16,True,False
+random_v6,150,B_d4be9703a96d,It has seats,16,True,False
+random_v6,150,B_f1a4fcb65934,Used to carry things,20,True,False
+random_v6,114,B_1d8b28b0f9db,It has four legs,19,True,False
+random_v6,114,B_3b79aa2d3005,seen at the zoo,18,True,False
+random_v6,114,B_7ada84cd1a8b,can be seen at the zoo,21,True,False
+random_v6,114,B_96715538de64,Furry,22,True,False
+random_v6,114,B_b824737c56f3,seen in zoos,21,True,False
+random_v6,114,B_ca728cb029cc,Can be trained,24,True,False
+random_v6,93,B_1a884015a6f7,It has a beak,27,True,False
+random_v6,93,B_39f178efada3,keen eyesight,22,True,False
+random_v6,93,B_790e3a86bdb2,perches in trees,21,True,False
+random_v6,93,B_97b17419f33a,Roosts at night,16,True,False
+random_v6,93,B_c1ea070b9193,Sharp eyesight,22,True,False
+nova277,76,N2989aee82b3b8d0ea40d3e229bd345e31e0e24498186e2e900afc797eb61e710,is a type of food,21,True,False
+nova277,76,N85864b69b41acb26d4eb6e0b453bc01a83bd6186cc8c35997642ddf2513a43c9,can be served frozen,15,True,False
+nova277,76,N917e05b6ae94d2f934e5bd66daa9dda37b8699979b00b767566b0bb470e83413,sometimes eaten with mustard ,21,True,False
+nova277,76,N9547caa7f92e42b314875ba1794ff0f40c41a374397574709df2be864da29f41,boil it ,20,True,False
+nova277,107,N06d11421037646e63b53934a1db8d224ca91f9bafe2961fd0abc1a8e56d17e14,go through stages of development,73,True,False
+nova277,107,N1f2e185505f95c73d52f9e0bb196d8e83ff08d4649e088f2c13565d28ffa23b1,has a tail of varying length,104,True,False
+nova277,107,Na54556a05d9e9496402d49ad5f4b550a2c4f54fa2c3f14d3387ed8f791379f0b,you can watch it in woods,74,True,False
+nova277,107,Nb6cf1c9a0963cd740d83934ae85999aa00c4722cce3ac72ef9a25c25235bcb70,cares for young,65,True,False
+nova277,127,N13b43c44026c648dd12854acde80a01b54d8b8393286f8cd9bc36d16ad45eb8a,was proposed as USA's national bird,22,True,False
+nova277,127,Nac07d9c2749133068c8dfcba37b350ca8393dedad7302bf9d30a245798d6f001,sounds like a distinctive bird,25,True,False
+nova277,127,Nf2ba6e033d5ebe66671bdc78ebdee3faa35a1113c0347c980dc649634b09b574,migrates north in the spring,15,True,False
+nova277,195,N4f552ccb31c74ef658c9f92898b430ea37236bb47d5b29e1e052ea86824e553b,are a type of clothing,24,True,False
+nova277,195,N69dfe7baa85c808021bf2540b8076818da38a22178dcdc7b28d2f4ef8fff0281,can have a wide variety of patterns on the fabric,25,True,False
+nova277,195,N7811c3799b1f0a87b1252562a3e1c4d9405e2d5ddfdad935a41c5f85463f83ee,you can sew it into garments,19,True,False
+nova277,148,N52384ddd0a3e54f6bbc4dc5d18ab4ad3acc2f0c7fc0f9dc4e0199fc8bfce6772,NORTH SOUTH EAST WEST,1,True,False
+nova277,148,N58a6d6801ae771e632351013ffe8e53628287bf5310e469c8c48573669011ef0,math,1,True,False
+nova277,148,Nca28102c7362690ae8d794275b4bac5efd867108193ccf7cb0a347016be5db02,a primitive buidling,1,True,False
+nova787,76,N2989aee82b3b8d0ea40d3e229bd345e31e0e24498186e2e900afc797eb61e710,is a type of food,21,True,False
+nova787,76,N85864b69b41acb26d4eb6e0b453bc01a83bd6186cc8c35997642ddf2513a43c9,can be served frozen,15,True,False
+nova787,76,N917e05b6ae94d2f934e5bd66daa9dda37b8699979b00b767566b0bb470e83413,sometimes eaten with mustard ,21,True,False
+nova787,76,N9547caa7f92e42b314875ba1794ff0f40c41a374397574709df2be864da29f41,boil it ,20,True,False
+nova787,107,N06d11421037646e63b53934a1db8d224ca91f9bafe2961fd0abc1a8e56d17e14,go through stages of development,73,True,False
+nova787,107,N1f2e185505f95c73d52f9e0bb196d8e83ff08d4649e088f2c13565d28ffa23b1,has a tail of varying length,104,True,False
+nova787,107,Na54556a05d9e9496402d49ad5f4b550a2c4f54fa2c3f14d3387ed8f791379f0b,you can watch it in woods,74,True,False
+nova787,107,Nb6cf1c9a0963cd740d83934ae85999aa00c4722cce3ac72ef9a25c25235bcb70,cares for young,65,True,False
+nova787,127,N13b43c44026c648dd12854acde80a01b54d8b8393286f8cd9bc36d16ad45eb8a,was proposed as USA's national bird,22,True,False
+nova787,127,Nac07d9c2749133068c8dfcba37b350ca8393dedad7302bf9d30a245798d6f001,sounds like a distinctive bird,25,True,False
+nova787,127,Nf2ba6e033d5ebe66671bdc78ebdee3faa35a1113c0347c980dc649634b09b574,migrates north in the spring,15,True,False
+nova787,195,N4f552ccb31c74ef658c9f92898b430ea37236bb47d5b29e1e052ea86824e553b,are a type of clothing,24,True,False
+nova787,195,N69dfe7baa85c808021bf2540b8076818da38a22178dcdc7b28d2f4ef8fff0281,can have a wide variety of patterns on the fabric,25,True,False
+nova787,195,N7811c3799b1f0a87b1252562a3e1c4d9405e2d5ddfdad935a41c5f85463f83ee,you can sew it into garments,19,True,False
+nova787,148,N52384ddd0a3e54f6bbc4dc5d18ab4ad3acc2f0c7fc0f9dc4e0199fc8bfce6772,NORTH SOUTH EAST WEST,1,True,False
+nova787,148,N58a6d6801ae771e632351013ffe8e53628287bf5310e469c8c48573669011ef0,math,1,True,False
+nova787,148,Nca28102c7362690ae8d794275b4bac5efd867108193ccf7cb0a347016be5db02,a primitive buidling,1,True,False
+human_context,116,does not lay eggs,does not lay eggs,28,True,True
+human_context,116,has a tail,has a tail,34,True,True
+human_context,116,has a tongue,has a tongue,43,True,True
+human_context,116,has four paws,has four paws,38,True,True
+human_context,116,has teeth,has teeth,40,True,True
+human_context,116,has two ears,has two ears,27,True,True
+human_context,116,lives on the ground,lives on the ground,39,True,True
+human_context,116,mammal,mammal,30,True,True
+human_context,97,can be seen on television,can be seen on television,3,True,True
+human_context,97,contains bullets,contains bullets,3,True,True
+human_context,97,gives a recoil,gives a recoil,2,True,True
+human_context,97,has a barrel,has a barrel,3,True,True
+human_context,97,has a trigger,has a trigger,3,True,True
+human_context,97,is a gun,is a gun,3,True,True
+human_context,97,used to make war,used to make war,3,True,True
+human_context,37,can swim,can swim,22,True,True
+human_context,37,doesn't live on land,doesn't live on land,18,True,True
+human_context,37,has gills,has gills,16,True,True
+human_context,37,is a salt-water fish,is a salt-water fish,13,True,True
+human_context,37,is slippery,is slippery,21,True,True
+human_context,37,is smooth,is smooth,24,True,True
+human_context,37,lives in water,lives in water,22,True,True
+human_context,42,has a head,has a head,105,True,True
+human_context,42,has two eyes,has two eyes,90,True,True
+human_context,42,is an animal,is an animal,111,True,True
+human_context,42,is not poisonous,is not poisonous,99,True,True
+human_context,42,lays eggs,lays eggs,79,True,True
+human_context,42,lives in nature,lives in nature,93,True,True
+human_context,5,exists in different colors and different forms,exists in different colors and different forms,31,True,True
+human_context,5,is a garment,is a garment,23,True,True
+human_context,5,is made of fabric,is made of fabric,21,True,True
+human_context,5,is not waterproof,is not waterproof,21,True,True
+human_context,5,sold in clothes shops,sold in clothes shops,20,True,True
+human_context,5,worn by people,worn by people,16,True,True

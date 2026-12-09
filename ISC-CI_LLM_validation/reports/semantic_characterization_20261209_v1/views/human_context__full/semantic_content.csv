@@ -1,0 +1,8 @@
+group,features,feature_fraction,memberships,uncertain_features,applicability_provenance
+behavioral,8,0.02077922077922078,75,0,human_applicability_rating_gt3_original_eligible4
+functional,4,0.01038961038961039,38,2,human_applicability_rating_gt3_original_eligible4
+physical,23,0.05974025974025974,737,5,human_applicability_rating_gt3_original_eligible4
+relational,7,0.01818181818181818,173,3,human_applicability_rating_gt3_original_eligible4
+situational,10,0.025974025974025976,313,4,human_applicability_rating_gt3_original_eligible4
+taxonomic,4,0.01038961038961039,73,0,human_applicability_rating_gt3_original_eligible4
+unknown,341,0.8857142857142857,6984,0,human_applicability_rating_gt3_original_eligible4

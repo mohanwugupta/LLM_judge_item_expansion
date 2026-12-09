@@ -1,0 +1,7 @@
+comparison,task,datasets,positive_intervals,negative_intervals,note
+Expanded minus matched NOVA encoder,induction,5,0,0,"Exploratory existing intervals, not multiplicity-adjusted confirmatory tests; nonsignificance is not equivalence"
+Expanded minus matched NOVA encoder,similarity,9,0,0,"Exploratory existing intervals, not multiplicity-adjusted confirmatory tests; nonsignificance is not equivalence"
+Unified minus original human contexts,induction,5,0,0,"Exploratory existing intervals, not multiplicity-adjusted confirmatory tests; nonsignificance is not equivalence"
+Unified minus original human contexts,similarity,9,0,3,"Exploratory existing intervals, not multiplicity-adjusted confirmatory tests; nonsignificance is not equivalence"
+V6 minus randomized,induction,5,3,0,"Exploratory existing intervals, not multiplicity-adjusted confirmatory tests; nonsignificance is not equivalence"
+V6 minus randomized,similarity,9,7,0,"Exploratory existing intervals, not multiplicity-adjusted confirmatory tests; nonsignificance is not equivalence"

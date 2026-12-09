@@ -1,0 +1,12 @@
+metric,mean,sampling_ci_low,sampling_ci_high,uncertainty_unit
+covariance,0.0008114365261835186,0.0005648956384539132,0.0010454357574731308,"Stratified sampled pairs conditional on fixed matrix, NOT environments"
+correlation,0.00944090398651549,0.007508496444426332,0.011584882335100423,"Stratified sampled pairs conditional on fixed matrix, NOT environments"
+category_covariance,0.0005591066094486292,0.0004679668436209845,0.0006360176172328845,"Stratified sampled pairs conditional on fixed matrix, NOT environments"
+min4_compatible_contexts,514.28466796875,507.0043090820312,520.4057006835938,"Sampled supports under descriptive protocol, NOT environments"
+min4_log2_compatible_contexts,8.804291954698751,8.783017640479157,8.823410607468867,"Sampled supports under descriptive protocol, NOT environments"
+min4_query_entropy_bits,0.8568566619473796,0.8551589936579285,0.8585540895938257,"Sampled supports under descriptive protocol, NOT environments"
+min4_disagreement_fraction,1.0,1.0,1.0,"Sampled supports under descriptive protocol, NOT environments"
+min1_compatible_contexts,562.599609375,544.06904296875,580.223828125,"Sampled supports under descriptive protocol, NOT environments"
+min1_log2_compatible_contexts,8.915547469649184,8.86762077209146,8.964911098684032,"Sampled supports under descriptive protocol, NOT environments"
+min1_query_entropy_bits,0.84745119294624,0.8431479943584695,0.8512734139041942,"Sampled supports under descriptive protocol, NOT environments"
+min1_disagreement_fraction,1.0,1.0,1.0,"Sampled supports under descriptive protocol, NOT environments"

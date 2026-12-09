@@ -1,0 +1,14 @@
+id,environment,domain,human_norm_rdm_spearman,pairs,target,p_value_not_reported
+human_isc__common228,human_isc,common228,1.0,25878,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+human_isc__matched277,human_isc,matched277,1.0,38226,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+v5__common228,v5,common228,0.43571563709963557,25878,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+v5__matched277,v5,matched277,0.3838533531454792,38226,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+v6__common228,v6,common228,0.673309141734111,25878,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+v6__matched277,v6,matched277,0.6089896874704307,38226,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+random_v6__common228,random_v6,common228,0.6754645679730544,25878,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+random_v6__matched277,random_v6,matched277,0.6191634606197955,38226,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+nova277__common228,nova277,common228,0.7160818906216624,25878,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+nova277__matched277,nova277,matched277,0.5767865607995761,38226,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+nova787__common228,nova787,common228,0.7160818906216624,25878,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+nova787__matched277,nova787,matched277,0.5767865607995761,38226,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent
+human_context__common228,human_context,common228,0.797865625872794,25878,"Human semantic NORM geometry, NOT human pairwise judgments",Object-pair entries are dependent

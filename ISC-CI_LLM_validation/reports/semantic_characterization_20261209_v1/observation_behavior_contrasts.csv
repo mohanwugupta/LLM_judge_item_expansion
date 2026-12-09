@@ -1,0 +1,43 @@
+condition_a,condition_b,task,dataset,metric,difference_a_minus_b,ci_low,ci_high,paired_seeds,paired_items,finite_bootstrap_draws,comparison
+v6277_restricted228_min4,random277_restricted228_min4,induction,Bhatia - Exp 1,paper_statistic,0.2376737368470458,0.1049437781602417,0.3788793613061422,4,100,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,induction,Bhatia - Exp 3,paper_statistic,0.2795321469656451,0.0549810274273204,0.4961081139246547,4,72,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,induction,Han - Exp 2,paper_statistic,0.2005344168423916,0.1438191607446051,0.2623017990283991,4,664,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,induction,Osherson - Exp 4,paper_statistic,0.2172429527724534,-0.3214332563937011,0.9704819703051588,4,6,1921,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,induction,Rips,paper_statistic,0.2062243034979939,-0.2347728331046379,0.5507086989970627,4,32,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Birds,paper_statistic,0.3299177127711288,0.2405269875695607,0.424827931154971,4,378,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Clothing,paper_statistic,0.1524237878797799,0.0831969572105504,0.2205434442517827,4,253,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Fish,paper_statistic,0.239696489074667,0.0959140276635021,0.3754930686136378,4,171,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Insects,paper_statistic,0.2443922502789794,0.1358583631517209,0.3613153979144352,4,210,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Mammals,paper_statistic,0.1964714890070922,0.115947748931859,0.2808070920237991,4,351,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Reptiles,paper_statistic,0.2501191398834054,0.0911151117396005,0.4051109773426756,4,120,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Tools,paper_statistic,0.0601002082262201,-0.1000299050888124,0.2257580389747927,4,105,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Vehicles,paper_statistic,0.1870808743085026,0.1050416517275192,0.2667663158878999,4,276,2000,V6 minus randomized
+v6277_restricted228_min4,random277_restricted228_min4,similarity,Weapons,paper_statistic,0.1983390018860105,-0.0061035796292239,0.4393305730774718,4,45,2000,V6 minus randomized
+human350_restricted293_min4,historical_human_min4,induction,Bhatia - Exp 1,paper_statistic,0.0390674762555998,-0.0649252646119094,0.1574988853078671,4,100,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,induction,Bhatia - Exp 3,paper_statistic,-0.0582930418966751,-0.2083944968020977,0.0795481064560323,4,72,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,induction,Han - Exp 2,paper_statistic,-0.0363676172522837,-0.0765359832725041,0.004639205898123,4,664,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,induction,Osherson - Exp 4,paper_statistic,-0.099893322831621,-0.3647986208687711,0.1600058067172629,4,6,1921,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,induction,Rips,paper_statistic,0.0760049688944575,-0.0945238695878108,0.2808396795273831,4,32,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Birds,paper_statistic,-0.065293723855996,-0.1203424739138744,-0.0149530594502558,4,378,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Clothing,paper_statistic,-0.0127494506339916,-0.0723170540014292,0.0468211450157155,4,253,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Fish,paper_statistic,-0.0648733481626509,-0.1278590105576575,-0.0130371135140748,4,171,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Insects,paper_statistic,-0.0110703920412181,-0.0918867861398442,0.065721526508919,4,210,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Mammals,paper_statistic,-0.0016658876851787,-0.0526821614570687,0.0590141129420048,4,351,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Reptiles,paper_statistic,-0.2584644593254709,-0.3521861695735998,-0.1671943279961801,4,120,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Tools,paper_statistic,0.0132332237760797,-0.0570555690925212,0.0966655144917192,4,105,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Vehicles,paper_statistic,0.0090562102576302,-0.0314944617576907,0.0509900905630038,4,276,2000,Unified minus original human contexts
+human350_restricted293_min4,historical_human_min4,similarity,Weapons,paper_statistic,-0.0706820760562904,-0.179214622757084,0.0781629746051972,4,45,2000,Unified minus original human contexts
+nova277_restricted228_min4,nova787_restricted228_min4,induction,Bhatia - Exp 1,paper_statistic,0.0298541787206839,-0.0973196442443055,0.1391929428135432,4,100,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,induction,Bhatia - Exp 3,paper_statistic,0.0318181596209048,-0.1131443004750957,0.150892384915169,4,72,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,induction,Han - Exp 2,paper_statistic,0.0132876950420482,-0.0204333199826304,0.047471945945313,4,664,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,induction,Osherson - Exp 4,paper_statistic,-0.3455427850890065,-0.6596220568175999,1.1459980186242098,4,6,1921,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,induction,Rips,paper_statistic,-0.0459405768014746,-0.2355590749529991,0.1233315977218242,4,32,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Birds,paper_statistic,-0.0288515999654394,-0.0731259510984486,0.0165984364451842,4,378,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Clothing,paper_statistic,-0.0472556546023878,-0.1153487181236173,0.0210076111824685,4,253,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Fish,paper_statistic,0.0070276968444039,-0.0903016901128698,0.1005906455988672,4,171,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Insects,paper_statistic,0.0174688637534815,-0.0375450284121143,0.0717488236502765,4,210,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Mammals,paper_statistic,0.0270729705518081,-0.0154489783302595,0.0732093215573133,4,351,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Reptiles,paper_statistic,0.0060880906279675,-0.0834006749540615,0.0898804798729269,4,120,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Tools,paper_statistic,-0.0640001412102151,-0.1333097781800691,0.0073929740817546,4,105,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Vehicles,paper_statistic,0.0289405419095019,-0.0380411169934605,0.0951366281777586,4,276,2000,Expanded minus matched NOVA encoder
+nova277_restricted228_min4,nova787_restricted228_min4,similarity,Weapons,paper_statistic,-0.003106283496931,-0.0951502642899728,0.0746288263199342,4,45,2000,Expanded minus matched NOVA encoder

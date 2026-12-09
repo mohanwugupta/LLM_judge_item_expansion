@@ -1,0 +1,4 @@
+metric,mean,sampling_ci_low,sampling_ci_high,uncertainty_unit
+covariance,0.00010844181529855614,-3.261186737515443e-05,0.00027954897465792264,"Stratified sampled pairs conditional on fixed matrix, NOT environments"
+correlation,0.004251632663858036,0.0015536637623345547,0.007429023924333134,"Stratified sampled pairs conditional on fixed matrix, NOT environments"
+category_covariance,3.439025028787647e-05,1.2086529985948481e-05,6.061939729539641e-05,"Stratified sampled pairs conditional on fixed matrix, NOT environments"

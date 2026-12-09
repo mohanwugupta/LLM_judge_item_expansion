@@ -1,0 +1,9 @@
+component,measurement_scope
+X: feature knowledge,"Margins, covariance,
+coherence, content"
+P: experience,"Inventory and exposure
+competing explanations"
+L / C / R: mechanism,"Frozen existing learners,
+inference and scoring"
+B: behavior,"Existing human tasks;
+not a training objective"

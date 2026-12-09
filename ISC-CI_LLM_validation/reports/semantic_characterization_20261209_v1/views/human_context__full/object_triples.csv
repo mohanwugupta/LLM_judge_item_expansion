@@ -1,0 +1,257 @@
+object_a,object_b,object_c,shared_features,fraction_features
+monkey,squirrel,cockroach,6,0.015584415584415584
+monkey,dog,salamander,9,0.023376623376623377
+monkey,hippopotamus,mosquito,6,0.015584415584415584
+monkey,boa,scales,0,0.0
+monkey,mug,bagpipe,0,0.0
+bison,monitor lizard,blouse,0,0.0
+bison,clamp,paint brush,0,0.0
+dromedary,cat,caiman,10,0.025974025974025976
+dromedary,bumblebee,sled,0,0.0
+squirrel,llama,tongs,0,0.0
+squirrel,snake,slingshot,0,0.0
+hedgehog,turkey,boat,1,0.0025974025974025974
+giraffe,rooster,butterfly,7,0.01818181818181818
+giraffe,sole,top,0,0.0
+giraffe,percolator,bathing suit,0,0.0
+hamster,llama,clamp,0,0.0
+hamster,duck,tie,1,0.0025974025974025974
+hamster,leech,plate,1,0.0025974025974025974
+hamster,trailer,shovel,1,0.0025974025974025974
+deer,flee,crocodile,6,0.015584415584415584
+deer,bazooka,screwdriver,0,0.0
+dog,heron,submarine,0,0.0
+dog,kettle,pistol,1,0.0025974025974025974
+polar bear,sheep,plane,0,0.0
+polar bear,cart,whip,0,0.0
+kangaroo,chicken,colander,0,0.0
+kangaroo,tortoise,grinding disc,0,0.0
+cat,rhinoceros,blackbird,6,0.015584415584415584
+cat,sparrow,tongs,1,0.0025974025974025974
+cat,penguin,submarine,0,0.0
+cat,pike,bumblebee,4,0.01038961038961039
+cow,turtle,trombone,0,0.0
+rabbit,harpsichord,triangle,1,0.0025974025974025974
+llama,blackbird,stove,0,0.0
+llama,pullover,shovel,0,0.0
+lion,fox,seagull,9,0.023376623376623377
+lion,squid,whale,7,0.01818181818181818
+lion,orca,plate,0,0.0
+lion,wood louse,pullover,0,0.0
+mouse,crow,grenade,0,0.0
+rhinoceros,flatfish,chameleon,8,0.02077922077922078
+rhinoceros,moth,chameleon,8,0.02077922077922078
+rhinoceros,lizard,motorbike,0,0.0
+rhinoceros,turtle,airplane,0,0.0
+hippopotamus,robin,zeppelin,0,0.0
+hippopotamus,goldfish,turtle,6,0.015584415584415584
+hippopotamus,pike,clarinet,0,0.0
+hippopotamus,tie,cart,0,0.0
+hippopotamus,harmonica,subway train,0,0.0
+hippopotamus,jeep,tank,1,0.0025974025974025974
+elephant,dove,bee,6,0.015584415584415584
+elephant,trout,bagpipe,0,0.0
+elephant,boa,skateboard,0,0.0
+elephant,hammer,shovel,0,0.0
+horse,orca,bee,4,0.01038961038961039
+horse,centipede,fly,8,0.02077922077922078
+horse,butterfly,knuckle dusters,0,0.0
+horse,stove,airplane,3,0.007792207792207792
+sheep,ostrich,drum set,1,0.0025974025974025974
+pig,flee,pan flute,1,0.0025974025974025974
+pig,mixer,oven,1,0.0025974025974025974
+pig,grater,cymbals,1,0.0025974025974025974
+pig,van,grenade,1,0.0025974025974025974
+bat,sole,wheelbarrow,0,0.0
+fox,stork,flatfish,9,0.023376623376623377
+fox,tie,pistol,0,0.0
+wolf,heron,bathing suit,0,0.0
+wolf,cricket,harp,0,0.0
+wolf,mittens,tank,0,0.0
+zebra,sparrow,knife,0,0.0
+zebra,heron,mosquito,8,0.02077922077922078
+zebra,alligator,van,2,0.005194805194805195
+eagle,blindworm,submarine,0,0.0
+dove,robin,carriage,0,0.0
+dove,bee,tambourine,0,0.0
+dove,apron,tracksuit,0,0.0
+dove,recorder,paint brush,0,0.0
+duck,peacock,wrench,1,0.0025974025974025974
+magpie,heron,sole,11,0.02857142857142857
+magpie,owl,t-shirt,1,0.0025974025974025974
+magpie,dress,anvil,1,0.0025974025974025974
+magpie,carriage,adjustable spanner,1,0.0025974025974025974
+pheasant,centipede,nutcracker,1,0.0025974025974025974
+vulture,pelican,ray,9,0.023376623376623377
+vulture,shark,towel,0,0.0
+rooster,earwig,sieve,1,0.0025974025974025974
+turkey,canary,carp,6,0.015584415584415584
+turkey,pike,taxi,0,0.0
+turkey,grasshopper,pyjamas,1,0.0025974025974025974
+turkey,bowl,sword,1,0.0025974025974025974
+turkey,harpsichord,taxi,2,0.005194805194805195
+turkey,harmonica,nail,1,0.0025974025974025974
+canary,sardine,scales,0,0.0
+chicken,falcon,shoes,1,0.0025974025974025974
+chicken,stickleback,hat,0,0.0
+chicken,centipede,axe,1,0.0025974025974025974
+chicken,butterfly,boa,6,0.015584415584415584
+chicken,flee,motorbike,1,0.0025974025974025974
+chicken,banjo,rope,1,0.0025974025974025974
+chicken,dagger,chisel,0,0.0
+cuckoo,swallow,percolator,2,0.005194805194805195
+cuckoo,centipede,top,1,0.0025974025974025974
+cuckoo,bow,saw,1,0.0025974025974025974
+crow,triangle,helicopter,2,0.005194805194805195
+chickadee,dinosaur,rocket,0,0.0
+seagull,sparrow,pickaxe,1,0.0025974025974025974
+blackbird,mittens,submarine,0,0.0
+blackbird,saxophone,train,2,0.005194805194805195
+sparrow,iguana,organ,0,0.0
+sparrow,suit,level,1,0.0025974025974025974
+stork,sardine,fruit fly,6,0.015584415584415584
+stork,cobra,tie,0,0.0
+stork,turtle,dungarees,0,0.0
+parrot,peacock,bathing suit,1,0.0025974025974025974
+parrot,ostrich,pot,0,0.0
+parrot,piranha,belt,0,0.0
+parrot,airplane,rifle,2,0.005194805194805195
+parakeet,ant,apron,1,0.0025974025974025974
+peacock,top,pullover,1,0.0025974025974025974
+pelican,bottle,mittens,0,0.0
+penguin,ray,flee,7,0.01818181818181818
+heron,earwig,shoes,1,0.0025974025974025974
+heron,python,wire brush,0,0.0
+heron,pan flute,grenade,1,0.0025974025974025974
+heron,drill,paint brush,1,0.0025974025974025974
+robin,oven,synthesizer,1,0.0025974025974025974
+woodpecker,grasshopper,hat,1,0.0025974025974025974
+woodpecker,trailer,level,1,0.0025974025974025974
+ostrich,maybug,colander,0,0.0
+ostrich,earwig,boa,8,0.02077922077922078
+ostrich,spider,skateboard,0,0.0
+ostrich,belt,nail,0,0.0
+owl,pan,shoes,1,0.0025974025974025974
+falcon,dinosaur,paint brush,0,0.0
+falcon,bowl,violin,1,0.0025974025974025974
+swan,bumblebee,pan,1,0.0025974025974025974
+swallow,ladybug,file,1,0.0025974025974025974
+anchovy,toad,percolator,0,0.0
+anchovy,skirt,wheelbarrow,0,0.0
+goldfish,grater,bow,1,0.0025974025974025974
+goldfish,knife,plough,1,0.0025974025974025974
+shark,bumblebee,wood louse,7,0.01818181818181818
+shark,lizard,plane,0,0.0
+shark,dungarees,machine gun,0,0.0
+herring,toaster,submarine,0,0.0
+herring,oven,trailer,1,0.0025974025974025974
+squid,centipede,filling knife,0,0.0
+squid,apron,axe,0,0.0
+cod,bra,paint brush,2,0.005194805194805195
+cod,go-cart,hammer,1,0.0025974025974025974
+carp,turtle,dagger,0,0.0
+orca,plaice,shorts,0,0.0
+orca,frog,scarf,0,0.0
+eel,stickleback,axe,0,0.0
+plaice,wasp,organ,1,0.0025974025974025974
+plaice,zeppelin,dagger,0,0.0
+flatfish,alligator,pistol,0,0.0
+sperm whale,dragonfly,blouse,0,0.0
+sperm whale,subway train,spear,0,0.0
+ray,monitor lizard,pot,0,0.0
+ray,oven,harmonica,0,0.0
+sardine,cockroach,socks,3,0.007792207792207792
+sardine,caterpillar,boa,6,0.015584415584415584
+pike,frog,glass,0,0.0
+pike,pyjamas,tongs,1,0.0025974025974025974
+sole,grater,bow,1,0.0025974025974025974
+whale,bra,harpsichord,0,0.0
+leech,axe,wheelbarrow,1,0.0025974025974025974
+fruit fly,beetle,snake,5,0.012987012987012988
+fruit fly,chameleon,snake,5,0.012987012987012988
+fruit fly,frog,pyjamas,1,0.0025974025974025974
+bumblebee,piano,rocket,1,0.0025974025974025974
+bumblebee,slingshot,grinding disc,1,0.0025974025974025974
+cricket,turtle,subway train,0,0.0
+cricket,axe,oilcan,2,0.005194805194805195
+ladybug,maybug,helicopter,2,0.005194805194805195
+louse,sieve,tram,1,0.0025974025974025974
+louse,bagpipe,car,1,0.0025974025974025974
+maybug,bowl,teaspoon,3,0.007792207792207792
+maybug,saxophone,double barrelled shotgun,0,0.0
+ant,spoon,grenade,1,0.0025974025974025974
+moth,suit,adjustable spanner,1,0.0025974025974025974
+moth,subway train,taxi,1,0.0025974025974025974
+wood louse,fly,rifle,2,0.005194805194805195
+wood louse,toaster,(hot air) balloon,1,0.0025974025974025974
+wood louse,sieve,chisel,1,0.0025974025974025974
+wood louse,panties,canon,0,0.0
+caterpillar,bagpipe,shovel,2,0.005194805194805195
+grasshopper,toaster,file,1,0.0025974025974025974
+grasshopper,shorts,shovel,1,0.0025974025974025974
+grasshopper,go-cart,drill,1,0.0025974025974025974
+butterfly,place mat,adjustable spanner,2,0.005194805194805195
+butterfly,cart,club,1,0.0025974025974025974
+flee,viper,pistol,1,0.0025974025974025974
+flee,gecko,lawn mower,0,0.0
+flee,harpsichord,adjustable spanner,1,0.0025974025974025974
+wasp,wok,helicopter,1,0.0025974025974025974
+worm,shirt,rocket,0,0.0
+viper,coat,dress,1,0.0025974025974025974
+alligator,frog,suit,0,0.0
+boa,pyjamas,knuckle dusters,0,0.0
+boa,scarf,filling knife,0,0.0
+gecko,cello,vacuum cleaner,1,0.0025974025974025974
+lizard,iguana,scooter,0,0.0
+lizard,scales,tongs,1,0.0025974025974025974
+lizard,boots,tram,1,0.0025974025974025974
+blindworm,wok,harmonica,0,0.0
+caiman,apron,tambourine,0,0.0
+python,oven,pullover,0,0.0
+snake,plate,pants,1,0.0025974025974025974
+snake,fridge,adjustable spanner,0,0.0
+monitor lizard,pot,screwdriver,0,0.0
+turtle,bass guitar,car,0,0.0
+plate,knife,wire brush,5,0.012987012987012988
+toaster,banjo,harpsichord,6,0.015584415584415584
+toaster,stick,tongs,3,0.007792207792207792
+glass,jeans,mittens,8,0.02077922077922078
+towel,scissors,drill,12,0.03116883116883117
+towel,scales,wrench,6,0.015584415584415584
+kettle,dress,plane,4,0.01038961038961039
+kettle,airplane,hammer,5,0.012987012987012988
+percolator,blouse,rifle,2,0.005194805194805195
+percolator,socks,bagpipe,3,0.007792207792207792
+percolator,recorder,rifle,3,0.007792207792207792
+place mat,teaspoon,wire brush,7,0.01818181818181818
+oven,pot,sled,8,0.02077922077922078
+pan,jeans,tambourine,6,0.015584415584415584
+scissors,spatula,drill,12,0.03116883116883117
+apron,bathing suit,airplane,5,0.012987012987012988
+spatula,scales,van,5,0.012987012987012988
+spatula,tracksuit,tram,3,0.007792207792207792
+teaspoon,trombone,go-cart,1,0.0025974025974025974
+fork,jeans,file,3,0.007792207792207792
+fork,pan flute,tractor,2,0.005194805194805195
+fork,wrench,wire brush,8,0.02077922077922078
+bra,synthesizer,rope,3,0.007792207792207792
+blouse,dagger,pickaxe,2,0.005194805194805195
+hat,dress,filling knife,5,0.012987012987012988
+hat,panties,club,3,0.007792207792207792
+beanie,pyjamas,knuckle dusters,2,0.005194805194805195
+belt,t-shirt,whip,1,0.0025974025974025974
+pullover,guitar,trailer,3,0.007792207792207792
+bathing suit,bassoon,canon,1,0.0025974025974025974
+bass guitar,bagpipe,(hot air) balloon,3,0.007792207792207792
+bassoon,car,spear,3,0.007792207792207792
+guitar,harmonica,sword,5,0.012987012987012988
+pan flute,trumpet,plane,5,0.012987012987012988
+piano,submarine,wheelbarrow,2,0.005194805194805195
+cart,dagger,crowbar,0,0.0
+rocket,stick,clamp,1,0.0025974025974025974
+sled,tram,lawn mower,5,0.012987012987012988
+tractor,lawn mower,pickaxe,3,0.007792207792207792
+canon,shield,stick,3,0.007792207792207792
+spear,double barrelled shotgun,crowbar,5,0.012987012987012988
+axe,adjustable spanner,lawn mower,9,0.023376623376623377
+pickaxe,wheelbarrow,wire brush,11,0.02857142857142857

@@ -1,0 +1,3 @@
+domain,exact_object_margins,exact_feature_margins,source_v5_positives_preserved,positive_cells,added_cells,lost_positive_cells,fraction_all_positives_moved,fraction_added_positives_moved,source_positive_fraction,symmetric_cell_changes
+common228,True,True,True,46101,33546,11357,0.24635040454653911,0.33855005067668276,0.27233682566538686,22714
+matched277,True,True,True,55128,40494,13115,0.23790088521259614,0.32387514199634515,0.2654549412276883,26230

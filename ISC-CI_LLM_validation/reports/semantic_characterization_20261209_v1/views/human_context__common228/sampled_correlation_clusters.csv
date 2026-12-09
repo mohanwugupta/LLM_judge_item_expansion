@@ -1,0 +1,233 @@
+feature_index,cluster,cluster_size,feature_id
+0,106,5,also lives in the city
+3,93,1,both large and small
+6,44,6,builds nests
+8,3,2,can be bought in sports store
+10,39,3,can be caught
+12,115,3,can be fed
+13,39,3,can be found in a fish shop
+14,17,1,can be held
+15,33,1,can be made of different materials
+16,9,4,can be played on
+18,97,7,can be seen on television
+22,8,2,can break
+23,60,2,can crash
+24,51,3,can eat people
+25,44,6,can fly
+26,19,4,can get rusty
+27,28,2,can go in dishwasher
+28,1,3,can go into the washing-machine
+30,15,2,can sound out of tune
+31,37,7,can swim
+32,73,1,cartoon figure
+33,67,6,causes accidents
+37,65,1,comes in very handy
+38,97,7,contains bullets
+39,58,2,costs a lot of money
+40,8,2,costs money
+42,54,1,cumbersome
+43,22,1,damages delicate surfaces
+44,111,1,dark colour
+45,50,1,destroys
+46,116,8,does not lay eggs
+47,80,1,does not live in Belgium
+50,109,1,does not weigh much
+51,47,4,doesn't herd
+52,52,4,doesn't live in our country
+53,37,7,doesn't live on land
+57,66,1,drives on a highway
+58,67,6,drives on a road
+59,43,1,eats fish
+60,45,1,eats insects
+61,75,1,eats mice
+62,118,1,eats plants
+68,5,6,exists in different colors and different forms
+70,30,2,exists in different kinds
+72,105,1,exists in different materials
+74,35,1,exists in different sizes
+76,27,1,exists in different thicknesses
+77,30,2,exists in different types
+81,71,2,found in a tool box
+82,49,3,frightens people
+83,97,7,gives a recoil
+84,79,2,has 2 wheels
+85,63,1,has 4 wheels
+86,97,7,has a barrel
+87,82,3,has a big mouth
+88,44,6,has a bill
+89,67,6,has a brake
+91,67,6,has a dead corner
+92,68,2,has a driver
+94,98,1,has a grip
+95,91,3,has a handle
+96,42,6,has a head
+103,89,1,has a neck
+106,82,3,has a rough skin
+112,116,8,has a tail
+113,116,8,has a tongue
+114,97,7,has a trigger
+115,91,3,has a wooden handle
+116,104,3,has an on/off switch
+123,69,5,has doors
+125,44,6,has feathers
+126,107,1,has feelers
+128,116,8,has four paws
+130,37,7,has gills
+131,55,3,has large theeth
+133,69,5,has lights
+136,51,3,has many teeth
+137,31,2,has no engine
+138,47,4,has no paws
+140,40,2,has scales
+141,60,2,has seats
+142,51,3,has sharp claws
+145,106,5,has six paws
+146,67,6,has smell of gasoline
+148,116,8,has teeth
+152,84,1,has two (trousers)legs
+153,116,8,has two ears
+154,42,6,has two eyes
+158,69,5,has windows
+159,44,6,has wings
+163,19,4,implement/tool
+165,44,6,is a bird
+168,40,2,is a freshwater fish
+169,5,6,is a garment
+170,97,7,is a gun
+171,23,2,is a handtool
+172,102,2,is a home appliance
+173,68,2,is a kind of public transport
+174,104,3,is a machine
+176,74,1,is a pet
+178,13,1,is a popular instrument
+180,37,7,is a salt-water fish
+181,88,2,is a string instrument
+182,23,2,is a tool
+183,12,1,is a wind instrument
+184,42,6,is an animal
+186,106,5,is an insect
+187,18,1,is an object
+189,119,1,is beautiful
+190,56,2,is big
+198,21,2,is dangerous for the fingers
+199,87,3,is easy to play
+200,38,2,is edible
+201,95,1,is elongated
+204,70,2,is firm
+205,39,3,is fished for
+207,79,2,is for 1 person
+208,85,1,is for all ages
+209,69,5,is for multiple persons
+210,36,1,is found in Belgium
+211,114,1,is found in the garden
+212,71,2,is functional
+213,82,3,is green-brown
+215,48,1,is grisly
+218,56,2,is heavy
+219,6,2,is invented by man
+221,112,1,is killed by man
+223,29,1,is lifeless
+224,106,5,is light
+225,57,1,is long
+226,32,1,is made in a factory
+229,5,6,is made of fabric
+231,94,1,is made of wood or metal
+233,16,5,is melodious
+235,113,3,is not dangerous
+236,34,1,is not edible
+237,101,1,is not for children
+238,42,6,is not poisonous
+239,106,5,is not verry big
+240,49,3,is not very popular among man
+241,5,6,is not waterproof
+242,64,1,is painted
+243,9,4,is played during concerts
+244,15,2,is played while sitting
+245,61,2,is polluting
+246,61,2,is powerful
+247,28,2,is round
+248,38,2,is served in a restaurant
+249,21,2,is sharp
+250,76,1,is short haired
+252,78,2,is slimy
+253,37,7,is slippery
+255,113,3,is small
+256,37,7,is smooth
+258,55,3,is spectacular
+260,70,2,is strong
+262,49,3,is terrifying
+263,86,1,is thin
+264,87,3,is used in combination with other instruments
+265,1,3,is used to cover yourself
+266,4,2,is used to keep you warm
+267,19,4,is useful
+270,3,2,is worn on the upper part of your body
+271,102,2,it has screws in it
+274,78,2,jumps
+276,103,1,lasts long
+277,42,6,lays eggs
+279,1,3,lies in the cupboard
+280,53,2,lives in Africa
+281,113,3,lives in Europe
+282,52,4,lives in distant countries
+283,42,6,lives in nature
+288,77,1,lives in the primaeval forest
+291,52,4,lives in the zoo
+294,52,4,lives in warm countries
+295,37,7,lives in water
+297,115,3,lives on a farm
+298,117,1,lives on land  
+300,116,8,lives on the ground
+302,20,1,made of metal
+303,90,1,made of wood
+304,92,1,made of wood and metal
+306,7,1,makes not much noise
+307,116,8,mammal
+310,25,1,occurs frequently
+312,16,5,one has to learn how to play
+313,9,4,played by a musician
+314,9,4,played by a single person
+318,16,5,played with two hands
+319,108,1,prey
+320,62,1,produces a lot of sound
+322,16,5,produces music
+323,46,1,produces sound
+324,4,2,protects against the cold
+326,120,1,rodent
+327,83,1,rough
+328,110,1,seen mainly in summer
+329,47,4,sheds its skin
+331,5,6,sold in clothes shops
+333,55,3,strong animal
+334,47,4,swallows its prey in its entirety
+335,41,1,swims in rivers
+336,115,3,the meat is eaten
+338,6,2,there are many kinds of it
+345,24,1,used by men
+346,72,2,used by the handyman
+347,72,2,used by tradesmen
+348,26,1,used daily
+349,100,1,used during war
+351,69,5,used for traveling
+353,91,3,used in construction
+356,14,1,used in jazz music
+357,96,1,used in the Middle Ages
+359,31,2,used in the kitchen
+360,59,1,used in water
+361,97,7,used to make war
+363,19,4,used with your hands
+364,67,6,uses fuel
+366,88,2,vibrates
+367,58,2,weighs much
+368,53,2,wild animal
+369,104,3,works on electricity
+371,2,1,worn by girls
+372,5,6,worn by people
+374,99,2,you can injure someone with it
+375,99,2,you can kill someone with it
+376,11,2,you can learn it in a school of music
+377,11,2,you can play different notes whit it
+378,16,5,you can play songs on it
+380,10,1,you have to place it to your lips
+382,81,1,you have to stand up
+384,87,3,you play rhythms on it

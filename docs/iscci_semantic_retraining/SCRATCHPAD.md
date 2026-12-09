@@ -6448,3 +6448,95 @@ Publication selector TDD REDmissingmodule(.13s)->3GREEN1.83s. Combined regressio
 collection and publication selection. Full checkpoint/scientific source/report/
 figure manifests checked before bundling. No new labels, training or paid calls.
 Record commit and remote push confirmation only after GitHub reports success.
+
+## 2026-12-09: Phase 0 and Experiment 1.1 Semantic Characterization
+
+Scope is ONLY Phase0/1.1 of mega_prd.md, per the attached execution instructions.
+Reviewed the user-added theory DOCX and literature MD, original ISC/CI manuscripts,
+verified primary literature and existing results at6563207. Wrote the scientific
+specification before implementation. No new cognitive training, behavioral model
+evaluations, feature collection, provider calls or later experiments. Small
+cross-validated feature-reconstruction regressions are statistical diagnostics.
+
+New version: artifacts/semantic_characterization_20261209_v1 and corresponding
+reports. Seven named sources,20domain views,16distinct active analyses. Use
+common228 and matched277; full domains separate. Original human context277view
+unavailable rather than imputed. Original human numeric task-name mapping unknown;
+only exact existing automated description labels reused where possible. NOVA787
+detailed category metadata known for277rows only. Preserve uncertainty/provenance.
+
+TDD evidence (all commands used PYTHONPATH=ISC-CI_LLM_validation:.):
+- Metrics REDmissingmodule ->8pass/1fail NaN-in-integer-array issue ->9GREEN.
+  Exact independent/parity/pairwise-Ising controls distinguish connected information
+  from CMI/conjunctions; also category confounding, weighting, duplicates, empties.
+- Data projection/content REDmissingmodule ->3GREEN.
+- Analysis REDmissingmodule ->3GREEN; random calibrated-triple sampling REDmissing
+  selector ->4GREEN. Includes independent/parity held-out reconstruction and
+  finite-sample pairwise-null bias.
+- Synthesis REDmissingmodule ->1pass/1bad expansion fixture ->2GREEN after fixing
+  the fixture (a new unique feature leaves orthogonal cosine at zero).
+- Held-out prevalence baseline + completion/publication gates RED2collection
+  errors ->5GREEN across synthesis/pipeline tests (2.17s).
+- Visual inspection caught an empty comparison figure: saved paired results use
+  paper_statistic, not pearson_r. New reversal/nonempty test RED1failed/3passed
+  ->4GREEN1.92s after fixing ONLY the new report selector. Original behavior.py
+  confirms paper_statistic equals Pearson for similarity/induction.
+- Offline preflight initially34GREEN2.94s; rerun after final selector changes.
+
+Measurements: stratified weighted feature pairs, exact object geometry, sampled
+feature/object triples, maxent connected information + finite-sample calibration,
+spectra, duplicates/correlation clusters, content flags, context compatibility and
+query ambiguity, feature-readout additive/interaction/prevalence baselines.
+Each figure has its own CSV source. Existing paired item/seed intervals retained;
+no network seed treated as an independent semantic environment. No behavioral
+regression across the small set of feature sources and no outcome-based selection.
+
+Pre-publication corrections preserved as audit records: misleading initial
+independent-environment registry key corrected; lexicographic calibrated-triple
+selection replaced by fixed-seed random selection within strata and measurements
+recomputed. Initial view diagnostics retained locally but excluded from primary
+publication; source snapshots, initial hashes and correction records retained.
+Initial empty comparison plot/manifest archived in source_review. No historical
+input, checkpoint, report or scientific configuration was overwritten.
+
+Main conclusions are explanatory candidates, not causal findings. V6/random have
+exact row/column margins but different local pairwise/category-conditioned entries;
+the constrained null moves~24%of all positives and retains all V5 source positives.
+Common228 behavior macro Pearson similarity~.528vs.322, induction~.465vs.237.
+Balanced calibrated triple residuals do not show V6 reliably exceeding random;
+do not claim irreducible higher-order dependence explains that behavioral gap.
+Original/unified human actual contexts385vs1528imply~3.97xnominal exposure/context;
+content, prevalence and competition remain confounded. NOVA expansion adds no raw
+positives among matched objects and leaves restricted raw cosine exactly unchanged.
+Thematic arg2 agreement has a strong constant-response baseline, not demonstrated
+thematic sensitivity. Proposed at most3diagnostic follow-ups; none executed.
+
+Reproduction (each stage is offline):
+```
+export PYTHONPATH=ISC-CI_LLM_validation:.
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export MPLCONFIGDIR=/tmp/iscci-exp11-mpl
+.venv/bin/python -m semantic_retraining.characterization_pipeline --stage preflight
+.venv/bin/python -m semantic_retraining.characterization_pipeline --stage all
+.venv/bin/python -m semantic_retraining.characterization_pipeline --stage publish
+```
+
+Final gate verifies all280previous registered checkpoint hashes, frozen inputs,
+all primary view completions, scientific sources and figures/source tables.
+Publication includes only new analysis code/tests/config, supplied research
+documents, specification/scratchpad, primary reports and a verified artifact
+bundle. No paid calls or new models. Record remote success only after push.
+
+Completion evidence:35offline new/regression tests passed2.45s. Final synthesis
+execution caught and fixed a newly introduced local variable shadowing in the
+prevalence-baseline report paragraph; rerun completed successfully. Final gate
+passed with11figures and280preserved checkpoint files. Visually inspected the
+framework, higher-order validation and corrected paired-comparison figure; no
+empty panels or overlapping labels remain in those inspected figures. No claim
+of a higher-order V6/random advantage or unique causal percentage is made.
+
+All11PNGfiles additionally passed nonblank pixel checks. Publication selected
+401files,0superseded per-view diagnostic copies and0potential credential matches.
+Three CSV trailing-space warnings are original human feature identifiers, not
+formatting damage; retain those exact IDs and narrowly configure the new cluster
+CSV whitespace attribute rather than strip scientifically meaningful identity.

@@ -1,0 +1,8 @@
+group,features,feature_fraction,memberships,uncertain_features,applicability_provenance
+abstract_evaluative,156,0.015235862877234104,209,78,LLM_generated_NLI_consolidated_source_only
+behavioral,1462,0.14278738158023244,2049,397,LLM_generated_NLI_consolidated_source_only
+functional,2302,0.22482664322687762,2941,798,LLM_generated_NLI_consolidated_source_only
+physical,3943,0.38509620080085943,6269,1690,LLM_generated_NLI_consolidated_source_only
+relational,2889,0.2821564605918547,3747,1392,LLM_generated_NLI_consolidated_source_only
+situational,3886,0.37952925090340855,5109,1637,LLM_generated_NLI_consolidated_source_only
+taxonomic,552,0.053911514796366834,819,219,LLM_generated_NLI_consolidated_source_only

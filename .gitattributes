@@ -43,3 +43,7 @@ ISC-CI_LLM_validation/reports/nova_only_comparisons_20261208_v2/**/*.npz filter=
 ISC-CI_LLM_validation/inputs/unified_expanded_20261209_outputs.part*.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/unified_expanded_20261208_v1/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/unified_expanded_20261208_v1/**/*.npz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/inputs/semantic_characterization_20261209_outputs.tar.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/semantic_characterization_20261209_v1/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text
+# Preserve trailing spaces in original human feature identifiers.
+ISC-CI_LLM_validation/reports/semantic_characterization_20261209_v1/**/sampled_correlation_clusters.csv whitespace=-blank-at-eol

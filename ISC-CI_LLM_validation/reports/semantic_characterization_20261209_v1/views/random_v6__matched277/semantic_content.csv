@@ -1,0 +1,8 @@
+group,features,feature_fraction,memberships,uncertain_features,applicability_provenance
+abstract_evaluative,179,0.015908282971916102,1065,97,deliberately_randomized_assignments
+behavioral,1557,0.13837539992890152,7175,436,deliberately_randomized_assignments
+functional,2623,0.2331141130465695,12625,907,deliberately_randomized_assignments
+physical,4311,0.3831318876644152,23594,1869,deliberately_randomized_assignments
+relational,3205,0.28483825097760396,15070,1546,deliberately_randomized_assignments
+situational,4365,0.3879310344827586,21060,1827,deliberately_randomized_assignments
+taxonomic,584,0.05190188410949165,1977,228,deliberately_randomized_assignments

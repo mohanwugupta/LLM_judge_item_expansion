@@ -1,0 +1,19 @@
+environment,field,raw_mean,standardized_mean,target_covered_fraction,target_bins,matched_bins,method
+human_isc,bridge,0.20625889046941678,0.25346067243146914,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+human_isc,category_entropy_bits,0.2423301832413891,0.3637998550993066,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+human_isc,minority_category_fraction,0.08447557214608231,0.12368559848615997,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+human_context,bridge,0.5846153846153846,0.5846153846153846,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+human_context,category_entropy_bits,0.8142699338662194,0.8142699338662194,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+human_context,minority_category_fraction,0.2573570482272456,0.25735704822724564,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+v5,bridge,0.6263736263736264,0.7394873063087773,0.9261538461538461,6,4,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+v5,category_entropy_bits,0.7886866739041142,1.115458103400609,0.9261538461538461,6,4,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+v5,minority_category_fraction,0.25522346101026194,0.33938976302660834,0.9261538461538461,6,4,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+v6,bridge,0.1609898882384247,0.2994178371850885,0.9969230769230769,6,5,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+v6,category_entropy_bits,0.1606756119127123,0.42829568883061647,0.9969230769230769,6,5,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+v6,minority_category_fraction,0.05364601561631275,0.13851493543975404,0.9969230769230769,6,5,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+random_v6,bridge,0.16711016498137307,0.3055595890237355,0.9969230769230769,6,5,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+random_v6,category_entropy_bits,0.17051915293752237,0.4445292994209639,0.9969230769230769,6,5,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+random_v6,minority_category_fraction,0.05896721676548993,0.14741057937768676,0.9969230769230769,6,5,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+nova277,bridge,0.9534072249589491,0.924459969243323,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+nova277,category_entropy_bits,1.8757141929004286,1.631636006848417,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection
+nova277,minority_category_fraction,0.5203561419710173,0.46826331386265013,1.0,6,6,Exploratory log2-prevalence-bin reweighting of descriptors only; no new matrices or context selection

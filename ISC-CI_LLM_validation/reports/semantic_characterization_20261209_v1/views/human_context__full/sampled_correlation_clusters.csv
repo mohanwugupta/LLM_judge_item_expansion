@@ -1,0 +1,173 @@
+feature_index,cluster,cluster_size,feature_id
+3,84,2,both large and small
+4,22,2,bought in a store
+5,67,7,breaths under water
+7,96,1,can be aggressive
+8,41,1,can be bought in sports store
+9,92,3,can be bred
+10,68,1,can be caught
+12,93,1,can be fed
+14,13,1,can be held
+15,26,1,can be made of different materials
+16,44,7,can be played on
+18,18,3,can be seen on television
+19,20,1,can be used several times
+21,33,3,can become dirty
+23,85,1,can crash
+24,64,1,can eat people
+25,72,4,can fly
+26,11,2,can get rusty
+29,79,2,can produce different tones at once
+31,67,7,can swim
+33,48,2,causes accidents
+34,33,3,comes in different brands and models
+35,31,2,comes in different lengths
+36,37,8,comes in different patterns
+39,57,3,costs a lot of money
+40,23,1,costs money
+45,65,1,destroys
+52,61,2,doesn't live in our country
+53,67,7,doesn't live on land
+54,70,1,drinks water
+56,51,4,drives above the ground
+57,51,4,drives on a highway
+66,25,2,exists in different brands
+72,29,1,exists in different materials
+74,27,1,exists in different sizes
+75,82,1,exists in different sizes and kinds
+76,6,1,exists in different thicknesses
+77,33,3,exists in different types
+78,8,1,exists in pairs
+79,45,1,featured in an orchestra
+80,44,7,for sale in a music shop
+82,76,2,frightens people
+83,18,3,gives a recoil
+87,63,2,has a big mouth
+94,19,1,has a grip
+96,59,8,has a head
+97,49,1,has a heavy engine
+98,51,4,has a horn
+101,52,5,has a motor
+105,71,1,has a pointed mouth
+107,5,1,has a sharp point
+108,73,1,has a small bill
+109,50,3,has a speed restriction
+113,60,3,has a tongue
+117,7,1,has been existing for a long time
+121,31,2,has different lengths
+123,52,5,has doors
+124,59,8,has eyes
+125,72,4,has feathers
+128,60,3,has four paws
+129,48,2,has gears
+132,58,2,has legs
+133,52,5,has lights
+136,63,2,has many teeth
+137,28,1,has no engine
+138,77,2,has no paws
+148,60,3,has teeth
+154,59,8,has two eyes
+156,38,1,has two sleeves
+157,53,2,has wheels
+161,94,1,herds
+163,11,2,implement/tool
+165,72,4,is a bird
+167,67,7,is a fish
+169,37,8,is a garment
+171,10,5,is a handtool
+173,55,1,is a kind of public transport
+175,44,7,is a musical instrument
+176,83,1,is a pet
+177,9,2,is a piece of equipment
+178,80,1,is a popular instrument
+181,79,2,is a string instrument
+182,10,5,is a tool
+184,59,8,is an animal
+187,22,2,is an object
+190,56,2,is big
+192,56,2,is bigger than a chicken
+197,3,1,is dangerous for children
+198,1,1,is dangerous for the fingers
+200,67,7,is edible
+204,54,2,is firm
+210,24,1,is found in Belgium
+212,9,2,is functional
+213,62,2,is green-brown
+216,53,2,is hard
+218,57,3,is heavy
+219,34,1,is invented by man
+223,84,2,is lifeless
+224,74,3,is light
+225,78,1,is long
+227,40,2,is made in a light fabric
+229,37,8,is made of fabric
+230,37,8,is made of textile
+232,52,5,is manned
+233,42,1,is melodious
+234,75,1,is nasty
+235,69,1,is not dangerous
+236,25,2,is not edible
+237,17,2,is not for children
+238,59,8,is not poisonous
+240,76,2,is not very popular among man
+241,37,8,is not waterproof
+244,43,1,is played while sitting
+245,52,5,is polluting
+246,15,1,is powerful
+252,90,1,is slimy
+253,67,7,is slippery
+255,74,3,is small
+256,67,7,is smooth
+257,10,5,is sold in a hardware store
+259,86,1,is stainless
+260,54,2,is strong
+263,40,2,is thin
+267,12,2,is useful
+272,37,8,it is absorbent
+276,14,1,lasts long
+277,59,8,lays eggs
+279,32,1,lies in the cupboard
+283,59,8,lives in nature
+284,72,4,lives in nests
+286,66,2,lives in the ocean
+287,59,8,lives in the open air
+288,91,1,lives in the primaeval forest
+289,66,2,lives in the sea
+294,61,2,lives in warm countries
+297,92,3,lives on a farm
+298,58,2,lives on land  
+299,62,2,lives on land and sea
+303,81,1,made of wood
+306,35,1,makes not much noise
+309,17,2,not everyone has it
+310,36,1,occurs frequently
+311,21,1,often used  
+313,44,7,played by a musician
+314,44,7,played by a single person
+319,74,3,prey
+320,87,1,produces a lot of sound
+321,51,4,produces fumes
+322,44,7,produces music
+323,47,1,produces sound
+324,39,1,protects against the cold
+328,95,1,seen mainly in summer
+330,2,1,shines
+331,37,8,sold in clothes shops
+334,77,2,swallows its prey in its entirety
+336,92,3,the meat is eaten
+346,10,5,used by the handyman
+349,18,3,used during war
+361,16,1,used to make war
+362,10,5,used to work with
+363,12,2,used with your hands
+367,57,3,weighs much
+369,30,1,works on electricity
+370,50,3,works on petrol
+372,37,8,worn by people
+374,4,1,you can injure someone with it
+376,46,1,you can learn it in a school of music
+378,44,7,you can play songs on it
+380,89,2,you have to place it to your lips
+381,50,3,you have to sit
+382,88,1,you have to stand up
+383,89,2,you need much breath for this
