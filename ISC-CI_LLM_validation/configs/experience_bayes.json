@@ -1,0 +1,18 @@
+{
+  "version": "experience-bayes-20261209-v1",
+  "reference_commit": "76e2e6f6b92fb9291e8e224cf1e0cb8f5fa9a2b2",
+  "output_directory": "artifacts/experience_bayes_20261209_v1",
+  "report_directory": "reports/experience_bayes_20261209_v1",
+  "seed": 20261209,
+  "episode_probes": 128,
+  "uniform_probes": 128,
+  "triple_samples": 512,
+  "synthetic_mc": 30000,
+  "real_mc": 5000,
+  "bootstrap_draws": 2000,
+  "epsilon": 0.01,
+  "logit_clip": 1e-7,
+  "authorized_experiments": ["1.2", "2.3"],
+  "no_training": true,
+  "no_provider_calls": true
+}

@@ -6540,3 +6540,114 @@ All11PNGfiles additionally passed nonblank pixel checks. Publication selected
 Three CSV trailing-space warnings are original human feature identifiers, not
 formatting damage; retain those exact IDs and narrowly configure the new cluster
 CSV whitespace attribute rather than strip scientifically meaningful identity.
+
+## 2026-12-09: Experiments 1.2 and 2.3 Experience/Bayesian Analysis
+
+Implemented ONLY the newly attached1.2/2.3instructions, building on76e2e6f.
+Reviewed the full PRD,1.1specification/results, original manuscript pp20-26and90-94,
+native dataio/model/loss, rare-capping, capacity/unified training, original scoring
+and static baselines. Wrote the frozen specification BEFORE new implementation.
+No ISC/CI training, new feature judgments, randomized real environments, provider
+calls or later experiments. All human evaluation uses existing common228items.
+
+Version: artifacts/experience_bayes_20261209_v1 and corresponding reports. Registry
+has54distinct ordered context inventories (actual and projected),256existing
+checkpoints across64conditions, and14common-domain source/minimum projections.
+Actual full-domain posteriors never masquerade as projected posteriors. Save
+complete context/query probabilities for each checkpoint,128actual-sampler and
+128uniform-common probes per inventory, exact moments and sampled512triple entries.
+Pair matrices are exact; no cubic object tensor is materialized.
+
+Mathematics: merge requested shots into effective a_t(c), including a_1=1for
+singletons. Ordered support mass pi*a_t*productX/(n)_t; unordered factor t! cancels
+in the posterior. Actual exhaustive real-query BCE optimum equals posterior
+membership outside supports; real supports target1,padding0. Queries have Nslots,
+including tpadding copies; supports have2slots and2-tpadding. Every real object
+appears once per episode across roles: unlabeled full-episode co-presence is
+trivial, unlike positive-support co-occurrence and role/loss-weighted exposure.
+Manuscript balanced query selection produces a DIFFERENT query optimum; the
+membership and loss-optimal variants are named separately. Unsupported support
+sizes, duplicates and zero shared hypotheses remain explicit, not negative scores.
+
+TDD evidence:
+- Core REDmissingmodule ->5GREEN/1fixture TypeError in permutations(np.int64).
+  Cast the fixture's arity to int ->6GREEN. Exhaustive nonuniform enumeration,
+  padding, duplicate labels, independent/pairwise/parity, no-compatible contexts,
+  manuscript query selection and native argument scorer tested.
+- Inventory/MC/bootstrap REDmissingmodules ->9combinedGREEN3.40s.
+- Vectorized bootstrap repeats-item parity GREEN; deterministic mechanisms are
+  never copied into4pseudo-seeds.
+- Missing analytic item-only wrapper REDImportError ->11GREEN3.11s. Native trial
+  wrapper rejects legitimate NA; new wrapper preserves item IDs/native score
+  parity while exposing exact coverage. No historical scorer changed.
+- Original static import REDdependency collision ->5GREEN2.84s after isolated
+  original data/models/utils loading/restoration. SCM integration REDinteger
+  divide then REDmissing Name index ->6GREEN2.36s after numerically identical
+  float inputs and native category schema. No upstream scientific code edited.
+- Report/paired-interval selectors REDmissingmodule ->2GREEN2.42s; crossed
+  constant-effect interval REDmissingfunction ->3GREEN3.14s.
+- Unordered mass/noisy iid duplicates REDmissingmethod ->8coreGREEN1.86s.
+  Fixed overly broad rejection of repeated supports in the PRESPECIFIED noisy
+  with-replacement sensitivity; all noisy caches recomputed, old versions kept.
+- Probability roundoff REDmembership>1 ->9coreGREEN2.27s after bounding mathematical
+  probabilities to[0,1]. Recomputed54experience profiles with identical support
+  plans. Derived corrected neural losses from saved arrays, not new forward passes.
+  Initial diagnostics retained under initial_numerical_diagnostics, not primary.
+- Unknown query-ID test REDmissingraise ->18combinedGREEN2.05s.
+- Final gate18GREEN2.12s; combined new/1.1targeted regression40GREEN2.50s.
+
+Validation:30,000actual RareFeatureDataset synthetic episodes and5,000each for
+full human350and full NOVA787passed six-standard-error+2/M bounds, including query
+length/padding targets. Exact enumeration also verifies expected information gain
+equals prior entropy minus expected posterior entropy, and manuscript query
+selection against explicit context/support/query-class enumeration.
+
+Completed:65,536neural probe rows;290raw deterministic prediction sets (6,930items
+each) and290separate CV-mapped prediction sets;2,304primary paired statistic rows;
+540sensitivity rows;7gap comparisons;21novel model-disagreement trials;7figures with
+source CSVs. All original9similarity/5induction datasets and asymmetry/context/
+thematic/nonmonotonicity retained with coverage; qualitative simulations separate.
+Strict manuscript singleton and actual three-shot predictions remain unsupported.
+Original leaky accumulator and evaluation seed20260804are reused when compatible;
+undefined drifts never become accidental argmax choices. Static context drift
+extensions are explicitly incompatible. No priors fitted to human judgments.
+
+Main descriptive shared-item macro Pearson differences (exact versus neural):
+V6-random similarity+.1938vs+.2065,induction+.2497vs+.2282; unified-original human
+similarity+.1096vs-.0514,induction-.0874vs-.0159; NOVA-V6similarity-.0730vs-.0344,
+induction-.1965vs-.0427. Full787-versus277NOVA environments give+.0094vs-.0180
+similarity,+.0705vs-.0288induction. Restricted-context encoder-only expansion has
+zero exact effect but-.0633neural induction; matched-vocabulary encoder expansion
+has zero exact effect but+.0649neural induction. Keep those distinct from full
+environment expansion. Per-dataset paired intervals, not these macro point means,
+govern uncertainty. No unique causal percentages or equivalence claims.
+
+NOVA remains more ambiguous than V6 after sampler correction. The V6/random gap is
+already substantially reproduced by exact environmental inference; human-context
+and NOVA expansion sign differences point to environment/mechanism interactions,
+not a universal environmental sufficiency account. Frozen identity-Bayes risk and
+human predictive validity are distinct. Proposed interventions remain unexecuted.
+
+Reproduction:
+```
+export PYTHONPATH=ISC-CI_LLM_validation:.
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export MPLCONFIGDIR=/tmp/iscci-experience-mpl
+.venv/bin/python -m semantic_retraining.experience_pipeline --stage all
+.venv/bin/python -m semantic_retraining.experience_pipeline --stage publish
+```
+
+Final gate passed256checkpoint diagnostics,54inventory completions, all behavior
+cache hashes,7figure/source pairs, frozen source/input hashes and the previous
+280registered checkpoint hashes. No historical results changed. Publication uses
+bounded, byte-verified LFS archives for large arrays/traces; direct reports retain
+summary tables, derivations, audit, validation, synthesis, limitations, proposed
+trials, figures and manifests. Record remote success only after GitHub confirms.
+
+Publication verification: all7PNGfiles passed nonblank pixel checks; inspected
+ambiguity, context-KL, paired gap and diagnostic-trial figures visually. Recomputed
+all21proposed-trial neural scores directly with the unchanged original argument
+scorer: maximum probability difference1.1920928955078125e-7,tolerance1e-6. Thus
+the deliberately extreme seed0diagnostic examples are genuine selected model
+disagreements, not query-index errors or representative average performance.
+Three bounded archives were byte-verified, total1,986,411,066compressed bytes.

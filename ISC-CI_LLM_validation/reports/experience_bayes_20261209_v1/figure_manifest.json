@@ -1,0 +1,44 @@
+[
+  {
+    "figure": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figures/01_geometry_and_experience.png",
+    "figure_sha256": "98e94c0e315157e3026ebc500d904b42571a18f759cc6b532eb1f37a38c312fe",
+    "source_sha256": "df52aa62cf3ab400d1f2b8d0ad78016b7c101d7f74e43fe00c668add948d078d",
+    "source_table": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figure_source_tables/01_geometry_and_experience.csv"
+  },
+  {
+    "figure": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figures/02_sampler_correct_ambiguity.png",
+    "figure_sha256": "b726b0af12a158b5c5dd25e5d2264ad6bdbb6d8ebf7ffafa423a1d631f2e214d",
+    "source_sha256": "df52aa62cf3ab400d1f2b8d0ad78016b7c101d7f74e43fe00c668add948d078d",
+    "source_table": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figure_source_tables/02_sampler_correct_ambiguity.csv"
+  },
+  {
+    "figure": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figures/03_bayesian_vs_learned_context.png",
+    "figure_sha256": "953d10b41ff9d551355ac5552d05104422ffe239463e5c0cd8768559ddb5e471",
+    "source_sha256": "4405546939427862d7013d2f16f34d15ca20f0efab451d9b223fdc1c381a935b",
+    "source_table": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figure_source_tables/03_bayesian_vs_learned_context.csv"
+  },
+  {
+    "figure": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figures/04_bayesian_vs_learned_queries.png",
+    "figure_sha256": "ab51b3c52ac1a4c348018d400ecb3a4a1803ceabdd42a093b664c215d09dfcef",
+    "source_sha256": "4405546939427862d7013d2f16f34d15ca20f0efab451d9b223fdc1c381a935b",
+    "source_table": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figure_source_tables/04_bayesian_vs_learned_queries.csv"
+  },
+  {
+    "figure": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figures/05_behavior_by_mechanism.png",
+    "figure_sha256": "56746c760b23b147492218211b566bf04aaa0483f75fc175f2b302e4d2dde85d",
+    "source_sha256": "78a8c33cb1dd30a089f31fde3eaf130d56b4f96d933142466db5976e50276832",
+    "source_table": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figure_source_tables/05_behavior_by_mechanism.csv"
+  },
+  {
+    "figure": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figures/06_environment_gap_decomposition.png",
+    "figure_sha256": "5c303c493fa55609f0174eb34151e0e50f9acf005d155422dfb8d28ee76a3b95",
+    "source_sha256": "80a5bf1e95b7c97405485787c94a23a9a8da82c83e315d9385bca02c014d7cb1",
+    "source_table": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figure_source_tables/06_environment_gap_decomposition.csv"
+  },
+  {
+    "figure": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figures/07_diagnostic_disagreement_trials.png",
+    "figure_sha256": "bc6a275d56c08b6ece26a8d05cf3e5ad080822097af499e8a318a5973b677a86",
+    "source_sha256": "e1d3b4e9c8bc8cce54024e4e2d5aabf7cb0fcd37bf9b48f5d9711c6a81ba5052",
+    "source_table": "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/figure_source_tables/07_diagnostic_disagreement_trials.csv"
+  }
+]

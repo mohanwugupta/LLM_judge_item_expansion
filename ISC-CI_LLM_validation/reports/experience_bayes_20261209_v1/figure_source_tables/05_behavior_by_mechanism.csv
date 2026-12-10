@@ -1,0 +1,13 @@
+condition,task,exact_macro_pearson,neural_macro_pearson,note
+v6277_restricted228_min4,similarity,0.6093103001304343,0.5281396701878829,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+v6277_restricted228_min4,induction,0.4887406699722649,0.46542364108695533,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+human350_restricted293_min4,similarity,0.6678803009139972,0.5281933215292726,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+human350_restricted293_min4,induction,0.3443948981967475,0.44725749286001754,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+nova277_restricted228_min4,similarity,0.5363084001272107,0.493713898029188,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+nova277_restricted228_min4,induction,0.2921996131713794,0.42268876203765293,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+nova787_restricted228_min4,similarity,0.5363084001272107,0.48742328518609784,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+nova787_restricted228_min4,induction,0.2921996131713794,0.35938409633628404,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+historical_human_min4,similarity,0.5583155191107128,0.5795833108322822,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+historical_human_min4,induction,0.4317524618868126,0.46315380022612224,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+random277_restricted228_min4,similarity,0.4154645732446757,0.32163511981946213,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
+random277_restricted228_min4,induction,0.23899529298773525,0.23718212970184932,Descriptive per-mechanism available-item means; paired inference uses shared-defined items separately
