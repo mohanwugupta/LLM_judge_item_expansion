@@ -6762,3 +6762,35 @@ Postlaunch smoke: A0seed0andseed1completed400epochs; A0seed0also completed origi
 item/trial prediction, scorer parity and probe diagnostics. Remaining paired
 reference fits are active. Implementation/interim documentation may be committed
 separately as in-progress work; no completed empirical synthesis is claimed.
+
+## Causal Study: Completed Primary Queue And Publication
+
+The primary queue completed all24new ISC40 fits and128new ISC-CI400 fits.
+All136context models, including8verified reuses, completed original item/trial
+behavioral evaluation, original scorer-parity checks and posterior/query probes.
+`complete.json`, `pipeline_status.json` and report `evaluation_complete.json`
+confirm computational completion. The final descriptive reports, hierarchical
+contrast tables, representation results and comparison figure were generated.
+Conditional source-inventory replication and reviewed empirical synthesis are
+not thereby asserted complete.
+
+User requested publication. Added a read-only causal_publication module reusing
+the existing bounded archive partitioner, exclusion rules and byte-verification
+workflow. Publication tests: RED missing module, then2GREEN. Combined current
+preflight dependencies and causal tests:57passed in5.48s. Before packaging, verified
+frozen training/input/code hashes, all new model completion hashes, all136neural
+evaluation file sets, checkpoint-to-evaluation identity, deterministic prediction
+cache hashes and final tabular hashes. Visually inspected the generated comparison
+figure; no scientific outputs, settings or checkpoints were changed.
+
+Publication includes final ISC/CI weights and final optimizer/RNG states, matrices,
+learning curves, item/trial predictions and saved probability arrays. Earlier
+intermediate snapshots remain local, explicitly documented, rather than duplicating
+all10GBof training artifacts in Git LFS. Four size-bounded archive parts are being
+byte-verified; only record remote success after GitHub confirms the push.
+See `causal_environments/PUBLICATION.md` for paths and restore instructions.
+
+Archive verification completed:4parts,2,762,666,678compressed bytes,2,842members.
+Each archived member was read back and matched to its original SHA256. The
+publication manifest retains the complete member/hash inventory and explicit
+exclusion/interpretation scope. Remote publication is pending the git push below.

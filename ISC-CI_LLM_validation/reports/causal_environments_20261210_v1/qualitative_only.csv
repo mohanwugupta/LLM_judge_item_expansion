@@ -1,0 +1,2143 @@
+family,draw,seed,mechanism,localization,task,dataset,mean_prediction
+A0,-1,-1,actual,context,phenomena,Conclusion Typicality,0.5790537228102534
+A0,-1,-1,actual,context,phenomena,Monotonicity,0.5075229586335313
+A0,-1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.5492967122272051
+A0,-1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.41676601828100074
+A0,-1,-1,actual,context,phenomena,Premise Diversity,0.6375161152993509
+A0,-1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.4552514740057941
+A0,-1,-1,actual,context,phenomena,Thematic Match,0.37717734667754677
+A0,-1,-1,noisy,context,phenomena,Conclusion Typicality,0.5817213350669642
+A0,-1,-1,noisy,context,phenomena,Monotonicity,0.5051409242631775
+A0,-1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.46512906174070195
+A0,-1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.41782555202527266
+A0,-1,-1,noisy,context,phenomena,Premise Diversity,0.6384420795453534
+A0,-1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.45015239296631715
+A0,-1,-1,noisy,context,phenomena,Thematic Match,0.3733070445902009
+A0,-1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.6569609250800623
+A0,-1,-1,raw_overlap,context,phenomena,Monotonicity,0.6390953543721071
+A0,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5913607589617159
+A0,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6366144931296916
+A0,-1,-1,raw_overlap,context,phenomena,Premise Diversity,0.6549397160845604
+A0,-1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6595926948421943
+A0,-1,-1,raw_overlap,context,phenomena,Thematic Match,0.44049645566405765
+A0,-1,-1,uniform,context,phenomena,Conclusion Typicality,0.8105885162804891
+A0,-1,-1,uniform,context,phenomena,Monotonicity,0.7209313940885436
+A0,-1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7097120754709002
+A0,-1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6807947610480798
+A0,-1,-1,uniform,context,phenomena,Premise Diversity,0.8213751283081119
+A0,-1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.664914522332088
+A0,-1,-1,uniform,context,phenomena,Thematic Match,0.6270122237485747
+A0,-1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.44193031438066477
+A0,-1,-1,weighted_overlap,context,phenomena,Monotonicity,0.42227041390497777
+A0,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.38757031488953564
+A0,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4139553521413781
+A0,-1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.423637522074516
+A0,-1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.44153641536818705
+A0,-1,-1,weighted_overlap,context,phenomena,Thematic Match,0.24988906334595196
+A0,-1,0,neural,context,phenomena,Conclusion Typicality,0.6613062213671225
+A0,-1,0,neural,context,phenomena,Monotonicity,0.5521009813511996
+A0,-1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.49698666591589025
+A0,-1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.48376951070216084
+A0,-1,0,neural,context,phenomena,Premise Diversity,0.7048611743393132
+A0,-1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.4805063060108078
+A0,-1,0,neural,context,phenomena,Thematic Match,0.3385076029935478
+A0,-1,1,neural,context,phenomena,Conclusion Typicality,0.5441262833684194
+A0,-1,1,neural,context,phenomena,Monotonicity,0.48733410271749905
+A0,-1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.4403410965862007
+A0,-1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.4270023283257514
+A0,-1,1,neural,context,phenomena,Premise Diversity,0.5752645770033671
+A0,-1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.46104132699023653
+A0,-1,1,neural,context,phenomena,Thematic Match,0.1933032799406535
+A0,-1,2,neural,context,phenomena,Conclusion Typicality,0.6065605816352235
+A0,-1,2,neural,context,phenomena,Monotonicity,0.5026618974499656
+A0,-1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.47031244878722456
+A0,-1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.45684208380402624
+A0,-1,2,neural,context,phenomena,Premise Diversity,0.6316585128377306
+A0,-1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.45356257859780225
+A0,-1,2,neural,context,phenomena,Thematic Match,0.240172418078341
+A0,-1,3,neural,context,phenomena,Conclusion Typicality,0.6852700179910223
+A0,-1,3,neural,context,phenomena,Monotonicity,0.5537771472330899
+A0,-1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5114685771269449
+A0,-1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.5038444471653287
+A0,-1,3,neural,context,phenomena,Premise Diversity,0.7284207772218935
+A0,-1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.48854852138346355
+A0,-1,3,neural,context,phenomena,Thematic Match,0.34400912828224234
+A1,-1,-1,actual,context,phenomena,Conclusion Typicality,0.5631181130565486
+A1,-1,-1,actual,context,phenomena,Monotonicity,0.5487379539446975
+A1,-1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.5985087711952147
+A1,-1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.4845824144162971
+A1,-1,-1,actual,context,phenomena,Premise Diversity,0.5766140210807436
+A1,-1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5505346329310083
+A1,-1,-1,actual,context,phenomena,Thematic Match,0.3749613827311547
+A1,-1,-1,noisy,context,phenomena,Conclusion Typicality,0.5753687065432719
+A1,-1,-1,noisy,context,phenomena,Monotonicity,0.5503708719943009
+A1,-1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5234129762421345
+A1,-1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.4889978564928233
+A1,-1,-1,noisy,context,phenomena,Premise Diversity,0.5888183163181926
+A1,-1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5444236080008513
+A1,-1,-1,noisy,context,phenomena,Thematic Match,0.33449949416651
+A1,-1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7161662238138591
+A1,-1,-1,raw_overlap,context,phenomena,Monotonicity,0.6884885193915183
+A1,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6215959038583558
+A1,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.685846145166124
+A1,-1,-1,raw_overlap,context,phenomena,Premise Diversity,0.7025504377142218
+A1,-1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6891464981889677
+A1,-1,-1,raw_overlap,context,phenomena,Thematic Match,0.3545980588622345
+A1,-1,-1,uniform,context,phenomena,Conclusion Typicality,0.7886377776710732
+A1,-1,-1,uniform,context,phenomena,Monotonicity,0.7217199021080247
+A1,-1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7007830619849307
+A1,-1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6987113638914517
+A1,-1,-1,uniform,context,phenomena,Premise Diversity,0.7897716075685189
+A1,-1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6899713015479177
+A1,-1,-1,uniform,context,phenomena,Thematic Match,0.5567678240903766
+A1,-1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.577338578676221
+A1,-1,-1,weighted_overlap,context,phenomena,Monotonicity,0.5490702462035377
+A1,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4958197975018142
+A1,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5439446166730206
+A1,-1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5763251586269874
+A1,-1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5478298943289066
+A1,-1,-1,weighted_overlap,context,phenomena,Thematic Match,0.22522765916672866
+A1,-1,0,neural,context,phenomena,Conclusion Typicality,0.655406746506317
+A1,-1,0,neural,context,phenomena,Monotonicity,0.5773062522206059
+A1,-1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5067337049027205
+A1,-1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.5172010498018437
+A1,-1,0,neural,context,phenomena,Premise Diversity,0.6811900888980273
+A1,-1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.5208828554286781
+A1,-1,0,neural,context,phenomena,Thematic Match,0.33213747489352263
+A1,-1,1,neural,context,phenomena,Conclusion Typicality,0.6260415859930362
+A1,-1,1,neural,context,phenomena,Monotonicity,0.5335348630158878
+A1,-1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.4742772116474429
+A1,-1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.47822209242055763
+A1,-1,1,neural,context,phenomena,Premise Diversity,0.6487364014138871
+A1,-1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.4998304706555113
+A1,-1,1,neural,context,phenomena,Thematic Match,0.28113843767361707
+A1,-1,2,neural,context,phenomena,Conclusion Typicality,0.6747704273706453
+A1,-1,2,neural,context,phenomena,Monotonicity,0.5942260074455634
+A1,-1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5309044789959766
+A1,-1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5436304981791332
+A1,-1,2,neural,context,phenomena,Premise Diversity,0.6810462213458588
+A1,-1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5668683793685101
+A1,-1,2,neural,context,phenomena,Thematic Match,0.34392498333110394
+A1,-1,3,neural,context,phenomena,Conclusion Typicality,0.6563321074603924
+A1,-1,3,neural,context,phenomena,Monotonicity,0.5902433579074259
+A1,-1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5525767524951734
+A1,-1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.5393378183544036
+A1,-1,3,neural,context,phenomena,Premise Diversity,0.7015018104863883
+A1,-1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.5806197975988238
+A1,-1,3,neural,context,phenomena,Thematic Match,0.3571170791368482
+A2,0,-1,actual,context,phenomena,Conclusion Typicality,0.6242008292414609
+A2,0,-1,actual,context,phenomena,Monotonicity,0.6039530182419408
+A2,0,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.617786353462006
+A2,0,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5307164041193553
+A2,0,-1,actual,context,phenomena,Premise Diversity,0.6314599868154772
+A2,0,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5832673375793163
+A2,0,-1,actual,context,phenomena,Thematic Match,0.38205917152507685
+A2,0,-1,noisy,context,phenomena,Conclusion Typicality,0.6300609358460516
+A2,0,-1,noisy,context,phenomena,Monotonicity,0.6013873825708391
+A2,0,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5428952187973305
+A2,0,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5314004808947418
+A2,0,-1,noisy,context,phenomena,Premise Diversity,0.6379097411042083
+A2,0,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5752380509351449
+A2,0,-1,noisy,context,phenomena,Thematic Match,0.3248697355248919
+A2,0,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.725610022588776
+A2,0,-1,raw_overlap,context,phenomena,Monotonicity,0.6885600327952592
+A2,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6302408707321442
+A2,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6882121156654815
+A2,0,-1,raw_overlap,context,phenomena,Premise Diversity,0.7113860518865187
+A2,0,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.694339832471738
+A2,0,-1,raw_overlap,context,phenomena,Thematic Match,0.32046220290694416
+A2,0,-1,uniform,context,phenomena,Conclusion Typicality,0.7907285222150747
+A2,0,-1,uniform,context,phenomena,Monotonicity,0.7220476455258645
+A2,0,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.699660866960703
+A2,0,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6997140329170309
+A2,0,-1,uniform,context,phenomena,Premise Diversity,0.7887282856857128
+A2,0,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6987569252071257
+A2,0,-1,uniform,context,phenomena,Thematic Match,0.47458148401377287
+A2,0,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.6040231492509966
+A2,0,-1,weighted_overlap,context,phenomena,Monotonicity,0.5715014392076252
+A2,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5146921617279668
+A2,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5626684344669345
+A2,0,-1,weighted_overlap,context,phenomena,Premise Diversity,0.602453326839819
+A2,0,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5742965855184
+A2,0,-1,weighted_overlap,context,phenomena,Thematic Match,0.21950805467789278
+A2,0,0,neural,context,phenomena,Conclusion Typicality,0.7769173961905871
+A2,0,0,neural,context,phenomena,Monotonicity,0.687989462662409
+A2,0,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6280546403868894
+A2,0,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6412714956270367
+A2,0,0,neural,context,phenomena,Premise Diversity,0.7938110133874148
+A2,0,0,neural,context,phenomena,Premise-Conclusion Similarity,0.638452027861065
+A2,0,0,neural,context,phenomena,Thematic Match,0.44277319731729314
+A2,0,1,neural,context,phenomena,Conclusion Typicality,0.8061243222584107
+A2,0,1,neural,context,phenomena,Monotonicity,0.7204646093387764
+A2,0,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6637233168374733
+A2,0,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.6693724784131495
+A2,0,1,neural,context,phenomena,Premise Diversity,0.832557765043587
+A2,0,1,neural,context,phenomena,Premise-Conclusion Similarity,0.669701909616252
+A2,0,1,neural,context,phenomena,Thematic Match,0.42888159458933467
+A2,0,2,neural,context,phenomena,Conclusion Typicality,0.8067218924020363
+A2,0,2,neural,context,phenomena,Monotonicity,0.7097803237517728
+A2,0,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6451829493750743
+A2,0,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.6609813236970847
+A2,0,2,neural,context,phenomena,Premise Diversity,0.8226116156348815
+A2,0,2,neural,context,phenomena,Premise-Conclusion Similarity,0.6497642157967036
+A2,0,2,neural,context,phenomena,Thematic Match,0.5290963369517079
+A2,0,3,neural,context,phenomena,Conclusion Typicality,0.7182247481384391
+A2,0,3,neural,context,phenomena,Monotonicity,0.6247300652148043
+A2,0,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5809999826831169
+A2,0,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.5717821767881821
+A2,0,3,neural,context,phenomena,Premise Diversity,0.7404867038480225
+A2,0,3,neural,context,phenomena,Premise-Conclusion Similarity,0.5836679520790727
+A2,0,3,neural,context,phenomena,Thematic Match,0.3722185480505517
+A2,1,-1,actual,context,phenomena,Conclusion Typicality,0.5931018110256172
+A2,1,-1,actual,context,phenomena,Monotonicity,0.5571127760275325
+A2,1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.586356812576089
+A2,1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5350753567237825
+A2,1,-1,actual,context,phenomena,Premise Diversity,0.6259419185513068
+A2,1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5478429582367823
+A2,1,-1,actual,context,phenomena,Thematic Match,0.4318312190973956
+A2,1,-1,noisy,context,phenomena,Conclusion Typicality,0.5989437379719668
+A2,1,-1,noisy,context,phenomena,Monotonicity,0.5562174175766871
+A2,1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.49847628583365233
+A2,1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5354313791949875
+A2,1,-1,noisy,context,phenomena,Premise Diversity,0.6307861842564526
+A2,1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5412316618119533
+A2,1,-1,noisy,context,phenomena,Thematic Match,0.35169224935263543
+A2,1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7097960305415509
+A2,1,-1,raw_overlap,context,phenomena,Monotonicity,0.672115873263728
+A2,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6058507065100787
+A2,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.669927760301451
+A2,1,-1,raw_overlap,context,phenomena,Premise Diversity,0.684396397675436
+A2,1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6657774130174062
+A2,1,-1,raw_overlap,context,phenomena,Thematic Match,0.33323006540984207
+A2,1,-1,uniform,context,phenomena,Conclusion Typicality,0.7562691924930777
+A2,1,-1,uniform,context,phenomena,Monotonicity,0.6897881828367605
+A2,1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.6916824206587497
+A2,1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6908090504236996
+A2,1,-1,uniform,context,phenomena,Premise Diversity,0.7607636312774153
+A2,1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.668835923895481
+A2,1,-1,uniform,context,phenomena,Thematic Match,0.5880034843054912
+A2,1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5854088072149244
+A2,1,-1,weighted_overlap,context,phenomena,Monotonicity,0.5487994289727958
+A2,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.49099125419263245
+A2,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5444006915820745
+A2,1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5800454685883054
+A2,1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5375550973837414
+A2,1,-1,weighted_overlap,context,phenomena,Thematic Match,0.22877190554345644
+A2,1,0,neural,context,phenomena,Conclusion Typicality,0.7793578849619966
+A2,1,0,neural,context,phenomena,Monotonicity,0.6771332077989156
+A2,1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6140670165375762
+A2,1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6453916992805576
+A2,1,0,neural,context,phenomena,Premise Diversity,0.7761700384137107
+A2,1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.616311154213755
+A2,1,0,neural,context,phenomena,Thematic Match,0.4512541352565709
+A2,1,1,neural,context,phenomena,Conclusion Typicality,0.6428851621363916
+A2,1,1,neural,context,phenomena,Monotonicity,0.5651261242410393
+A2,1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5082094045897183
+A2,1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.52660494604645
+A2,1,1,neural,context,phenomena,Premise Diversity,0.6798396027466984
+A2,1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.5117118826805098
+A2,1,1,neural,context,phenomena,Thematic Match,0.3106907133594953
+A2,1,2,neural,context,phenomena,Conclusion Typicality,0.626151451003166
+A2,1,2,neural,context,phenomena,Monotonicity,0.5304919888648528
+A2,1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.48213142846941665
+A2,1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5043888451850818
+A2,1,2,neural,context,phenomena,Premise Diversity,0.6158858514076367
+A2,1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5138614337987788
+A2,1,2,neural,context,phenomena,Thematic Match,0.2692131704823688
+A2,1,3,neural,context,phenomena,Conclusion Typicality,0.6771260027964258
+A2,1,3,neural,context,phenomena,Monotonicity,0.5846547279539948
+A2,1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5497202849021984
+A2,1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.5619626231893691
+A2,1,3,neural,context,phenomena,Premise Diversity,0.7120226441339134
+A2,1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.563331005356386
+A2,1,3,neural,context,phenomena,Thematic Match,0.3782454262249628
+A2,2,-1,actual,context,phenomena,Conclusion Typicality,0.6390552851579432
+A2,2,-1,actual,context,phenomena,Monotonicity,0.5900281537224937
+A2,2,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6326647893999132
+A2,2,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5137800584468405
+A2,2,-1,actual,context,phenomena,Premise Diversity,0.6388330577573902
+A2,2,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5680861050944209
+A2,2,-1,actual,context,phenomena,Thematic Match,0.5010758448231966
+A2,2,-1,noisy,context,phenomena,Conclusion Typicality,0.6443811280645689
+A2,2,-1,noisy,context,phenomena,Monotonicity,0.5885286982177843
+A2,2,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5411328322527332
+A2,2,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5154371485950519
+A2,2,-1,noisy,context,phenomena,Premise Diversity,0.6446391337919861
+A2,2,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5613290642457487
+A2,2,-1,noisy,context,phenomena,Thematic Match,0.4377732171054759
+A2,2,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7365911095106173
+A2,2,-1,raw_overlap,context,phenomena,Monotonicity,0.706159714724774
+A2,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6408976403752361
+A2,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7049843705564931
+A2,2,-1,raw_overlap,context,phenomena,Premise Diversity,0.7160349096866074
+A2,2,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7129976536114959
+A2,2,-1,raw_overlap,context,phenomena,Thematic Match,0.3695030063343034
+A2,2,-1,uniform,context,phenomena,Conclusion Typicality,0.8120388635732595
+A2,2,-1,uniform,context,phenomena,Monotonicity,0.746299825436692
+A2,2,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7362921828206501
+A2,2,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7169361989012242
+A2,2,-1,uniform,context,phenomena,Premise Diversity,0.8036375097776667
+A2,2,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7145696532186181
+A2,2,-1,uniform,context,phenomena,Thematic Match,0.6082824679952228
+A2,2,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5920290395698219
+A2,2,-1,weighted_overlap,context,phenomena,Monotonicity,0.5578113157749133
+A2,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5103578164733431
+A2,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5530157554212036
+A2,2,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5750444322322477
+A2,2,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5628520265001227
+A2,2,-1,weighted_overlap,context,phenomena,Thematic Match,0.2249367181515103
+A2,2,0,neural,context,phenomena,Conclusion Typicality,0.8055476595244899
+A2,2,0,neural,context,phenomena,Monotonicity,0.7169357932483157
+A2,2,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6299523771810303
+A2,2,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6616739854650872
+A2,2,0,neural,context,phenomena,Premise Diversity,0.8018088321049486
+A2,2,0,neural,context,phenomena,Premise-Conclusion Similarity,0.6524893511990899
+A2,2,0,neural,context,phenomena,Thematic Match,0.5416231208714928
+A2,2,1,neural,context,phenomena,Conclusion Typicality,0.7317973721923458
+A2,2,1,neural,context,phenomena,Monotonicity,0.6385287249143771
+A2,2,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5799136886062148
+A2,2,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.578615707063819
+A2,2,1,neural,context,phenomena,Premise Diversity,0.7467127004970305
+A2,2,1,neural,context,phenomena,Premise-Conclusion Similarity,0.5955321795237778
+A2,2,1,neural,context,phenomena,Thematic Match,0.4005840055709958
+A2,2,2,neural,context,phenomena,Conclusion Typicality,0.6888096888179255
+A2,2,2,neural,context,phenomena,Monotonicity,0.6098140456403295
+A2,2,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.52651008672509
+A2,2,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5605561898752648
+A2,2,2,neural,context,phenomena,Premise Diversity,0.68443928504499
+A2,2,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5698787074138238
+A2,2,2,neural,context,phenomena,Thematic Match,0.3784689158764922
+A2,2,3,neural,context,phenomena,Conclusion Typicality,0.5773385532351362
+A2,2,3,neural,context,phenomena,Monotonicity,0.5091592986599034
+A2,2,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.4653417604403904
+A2,2,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.45131140792523616
+A2,2,3,neural,context,phenomena,Premise Diversity,0.6004620618981923
+A2,2,3,neural,context,phenomena,Premise-Conclusion Similarity,0.5027599642716324
+A2,2,3,neural,context,phenomena,Thematic Match,0.24479748758115202
+A2,3,-1,actual,context,phenomena,Conclusion Typicality,0.6157676140587885
+A2,3,-1,actual,context,phenomena,Monotonicity,0.5914669480194631
+A2,3,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.619791857664867
+A2,3,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.49834697254143645
+A2,3,-1,actual,context,phenomena,Premise Diversity,0.6335766774516616
+A2,3,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5627248000028064
+A2,3,-1,actual,context,phenomena,Thematic Match,0.3658954954423337
+A2,3,-1,noisy,context,phenomena,Conclusion Typicality,0.6214597103721732
+A2,3,-1,noisy,context,phenomena,Monotonicity,0.5896108317856036
+A2,3,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5211143838550991
+A2,3,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5005705557917993
+A2,3,-1,noisy,context,phenomena,Premise Diversity,0.63939863204341
+A2,3,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.556400113006674
+A2,3,-1,noisy,context,phenomena,Thematic Match,0.30564840219803424
+A2,3,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7213590436877784
+A2,3,-1,raw_overlap,context,phenomena,Monotonicity,0.6908123295447842
+A2,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6166251276132347
+A2,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6893377365295631
+A2,3,-1,raw_overlap,context,phenomena,Premise Diversity,0.6944573920873928
+A2,3,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.696877974477126
+A2,3,-1,raw_overlap,context,phenomena,Thematic Match,0.35623893106145116
+A2,3,-1,uniform,context,phenomena,Conclusion Typicality,0.7980500891949367
+A2,3,-1,uniform,context,phenomena,Monotonicity,0.7332108884414602
+A2,3,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7230849138778057
+A2,3,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7015272476461062
+A2,3,-1,uniform,context,phenomena,Premise Diversity,0.788731439923256
+A2,3,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7006467445286346
+A2,3,-1,uniform,context,phenomena,Thematic Match,0.5275693754201853
+A2,3,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5794734686879607
+A2,3,-1,weighted_overlap,context,phenomena,Monotonicity,0.5523020686438364
+A2,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.49357219442432343
+A2,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5437896247128113
+A2,3,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5657445363647372
+A2,3,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5539193783578273
+A2,3,-1,weighted_overlap,context,phenomena,Thematic Match,0.22952799125528545
+A2,4,-1,actual,context,phenomena,Conclusion Typicality,0.6167857414201915
+A2,4,-1,actual,context,phenomena,Monotonicity,0.5818119752510297
+A2,4,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.592989349469184
+A2,4,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.520612616439403
+A2,4,-1,actual,context,phenomena,Premise Diversity,0.6308782706439048
+A2,4,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5634528464369452
+A2,4,-1,actual,context,phenomena,Thematic Match,0.38999656860531323
+A2,4,-1,noisy,context,phenomena,Conclusion Typicality,0.622165471516751
+A2,4,-1,noisy,context,phenomena,Monotonicity,0.5807346795348728
+A2,4,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.516663144822009
+A2,4,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5216821257253411
+A2,4,-1,noisy,context,phenomena,Premise Diversity,0.6371589752148284
+A2,4,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5571839981004113
+A2,4,-1,noisy,context,phenomena,Thematic Match,0.33904525709444716
+A2,4,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7107850532273202
+A2,4,-1,raw_overlap,context,phenomena,Monotonicity,0.6795252149777717
+A2,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6083934059475936
+A2,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6752794949957058
+A2,4,-1,raw_overlap,context,phenomena,Premise Diversity,0.6983115729804672
+A2,4,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6709012395832232
+A2,4,-1,raw_overlap,context,phenomena,Thematic Match,0.3649671567101148
+A2,4,-1,uniform,context,phenomena,Conclusion Typicality,0.7724047464653127
+A2,4,-1,uniform,context,phenomena,Monotonicity,0.7070752922743294
+A2,4,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.673344719516306
+A2,4,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6789478027552932
+A2,4,-1,uniform,context,phenomena,Premise Diversity,0.7756112682550977
+A2,4,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6739204014051694
+A2,4,-1,uniform,context,phenomena,Thematic Match,0.460830476802187
+A2,4,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.6002123091516518
+A2,4,-1,weighted_overlap,context,phenomena,Monotonicity,0.5718576516345111
+A2,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5047890955171414
+A2,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5668960291930458
+A2,4,-1,weighted_overlap,context,phenomena,Premise Diversity,0.6016975438809952
+A2,4,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5585494993342623
+A2,4,-1,weighted_overlap,context,phenomena,Thematic Match,0.24006309472605336
+A3,0,-1,actual,context,phenomena,Conclusion Typicality,0.5659185381787061
+A3,0,-1,actual,context,phenomena,Monotonicity,0.5374307100318677
+A3,0,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6044782796940779
+A3,0,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.4771766066116913
+A3,0,-1,actual,context,phenomena,Premise Diversity,0.6489196659098982
+A3,0,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5254292411603105
+A3,0,-1,actual,context,phenomena,Thematic Match,0.44478167643695804
+A3,0,-1,noisy,context,phenomena,Conclusion Typicality,0.572537873005027
+A3,0,-1,noisy,context,phenomena,Monotonicity,0.5378210011882879
+A3,0,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5401218817552133
+A3,0,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.4792956295222147
+A3,0,-1,noisy,context,phenomena,Premise Diversity,0.6536970233953581
+A3,0,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5197621495689003
+A3,0,-1,noisy,context,phenomena,Thematic Match,0.39233580431832155
+A3,0,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7306979001948987
+A3,0,-1,raw_overlap,context,phenomena,Monotonicity,0.7014829346513412
+A3,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6488873542707588
+A3,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7069273114798305
+A3,0,-1,raw_overlap,context,phenomena,Premise Diversity,0.7235966824526631
+A3,0,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7079831064391702
+A3,0,-1,raw_overlap,context,phenomena,Thematic Match,0.43857340160597447
+A3,0,-1,uniform,context,phenomena,Conclusion Typicality,0.8095551027834994
+A3,0,-1,uniform,context,phenomena,Monotonicity,0.7378582685233009
+A3,0,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7231721671918954
+A3,0,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7250249370392122
+A3,0,-1,uniform,context,phenomena,Premise Diversity,0.8164063858158369
+A3,0,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.712406124087792
+A3,0,-1,uniform,context,phenomena,Thematic Match,0.6053181479287502
+A3,0,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5480150863586606
+A3,0,-1,weighted_overlap,context,phenomena,Monotonicity,0.5170187019735256
+A3,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4771771932415845
+A3,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5180726973245862
+A3,0,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5589406422391121
+A3,0,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5157655547851464
+A3,0,-1,weighted_overlap,context,phenomena,Thematic Match,0.24898275988297866
+A3,0,0,neural,context,phenomena,Conclusion Typicality,0.7752874958172483
+A3,0,0,neural,context,phenomena,Monotonicity,0.66167401648721
+A3,0,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6099485866424741
+A3,0,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6236750542480557
+A3,0,0,neural,context,phenomena,Premise Diversity,0.8151621132753579
+A3,0,0,neural,context,phenomena,Premise-Conclusion Similarity,0.5928559616949518
+A3,0,0,neural,context,phenomena,Thematic Match,0.5377500480753966
+A3,0,1,neural,context,phenomena,Conclusion Typicality,0.7494096281802511
+A3,0,1,neural,context,phenomena,Monotonicity,0.6660900140537861
+A3,0,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6270899077477037
+A3,0,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.6019766960206195
+A3,0,1,neural,context,phenomena,Premise Diversity,0.7888340451361482
+A3,0,1,neural,context,phenomena,Premise-Conclusion Similarity,0.6213585939439177
+A3,0,1,neural,context,phenomena,Thematic Match,0.457021382774996
+A3,0,2,neural,context,phenomena,Conclusion Typicality,0.6477186011373421
+A3,0,2,neural,context,phenomena,Monotonicity,0.5742408569178921
+A3,0,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5567155555630579
+A3,0,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5327234561064494
+A3,0,2,neural,context,phenomena,Premise Diversity,0.6783242266219788
+A3,0,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5571007449481287
+A3,0,2,neural,context,phenomena,Thematic Match,0.44447850053236565
+A3,0,3,neural,context,phenomena,Conclusion Typicality,0.6377443432930181
+A3,0,3,neural,context,phenomena,Monotonicity,0.5525917031683345
+A3,0,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5653629365761706
+A3,0,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.5160591665153522
+A3,0,3,neural,context,phenomena,Premise Diversity,0.6916846851477536
+A3,0,3,neural,context,phenomena,Premise-Conclusion Similarity,0.5456971349797444
+A3,0,3,neural,context,phenomena,Thematic Match,0.3952455354411082
+A3,1,-1,actual,context,phenomena,Conclusion Typicality,0.6144579694253727
+A3,1,-1,actual,context,phenomena,Monotonicity,0.5730067600378664
+A3,1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6255407510385403
+A3,1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.4936867134616628
+A3,1,-1,actual,context,phenomena,Premise Diversity,0.6142564342998486
+A3,1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5424972648301364
+A3,1,-1,actual,context,phenomena,Thematic Match,0.47539438365820474
+A3,1,-1,noisy,context,phenomena,Conclusion Typicality,0.6206035685822597
+A3,1,-1,noisy,context,phenomena,Monotonicity,0.5720662780449535
+A3,1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5569263587042524
+A3,1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.49515199350814026
+A3,1,-1,noisy,context,phenomena,Premise Diversity,0.6196015847752511
+A3,1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5354693458569282
+A3,1,-1,noisy,context,phenomena,Thematic Match,0.43191739554522235
+A3,1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.737310357431832
+A3,1,-1,raw_overlap,context,phenomena,Monotonicity,0.7208346372361765
+A3,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6626428387410161
+A3,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7254253239650685
+A3,1,-1,raw_overlap,context,phenomena,Premise Diversity,0.7176350068843234
+A3,1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.723734905323562
+A3,1,-1,raw_overlap,context,phenomena,Thematic Match,0.4475159183369262
+A3,1,-1,uniform,context,phenomena,Conclusion Typicality,0.8291066552828816
+A3,1,-1,uniform,context,phenomena,Monotonicity,0.7605012243954369
+A3,1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7439664985260187
+A3,1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7427016837403358
+A3,1,-1,uniform,context,phenomena,Premise Diversity,0.8135917079940745
+A3,1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7244973839727806
+A3,1,-1,uniform,context,phenomena,Thematic Match,0.6029377459115502
+A3,1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5452225026500856
+A3,1,-1,weighted_overlap,context,phenomena,Monotonicity,0.5390255473924495
+A3,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.48556701955295395
+A3,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5343408504032378
+A3,1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5313213243724325
+A3,1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5341989834744348
+A3,1,-1,weighted_overlap,context,phenomena,Thematic Match,0.2551702229694858
+A3,1,0,neural,context,phenomena,Conclusion Typicality,0.7618517625634649
+A3,1,0,neural,context,phenomena,Monotonicity,0.6687282477571557
+A3,1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6131924078705278
+A3,1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6102536359933786
+A3,1,0,neural,context,phenomena,Premise Diversity,0.7802196728523408
+A3,1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.6046880009104905
+A3,1,0,neural,context,phenomena,Thematic Match,0.5577459264659309
+A3,1,1,neural,context,phenomena,Conclusion Typicality,0.6870704317887036
+A3,1,1,neural,context,phenomena,Monotonicity,0.5847456977745611
+A3,1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5468161009076804
+A3,1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.5224951307300562
+A3,1,1,neural,context,phenomena,Premise Diversity,0.6842263950188741
+A3,1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.5261481522814548
+A3,1,1,neural,context,phenomena,Thematic Match,0.43327086768465717
+A3,1,2,neural,context,phenomena,Conclusion Typicality,0.664538543457417
+A3,1,2,neural,context,phenomena,Monotonicity,0.6042246048880332
+A3,1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5720437924726437
+A3,1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5455249753351997
+A3,1,2,neural,context,phenomena,Premise Diversity,0.6597167056815709
+A3,1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5661838620036093
+A3,1,2,neural,context,phenomena,Thematic Match,0.41840288111251295
+A3,1,3,neural,context,phenomena,Conclusion Typicality,0.7006842817528656
+A3,1,3,neural,context,phenomena,Monotonicity,0.6062550713697857
+A3,1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5841209565280888
+A3,1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.5595453687000936
+A3,1,3,neural,context,phenomena,Premise Diversity,0.7426412505749438
+A3,1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.561483205333774
+A3,1,3,neural,context,phenomena,Thematic Match,0.44851484789933144
+A3,2,-1,actual,context,phenomena,Conclusion Typicality,0.5788329461824546
+A3,2,-1,actual,context,phenomena,Monotonicity,0.562576599921998
+A3,2,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6142848921821364
+A3,2,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5075809460628733
+A3,2,-1,actual,context,phenomena,Premise Diversity,0.5791071791614197
+A3,2,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5443218066552985
+A3,2,-1,actual,context,phenomena,Thematic Match,0.5335878725849078
+A3,2,-1,noisy,context,phenomena,Conclusion Typicality,0.5851439395721671
+A3,2,-1,noisy,context,phenomena,Monotonicity,0.561372439066569
+A3,2,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5472000518150463
+A3,2,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5090865823850421
+A3,2,-1,noisy,context,phenomena,Premise Diversity,0.5864072365661835
+A3,2,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5382193482652741
+A3,2,-1,noisy,context,phenomena,Thematic Match,0.47846059496361115
+A3,2,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7396597206559827
+A3,2,-1,raw_overlap,context,phenomena,Monotonicity,0.7122135656601645
+A3,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6528818088367786
+A3,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7184599222763776
+A3,2,-1,raw_overlap,context,phenomena,Premise Diversity,0.7186952326744243
+A3,2,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7176779771617878
+A3,2,-1,raw_overlap,context,phenomena,Thematic Match,0.447307531961521
+A3,2,-1,uniform,context,phenomena,Conclusion Typicality,0.8174445465930458
+A3,2,-1,uniform,context,phenomena,Monotonicity,0.7499548324365599
+A3,2,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7328283126970351
+A3,2,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7380054689853714
+A3,2,-1,uniform,context,phenomena,Premise Diversity,0.8097960488769396
+A3,2,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7210631453971647
+A3,2,-1,uniform,context,phenomena,Thematic Match,0.637970362527197
+A3,2,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5600165077348225
+A3,2,-1,weighted_overlap,context,phenomena,Monotonicity,0.53969129002172
+A3,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4807834940856931
+A3,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5427949452887617
+A3,2,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5520160750149533
+A3,2,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5338967602867909
+A3,2,-1,weighted_overlap,context,phenomena,Thematic Match,0.2547301864252907
+A3,2,0,neural,context,phenomena,Conclusion Typicality,0.671771611205687
+A3,2,0,neural,context,phenomena,Monotonicity,0.6126898765061976
+A3,2,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5766870956189202
+A3,2,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.582365922205993
+A3,2,0,neural,context,phenomena,Premise Diversity,0.6836527776546203
+A3,2,0,neural,context,phenomena,Premise-Conclusion Similarity,0.5738383503449918
+A3,2,0,neural,context,phenomena,Thematic Match,0.4887084408267969
+A3,2,1,neural,context,phenomena,Conclusion Typicality,0.6697678098802969
+A3,2,1,neural,context,phenomena,Monotonicity,0.6160019804320648
+A3,2,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5691081226882404
+A3,2,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.5605600909820544
+A3,2,1,neural,context,phenomena,Premise Diversity,0.6853375712210421
+A3,2,1,neural,context,phenomena,Premise-Conclusion Similarity,0.5844097501420473
+A3,2,1,neural,context,phenomena,Thematic Match,0.4207944251252815
+A3,2,2,neural,context,phenomena,Conclusion Typicality,0.6545591166631308
+A3,2,2,neural,context,phenomena,Monotonicity,0.5688761622968612
+A3,2,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5337274781895053
+A3,2,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5461806871080594
+A3,2,2,neural,context,phenomena,Premise Diversity,0.6525064019475825
+A3,2,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5316918641298671
+A3,2,2,neural,context,phenomena,Thematic Match,0.38481161783054146
+A3,2,3,neural,context,phenomena,Conclusion Typicality,0.6735607795740934
+A3,2,3,neural,context,phenomena,Monotonicity,0.5831224457790137
+A3,2,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5780970399230706
+A3,2,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.5560975848586139
+A3,2,3,neural,context,phenomena,Premise Diversity,0.7026858581666875
+A3,2,3,neural,context,phenomena,Premise-Conclusion Similarity,0.5644097393167636
+A3,2,3,neural,context,phenomena,Thematic Match,0.4552319345550206
+A3,3,-1,actual,context,phenomena,Conclusion Typicality,0.5578059851436071
+A3,3,-1,actual,context,phenomena,Monotonicity,0.526648955832386
+A3,3,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6030285529800828
+A3,3,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.4703850970444284
+A3,3,-1,actual,context,phenomena,Premise Diversity,0.5707920782528398
+A3,3,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5332775418269885
+A3,3,-1,actual,context,phenomena,Thematic Match,0.5611633178650869
+A3,3,-1,noisy,context,phenomena,Conclusion Typicality,0.5635495562066817
+A3,3,-1,noisy,context,phenomena,Monotonicity,0.5249431117236324
+A3,3,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5402637636323366
+A3,3,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.4718662017798743
+A3,3,-1,noisy,context,phenomena,Premise Diversity,0.575328164737441
+A3,3,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5267864159853906
+A3,3,-1,noisy,context,phenomena,Thematic Match,0.5022567071881346
+A3,3,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.731179981406237
+A3,3,-1,raw_overlap,context,phenomena,Monotonicity,0.7030729589730341
+A3,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6455710401537542
+A3,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7067392387964204
+A3,3,-1,raw_overlap,context,phenomena,Premise Diversity,0.7039137398563338
+A3,3,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7086435579206835
+A3,3,-1,raw_overlap,context,phenomena,Thematic Match,0.455761419682264
+A3,3,-1,uniform,context,phenomena,Conclusion Typicality,0.8015256933795596
+A3,3,-1,uniform,context,phenomena,Monotonicity,0.7326053552475111
+A3,3,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7237085189924223
+A3,3,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7221214605788081
+A3,3,-1,uniform,context,phenomena,Premise Diversity,0.7945495809779606
+A3,3,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7137472842696415
+A3,3,-1,uniform,context,phenomena,Thematic Match,0.6787641800550392
+A3,3,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5496422820543329
+A3,3,-1,weighted_overlap,context,phenomena,Monotonicity,0.518995864780046
+A3,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4767022302238793
+A3,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5136911935662055
+A3,3,-1,weighted_overlap,context,phenomena,Premise Diversity,0.52314282288896
+A3,3,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5209631451101876
+A3,3,-1,weighted_overlap,context,phenomena,Thematic Match,0.23537368097978037
+A3,4,-1,actual,context,phenomena,Conclusion Typicality,0.6002024218765567
+A3,4,-1,actual,context,phenomena,Monotonicity,0.5545680923040023
+A3,4,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6350853505729949
+A3,4,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5001602768093759
+A3,4,-1,actual,context,phenomena,Premise Diversity,0.5899915711265791
+A3,4,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5488342959313235
+A3,4,-1,actual,context,phenomena,Thematic Match,0.5912036186396299
+A3,4,-1,noisy,context,phenomena,Conclusion Typicality,0.6065996248548325
+A3,4,-1,noisy,context,phenomena,Monotonicity,0.5527276991542878
+A3,4,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5616561085350014
+A3,4,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.501277187507799
+A3,4,-1,noisy,context,phenomena,Premise Diversity,0.5951968391773624
+A3,4,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5421088176408728
+A3,4,-1,noisy,context,phenomena,Thematic Match,0.5256379695751828
+A3,4,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7464962932722395
+A3,4,-1,raw_overlap,context,phenomena,Monotonicity,0.7276375700901118
+A3,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.667247161063576
+A3,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7263540700950514
+A3,4,-1,raw_overlap,context,phenomena,Premise Diversity,0.7336232172977868
+A3,4,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.731809740277585
+A3,4,-1,raw_overlap,context,phenomena,Thematic Match,0.46799980031031135
+A3,4,-1,uniform,context,phenomena,Conclusion Typicality,0.8324802465809201
+A3,4,-1,uniform,context,phenomena,Monotonicity,0.7594028694379816
+A3,4,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7531422358489619
+A3,4,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7407552968961587
+A3,4,-1,uniform,context,phenomena,Premise Diversity,0.8168095364803221
+A3,4,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7331085803776883
+A3,4,-1,uniform,context,phenomena,Thematic Match,0.7028709338234581
+A3,4,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5566226378673849
+A3,4,-1,weighted_overlap,context,phenomena,Monotonicity,0.5396785254409308
+A3,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4979700553723906
+A3,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5403907282868105
+A3,4,-1,weighted_overlap,context,phenomena,Premise Diversity,0.561795210285315
+A3,4,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5421113374471598
+A3,4,-1,weighted_overlap,context,phenomena,Thematic Match,0.2522901348380544
+A4,0,-1,actual,context,phenomena,Conclusion Typicality,0.4746249406860725
+A4,0,-1,actual,context,phenomena,Monotonicity,0.4316785463312274
+A4,0,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.5192794030701696
+A4,0,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.37675068335163703
+A4,0,-1,actual,context,phenomena,Premise Diversity,0.4846095732285678
+A4,0,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.42484784929208386
+A4,0,-1,actual,context,phenomena,Thematic Match,0.3759072782554973
+A4,0,-1,noisy,context,phenomena,Conclusion Typicality,0.47949188182842434
+A4,0,-1,noisy,context,phenomena,Monotonicity,0.4310609374396794
+A4,0,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.4577806945967512
+A4,0,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.37787632985018027
+A4,0,-1,noisy,context,phenomena,Premise Diversity,0.4882395781286578
+A4,0,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.4207951561291627
+A4,0,-1,noisy,context,phenomena,Thematic Match,0.34355186757498407
+A4,0,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.6464169093982888
+A4,0,-1,raw_overlap,context,phenomena,Monotonicity,0.6138809023976639
+A4,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5704883097268759
+A4,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6173705092745246
+A4,0,-1,raw_overlap,context,phenomena,Premise Diversity,0.6306665367352687
+A4,0,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6238184422241069
+A4,0,-1,raw_overlap,context,phenomena,Thematic Match,0.4312943636307249
+A4,0,-1,uniform,context,phenomena,Conclusion Typicality,0.7557083798264994
+A4,0,-1,uniform,context,phenomena,Monotonicity,0.6623627995513048
+A4,0,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.6630430892802045
+A4,0,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6402807056080286
+A4,0,-1,uniform,context,phenomena,Premise Diversity,0.7528216860643248
+A4,0,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6259580830588309
+A4,0,-1,uniform,context,phenomena,Thematic Match,0.591808105918439
+A4,0,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.46218197906513725
+A4,0,-1,weighted_overlap,context,phenomena,Monotonicity,0.42050221265070775
+A4,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.3896289072048073
+A4,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.41727134022001405
+A4,0,-1,weighted_overlap,context,phenomena,Premise Diversity,0.461448091275187
+A4,0,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.41962616115946566
+A4,0,-1,weighted_overlap,context,phenomena,Thematic Match,0.24127454485602232
+A4,0,0,neural,context,phenomena,Conclusion Typicality,0.5371642518909037
+A4,0,0,neural,context,phenomena,Monotonicity,0.4619095704356433
+A4,0,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.4362636675620649
+A4,0,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.42471568716854013
+A4,0,0,neural,context,phenomena,Premise Diversity,0.542937311069956
+A4,0,0,neural,context,phenomena,Premise-Conclusion Similarity,0.4377653307106623
+A4,0,0,neural,context,phenomena,Thematic Match,0.3200703649378798
+A4,0,1,neural,context,phenomena,Conclusion Typicality,0.6371619724219082
+A4,0,1,neural,context,phenomena,Monotonicity,0.5353161785652504
+A4,0,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.49557270067898607
+A4,0,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.478072848851392
+A4,0,1,neural,context,phenomena,Premise Diversity,0.6667226757382446
+A4,0,1,neural,context,phenomena,Premise-Conclusion Similarity,0.48760988109995246
+A4,0,1,neural,context,phenomena,Thematic Match,0.3927610530037916
+A4,0,2,neural,context,phenomena,Conclusion Typicality,0.6261780914296774
+A4,0,2,neural,context,phenomena,Monotonicity,0.5226999187713212
+A4,0,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.4856553883897484
+A4,0,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.48624616389006814
+A4,0,2,neural,context,phenomena,Premise Diversity,0.6513107233736699
+A4,0,2,neural,context,phenomena,Premise-Conclusion Similarity,0.4944921361831014
+A4,0,2,neural,context,phenomena,Thematic Match,0.38641039595321297
+A4,0,3,neural,context,phenomena,Conclusion Typicality,0.5935639453760589
+A4,0,3,neural,context,phenomena,Monotonicity,0.4812076991978795
+A4,0,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.4732673390887891
+A4,0,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.44548806430758275
+A4,0,3,neural,context,phenomena,Premise Diversity,0.6193137706098396
+A4,0,3,neural,context,phenomena,Premise-Conclusion Similarity,0.47144151220104163
+A4,0,3,neural,context,phenomena,Thematic Match,0.38566429112475364
+A4,1,-1,actual,context,phenomena,Conclusion Typicality,0.46006513588600656
+A4,1,-1,actual,context,phenomena,Monotonicity,0.4379253938602247
+A4,1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.5216757983147648
+A4,1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3857197492779112
+A4,1,-1,actual,context,phenomena,Premise Diversity,0.49956865852181476
+A4,1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.43258756276786714
+A4,1,-1,actual,context,phenomena,Thematic Match,0.39379618122608945
+A4,1,-1,noisy,context,phenomena,Conclusion Typicality,0.4652697020048513
+A4,1,-1,noisy,context,phenomena,Monotonicity,0.4373052400034846
+A4,1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.4643449229033616
+A4,1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.3861752318351856
+A4,1,-1,noisy,context,phenomena,Premise Diversity,0.5018960194204415
+A4,1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.42805397711260224
+A4,1,-1,noisy,context,phenomena,Thematic Match,0.3613532405637659
+A4,1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.645707351384065
+A4,1,-1,raw_overlap,context,phenomena,Monotonicity,0.6108838934275226
+A4,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5656897928299179
+A4,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6092909152782982
+A4,1,-1,raw_overlap,context,phenomena,Premise Diversity,0.6238051288385428
+A4,1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6180407405514554
+A4,1,-1,raw_overlap,context,phenomena,Thematic Match,0.45539140242420645
+A4,1,-1,uniform,context,phenomena,Conclusion Typicality,0.744349461446688
+A4,1,-1,uniform,context,phenomena,Monotonicity,0.6578253111661433
+A4,1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.654006337229166
+A4,1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6276997440785735
+A4,1,-1,uniform,context,phenomena,Premise Diversity,0.7363700381363086
+A4,1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6197235825619265
+A4,1,-1,uniform,context,phenomena,Thematic Match,0.6108304821100109
+A4,1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.46401657135574137
+A4,1,-1,weighted_overlap,context,phenomena,Monotonicity,0.42517683025913683
+A4,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.3918331807949232
+A4,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4228011918690896
+A4,1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.4542803587404943
+A4,1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.4273690824343748
+A4,1,-1,weighted_overlap,context,phenomena,Thematic Match,0.2652918471580544
+A4,1,0,neural,context,phenomena,Conclusion Typicality,0.6851884124865288
+A4,1,0,neural,context,phenomena,Monotonicity,0.5746224109968501
+A4,1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5338941513615698
+A4,1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.5258985469994394
+A4,1,0,neural,context,phenomena,Premise Diversity,0.6860917092459958
+A4,1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.49969359307962813
+A4,1,0,neural,context,phenomena,Thematic Match,0.4756010754531689
+A4,1,1,neural,context,phenomena,Conclusion Typicality,0.6160616313141473
+A4,1,1,neural,context,phenomena,Monotonicity,0.5161906027958352
+A4,1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.47666967111533143
+A4,1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.4653770370973477
+A4,1,1,neural,context,phenomena,Premise Diversity,0.6307408942903897
+A4,1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.483090725826841
+A4,1,1,neural,context,phenomena,Thematic Match,0.3633059586084366
+A4,1,2,neural,context,phenomena,Conclusion Typicality,0.5728731950143582
+A4,1,2,neural,context,phenomena,Monotonicity,0.47131098772511415
+A4,1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.4341966544344121
+A4,1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.4296399888732118
+A4,1,2,neural,context,phenomena,Premise Diversity,0.5729911200436597
+A4,1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.43272385482215187
+A4,1,2,neural,context,phenomena,Thematic Match,0.3890044565589017
+A4,1,3,neural,context,phenomena,Conclusion Typicality,0.6211103166716037
+A4,1,3,neural,context,phenomena,Monotonicity,0.515188105087331
+A4,1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5003514488658343
+A4,1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.4658017397314529
+A4,1,3,neural,context,phenomena,Premise Diversity,0.6564258176197366
+A4,1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.49212717511736365
+A4,1,3,neural,context,phenomena,Thematic Match,0.39769827196066204
+A4,2,-1,actual,context,phenomena,Conclusion Typicality,0.4820967641559619
+A4,2,-1,actual,context,phenomena,Monotonicity,0.4359451080912304
+A4,2,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.5254179244096042
+A4,2,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.37766346160808195
+A4,2,-1,actual,context,phenomena,Premise Diversity,0.4784373812688476
+A4,2,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.4350671516761521
+A4,2,-1,actual,context,phenomena,Thematic Match,0.37752800561621397
+A4,2,-1,noisy,context,phenomena,Conclusion Typicality,0.4853541315515242
+A4,2,-1,noisy,context,phenomena,Monotonicity,0.4355161246853544
+A4,2,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.46631761731981985
+A4,2,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.3784182761226409
+A4,2,-1,noisy,context,phenomena,Premise Diversity,0.48206550874319243
+A4,2,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.4305112190894228
+A4,2,-1,noisy,context,phenomena,Thematic Match,0.3494422317869157
+A4,2,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.6473330854065026
+A4,2,-1,raw_overlap,context,phenomena,Monotonicity,0.6111773524881835
+A4,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5715148930725661
+A4,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6119997682231506
+A4,2,-1,raw_overlap,context,phenomena,Premise Diversity,0.632009804462937
+A4,2,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6213829026600397
+A4,2,-1,raw_overlap,context,phenomena,Thematic Match,0.42734350509122865
+A4,2,-1,uniform,context,phenomena,Conclusion Typicality,0.7551470549939906
+A4,2,-1,uniform,context,phenomena,Monotonicity,0.659836761851929
+A4,2,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.6638566457029321
+A4,2,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6307813344532962
+A4,2,-1,uniform,context,phenomena,Premise Diversity,0.7312144300503758
+A4,2,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6239276246490216
+A4,2,-1,uniform,context,phenomena,Thematic Match,0.5677236394605313
+A4,2,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.46037299166968426
+A4,2,-1,weighted_overlap,context,phenomena,Monotonicity,0.4170958188070384
+A4,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.3932320845016392
+A4,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.41637714679095733
+A4,2,-1,weighted_overlap,context,phenomena,Premise Diversity,0.4745553460244903
+A4,2,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.42754757898717305
+A4,2,-1,weighted_overlap,context,phenomena,Thematic Match,0.2514581685197861
+A4,2,0,neural,context,phenomena,Conclusion Typicality,0.5250850052394793
+A4,2,0,neural,context,phenomena,Monotonicity,0.43200497945823463
+A4,2,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.41408678198225085
+A4,2,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.3845039279085933
+A4,2,0,neural,context,phenomena,Premise Diversity,0.5169665804984639
+A4,2,0,neural,context,phenomena,Premise-Conclusion Similarity,0.3949240810240839
+A4,2,0,neural,context,phenomena,Thematic Match,0.3076966302245821
+A4,2,1,neural,context,phenomena,Conclusion Typicality,0.7278858587706757
+A4,2,1,neural,context,phenomena,Monotonicity,0.6135100373199064
+A4,2,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5668420569620669
+A4,2,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.5604935297018661
+A4,2,1,neural,context,phenomena,Premise Diversity,0.7395961376258275
+A4,2,1,neural,context,phenomena,Premise-Conclusion Similarity,0.5471459352577099
+A4,2,1,neural,context,phenomena,Thematic Match,0.5006111355133207
+A4,2,2,neural,context,phenomena,Conclusion Typicality,0.6500312786748899
+A4,2,2,neural,context,phenomena,Monotonicity,0.5462462085700455
+A4,2,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5169674734614198
+A4,2,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5060279288518987
+A4,2,2,neural,context,phenomena,Premise Diversity,0.6592622903790709
+A4,2,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5040729351184997
+A4,2,2,neural,context,phenomena,Thematic Match,0.46920094506595816
+A4,2,3,neural,context,phenomena,Conclusion Typicality,0.5724087482296707
+A4,2,3,neural,context,phenomena,Monotonicity,0.46035354574217546
+A4,2,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.46162594738588203
+A4,2,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.41348136544134306
+A4,2,3,neural,context,phenomena,Premise Diversity,0.5987556064772239
+A4,2,3,neural,context,phenomena,Premise-Conclusion Similarity,0.4339884163715355
+A4,2,3,neural,context,phenomena,Thematic Match,0.3221288742921357
+A4,3,-1,actual,context,phenomena,Conclusion Typicality,0.4831124244185472
+A4,3,-1,actual,context,phenomena,Monotonicity,0.42880921609382117
+A4,3,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.5184370673343166
+A4,3,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3753863757649929
+A4,3,-1,actual,context,phenomena,Premise Diversity,0.4879149957970623
+A4,3,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.433864285295353
+A4,3,-1,actual,context,phenomena,Thematic Match,0.3716616394358956
+A4,3,-1,noisy,context,phenomena,Conclusion Typicality,0.48743096640168126
+A4,3,-1,noisy,context,phenomena,Monotonicity,0.4281583302125916
+A4,3,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.45777369955317476
+A4,3,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.37673029759078447
+A4,3,-1,noisy,context,phenomena,Premise Diversity,0.48996185984001206
+A4,3,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.42957427258027603
+A4,3,-1,noisy,context,phenomena,Thematic Match,0.33891967288611985
+A4,3,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.6448412345798905
+A4,3,-1,raw_overlap,context,phenomena,Monotonicity,0.6068455533712075
+A4,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5649872019562165
+A4,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.6088086857557925
+A4,3,-1,raw_overlap,context,phenomena,Premise Diversity,0.6209590338426941
+A4,3,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6150865684703435
+A4,3,-1,raw_overlap,context,phenomena,Thematic Match,0.4314016042059199
+A4,3,-1,uniform,context,phenomena,Conclusion Typicality,0.7477971835043824
+A4,3,-1,uniform,context,phenomena,Monotonicity,0.6545721385396395
+A4,3,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.6550365608565284
+A4,3,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6243649592980202
+A4,3,-1,uniform,context,phenomena,Premise Diversity,0.7336884180108333
+A4,3,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6181888926569312
+A4,3,-1,uniform,context,phenomena,Thematic Match,0.5620792219508243
+A4,3,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.46266362809372974
+A4,3,-1,weighted_overlap,context,phenomena,Monotonicity,0.4192280371445809
+A4,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.39251476006221964
+A4,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4200743213147006
+A4,3,-1,weighted_overlap,context,phenomena,Premise Diversity,0.4539961716732779
+A4,3,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.4265624911097388
+A4,3,-1,weighted_overlap,context,phenomena,Thematic Match,0.2616102589186629
+A4,4,-1,actual,context,phenomena,Conclusion Typicality,0.4816813561757936
+A4,4,-1,actual,context,phenomena,Monotonicity,0.44259658664858653
+A4,4,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.5115355437403318
+A4,4,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.37605490713639245
+A4,4,-1,actual,context,phenomena,Premise Diversity,0.5171423121049693
+A4,4,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.42594650054416805
+A4,4,-1,actual,context,phenomena,Thematic Match,0.38341427073967227
+A4,4,-1,noisy,context,phenomena,Conclusion Typicality,0.48526987497439483
+A4,4,-1,noisy,context,phenomena,Monotonicity,0.4412761707674606
+A4,4,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.4535321538960321
+A4,4,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.3769866153509364
+A4,4,-1,noisy,context,phenomena,Premise Diversity,0.5191584307260071
+A4,4,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.42164818986551084
+A4,4,-1,noisy,context,phenomena,Thematic Match,0.3522827735407375
+A4,4,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.6411881055747636
+A4,4,-1,raw_overlap,context,phenomena,Monotonicity,0.6060380199066691
+A4,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5584463430361434
+A4,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.609176623279148
+A4,4,-1,raw_overlap,context,phenomena,Premise Diversity,0.6194571550748633
+A4,4,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.6111909028086626
+A4,4,-1,raw_overlap,context,phenomena,Thematic Match,0.4369457775849237
+A4,4,-1,uniform,context,phenomena,Conclusion Typicality,0.7429702814921592
+A4,4,-1,uniform,context,phenomena,Monotonicity,0.6558019215535524
+A4,4,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.6448359605667188
+A4,4,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.6277665926693635
+A4,4,-1,uniform,context,phenomena,Premise Diversity,0.738356267673437
+A4,4,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.6133451963560866
+A4,4,-1,uniform,context,phenomena,Thematic Match,0.5933649562143835
+A4,4,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4590270519861789
+A4,4,-1,weighted_overlap,context,phenomena,Monotonicity,0.41945742197224156
+A4,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.38248811503818797
+A4,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4168493666050877
+A4,4,-1,weighted_overlap,context,phenomena,Premise Diversity,0.45699155373604217
+A4,4,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.4207442433130029
+A4,4,-1,weighted_overlap,context,phenomena,Thematic Match,0.24913478476178055
+A5,0,-1,actual,context,phenomena,Conclusion Typicality,0.6248883265694513
+A5,0,-1,actual,context,phenomena,Monotonicity,0.5963683001611044
+A5,0,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6500779353439883
+A5,0,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5388775630106117
+A5,0,-1,actual,context,phenomena,Premise Diversity,0.6475802436750557
+A5,0,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5949722587712664
+A5,0,-1,actual,context,phenomena,Thematic Match,0.6325444608121333
+A5,0,-1,noisy,context,phenomena,Conclusion Typicality,0.6304395769589713
+A5,0,-1,noisy,context,phenomena,Monotonicity,0.5942980222806916
+A5,0,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5763981422388795
+A5,0,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5395635374611009
+A5,0,-1,noisy,context,phenomena,Premise Diversity,0.6537997437462798
+A5,0,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.587083160268402
+A5,0,-1,noisy,context,phenomena,Thematic Match,0.5586154091392007
+A5,0,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7838234141204975
+A5,0,-1,raw_overlap,context,phenomena,Monotonicity,0.7625991934408195
+A5,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6910746685279358
+A5,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7654825805206884
+A5,0,-1,raw_overlap,context,phenomena,Premise Diversity,0.7790959818142943
+A5,0,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7688327797807911
+A5,0,-1,raw_overlap,context,phenomena,Thematic Match,0.45271920991994624
+A5,0,-1,uniform,context,phenomena,Conclusion Typicality,0.8526717976459022
+A5,0,-1,uniform,context,phenomena,Monotonicity,0.7947003629660734
+A5,0,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7722588040353034
+A5,0,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7836441221117767
+A5,0,-1,uniform,context,phenomena,Premise Diversity,0.8530583656751193
+A5,0,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7756730365328804
+A5,0,-1,uniform,context,phenomena,Thematic Match,0.7035865779719469
+A5,0,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.598544128566964
+A5,0,-1,weighted_overlap,context,phenomena,Monotonicity,0.5791095868652895
+A5,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5122517539118883
+A5,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5724845684836356
+A5,0,-1,weighted_overlap,context,phenomena,Premise Diversity,0.6038139611985789
+A5,0,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5802384226664012
+A5,0,-1,weighted_overlap,context,phenomena,Thematic Match,0.24518204081342013
+A5,0,0,neural,context,phenomena,Conclusion Typicality,0.7298785030561352
+A5,0,0,neural,context,phenomena,Monotonicity,0.6806149947595723
+A5,0,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6206345287355899
+A5,0,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6227279610188745
+A5,0,0,neural,context,phenomena,Premise Diversity,0.7593091432945226
+A5,0,0,neural,context,phenomena,Premise-Conclusion Similarity,0.6361548082999475
+A5,0,0,neural,context,phenomena,Thematic Match,0.5079838727428755
+A5,0,1,neural,context,phenomena,Conclusion Typicality,0.6980350948168993
+A5,0,1,neural,context,phenomena,Monotonicity,0.6449362402649742
+A5,0,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5986520216097485
+A5,0,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.5771527852049172
+A5,0,1,neural,context,phenomena,Premise Diversity,0.7204662318416569
+A5,0,1,neural,context,phenomena,Premise-Conclusion Similarity,0.6034599909480528
+A5,0,1,neural,context,phenomena,Thematic Match,0.48711378835050595
+A5,0,2,neural,context,phenomena,Conclusion Typicality,0.7303345090256551
+A5,0,2,neural,context,phenomena,Monotonicity,0.6521428890678213
+A5,0,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6149069220146612
+A5,0,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.608355884660608
+A5,0,2,neural,context,phenomena,Premise Diversity,0.7375145702365975
+A5,0,2,neural,context,phenomena,Premise-Conclusion Similarity,0.6053871188680475
+A5,0,2,neural,context,phenomena,Thematic Match,0.591727757020112
+A5,0,3,neural,context,phenomena,Conclusion Typicality,0.7735835717466002
+A5,0,3,neural,context,phenomena,Monotonicity,0.6908733291016456
+A5,0,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6723674282384778
+A5,0,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.6484603409386772
+A5,0,3,neural,context,phenomena,Premise Diversity,0.785545255422704
+A5,0,3,neural,context,phenomena,Premise-Conclusion Similarity,0.6643170163662302
+A5,0,3,neural,context,phenomena,Thematic Match,0.5813029790887971
+A5,1,-1,actual,context,phenomena,Conclusion Typicality,0.5985056090340453
+A5,1,-1,actual,context,phenomena,Monotonicity,0.5695948124818544
+A5,1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6597350662584801
+A5,1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.511298569329469
+A5,1,-1,actual,context,phenomena,Premise Diversity,0.5942438994333372
+A5,1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5688452386571559
+A5,1,-1,actual,context,phenomena,Thematic Match,0.6406701706107109
+A5,1,-1,noisy,context,phenomena,Conclusion Typicality,0.6051376878488881
+A5,1,-1,noisy,context,phenomena,Monotonicity,0.5688715421244608
+A5,1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5798156414476543
+A5,1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5130846331825734
+A5,1,-1,noisy,context,phenomena,Premise Diversity,0.601241104269844
+A5,1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5625852230562555
+A5,1,-1,noisy,context,phenomena,Thematic Match,0.5626207756600048
+A5,1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7765928409236552
+A5,1,-1,raw_overlap,context,phenomena,Monotonicity,0.7559090739277499
+A5,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6964951680472263
+A5,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7618955565490564
+A5,1,-1,raw_overlap,context,phenomena,Premise Diversity,0.7645662872807858
+A5,1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7672851917202277
+A5,1,-1,raw_overlap,context,phenomena,Thematic Match,0.44133814115071246
+A5,1,-1,uniform,context,phenomena,Conclusion Typicality,0.846731191931419
+A5,1,-1,uniform,context,phenomena,Monotonicity,0.7897932308181776
+A5,1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7833012355199279
+A5,1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7792304375937565
+A5,1,-1,uniform,context,phenomena,Premise Diversity,0.8352555734914419
+A5,1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7703013716681489
+A5,1,-1,uniform,context,phenomena,Thematic Match,0.7069095263402932
+A5,1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5682383637148596
+A5,1,-1,weighted_overlap,context,phenomena,Monotonicity,0.5545251414168006
+A5,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5199350713653522
+A5,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5553423792244105
+A5,1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5789766291957469
+A5,1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5627104634850738
+A5,1,-1,weighted_overlap,context,phenomena,Thematic Match,0.2262763859530688
+A5,1,0,neural,context,phenomena,Conclusion Typicality,0.7452356845722983
+A5,1,0,neural,context,phenomena,Monotonicity,0.6641013415279329
+A5,1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6192937946452663
+A5,1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6227549476282018
+A5,1,0,neural,context,phenomena,Premise Diversity,0.7392093227428382
+A5,1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.6188270282060583
+A5,1,0,neural,context,phenomena,Thematic Match,0.5724405395745458
+A5,1,1,neural,context,phenomena,Conclusion Typicality,0.6890557571390686
+A5,1,1,neural,context,phenomena,Monotonicity,0.6332031383132892
+A5,1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.597129834716198
+A5,1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.568667993078166
+A5,1,1,neural,context,phenomena,Premise Diversity,0.7124442978645019
+A5,1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.5928626471322669
+A5,1,1,neural,context,phenomena,Thematic Match,0.5214375106916569
+A5,1,2,neural,context,phenomena,Conclusion Typicality,0.6719879821429665
+A5,1,2,neural,context,phenomena,Monotonicity,0.6065836925049649
+A5,1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.5776015705486688
+A5,1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.5571027271218746
+A5,1,2,neural,context,phenomena,Premise Diversity,0.6664015722127307
+A5,1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5806699691816537
+A5,1,2,neural,context,phenomena,Thematic Match,0.45311626587091747
+A5,1,3,neural,context,phenomena,Conclusion Typicality,0.7475268686312506
+A5,1,3,neural,context,phenomena,Monotonicity,0.6741812514233674
+A5,1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6656003257099065
+A5,1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.6398025488019286
+A5,1,3,neural,context,phenomena,Premise Diversity,0.7645246968665781
+A5,1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.6488769114270662
+A5,1,3,neural,context,phenomena,Thematic Match,0.585264051317118
+A5,2,-1,actual,context,phenomena,Conclusion Typicality,0.6410947098387677
+A5,2,-1,actual,context,phenomena,Monotonicity,0.6114739660590517
+A5,2,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6599412264568488
+A5,2,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5250191513082215
+A5,2,-1,actual,context,phenomena,Premise Diversity,0.6323736491796559
+A5,2,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5758509515245177
+A5,2,-1,actual,context,phenomena,Thematic Match,0.6488970228552468
+A5,2,-1,noisy,context,phenomena,Conclusion Typicality,0.6476683125014931
+A5,2,-1,noisy,context,phenomena,Monotonicity,0.6084279145067888
+A5,2,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.579933039015812
+A5,2,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5258949616174367
+A5,2,-1,noisy,context,phenomena,Premise Diversity,0.6393855236065321
+A5,2,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5679610074772032
+A5,2,-1,noisy,context,phenomena,Thematic Match,0.5626667375080799
+A5,2,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7857531143135004
+A5,2,-1,raw_overlap,context,phenomena,Monotonicity,0.766174934106444
+A5,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6920016032199049
+A5,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7711386250726824
+A5,2,-1,raw_overlap,context,phenomena,Premise Diversity,0.7858175162925765
+A5,2,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7666841471403116
+A5,2,-1,raw_overlap,context,phenomena,Thematic Match,0.44663405774550147
+A5,2,-1,uniform,context,phenomena,Conclusion Typicality,0.8571615469687194
+A5,2,-1,uniform,context,phenomena,Monotonicity,0.7995480115312031
+A5,2,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.774011989258265
+A5,2,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7852198083680735
+A5,2,-1,uniform,context,phenomena,Premise Diversity,0.8495520169359211
+A5,2,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7679870443533153
+A5,2,-1,uniform,context,phenomena,Thematic Match,0.719350888818558
+A5,2,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5940177333096622
+A5,2,-1,weighted_overlap,context,phenomena,Monotonicity,0.5743987137285224
+A5,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.517475522446351
+A5,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5756528718030591
+A5,2,-1,weighted_overlap,context,phenomena,Premise Diversity,0.6142739372993811
+A5,2,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5707636646778947
+A5,2,-1,weighted_overlap,context,phenomena,Thematic Match,0.2491686587482382
+A5,2,0,neural,context,phenomena,Conclusion Typicality,0.7954746202770693
+A5,2,0,neural,context,phenomena,Monotonicity,0.7191517231985927
+A5,2,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6500897161483016
+A5,2,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.6742918204599815
+A5,2,0,neural,context,phenomena,Premise Diversity,0.8149931567247545
+A5,2,0,neural,context,phenomena,Premise-Conclusion Similarity,0.6362613904799266
+A5,2,0,neural,context,phenomena,Thematic Match,0.6303097873855068
+A5,2,1,neural,context,phenomena,Conclusion Typicality,0.7540510578645558
+A5,2,1,neural,context,phenomena,Monotonicity,0.6921476307754398
+A5,2,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.646614208219511
+A5,2,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.6303898254618537
+A5,2,1,neural,context,phenomena,Premise Diversity,0.7862079206637437
+A5,2,1,neural,context,phenomena,Premise-Conclusion Similarity,0.6296984392028411
+A5,2,1,neural,context,phenomena,Thematic Match,0.5688784208286292
+A5,2,2,neural,context,phenomena,Conclusion Typicality,0.6913412417173673
+A5,2,2,neural,context,phenomena,Monotonicity,0.638968575798662
+A5,2,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6045862436404098
+A5,2,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.6020643121670668
+A5,2,2,neural,context,phenomena,Premise Diversity,0.6863773315935264
+A5,2,2,neural,context,phenomena,Premise-Conclusion Similarity,0.5999678656832589
+A5,2,2,neural,context,phenomena,Thematic Match,0.4845913058501938
+A5,2,3,neural,context,phenomena,Conclusion Typicality,0.8216455937309269
+A5,2,3,neural,context,phenomena,Monotonicity,0.71335958677562
+A5,2,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.6813654733488398
+A5,2,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.6782314422474418
+A5,2,3,neural,context,phenomena,Premise Diversity,0.8457194757813808
+A5,2,3,neural,context,phenomena,Premise-Conclusion Similarity,0.6502701641394965
+A5,2,3,neural,context,phenomena,Thematic Match,0.6628878825948795
+A5,3,-1,actual,context,phenomena,Conclusion Typicality,0.6157454333693079
+A5,3,-1,actual,context,phenomena,Monotonicity,0.5893754608611548
+A5,3,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.6516594606299998
+A5,3,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.4967347432429772
+A5,3,-1,actual,context,phenomena,Premise Diversity,0.601237255954105
+A5,3,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.561431559037815
+A5,3,-1,actual,context,phenomena,Thematic Match,0.6614188830298126
+A5,3,-1,noisy,context,phenomena,Conclusion Typicality,0.622981900762781
+A5,3,-1,noisy,context,phenomena,Monotonicity,0.5875905187047542
+A5,3,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5730673373089176
+A5,3,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.4988381522410068
+A5,3,-1,noisy,context,phenomena,Premise Diversity,0.6095699672543533
+A5,3,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5539407162809545
+A5,3,-1,noisy,context,phenomena,Thematic Match,0.5839527692839143
+A5,3,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7695089539401314
+A5,3,-1,raw_overlap,context,phenomena,Monotonicity,0.7490762739578868
+A5,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6826914192207858
+A5,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.749117041835328
+A5,3,-1,raw_overlap,context,phenomena,Premise Diversity,0.7575372265759209
+A5,3,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.750440489858799
+A5,3,-1,raw_overlap,context,phenomena,Thematic Match,0.4587424864924972
+A5,3,-1,uniform,context,phenomena,Conclusion Typicality,0.8458934115553365
+A5,3,-1,uniform,context,phenomena,Monotonicity,0.7883067480412512
+A5,3,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7752292488036381
+A5,3,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7706948524929699
+A5,3,-1,uniform,context,phenomena,Premise Diversity,0.8379864044641241
+A5,3,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7544759936317271
+A5,3,-1,uniform,context,phenomena,Thematic Match,0.7275535972967188
+A5,3,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5684858751858984
+A5,3,-1,weighted_overlap,context,phenomena,Monotonicity,0.5487790675548316
+A5,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.5000322867561328
+A5,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5389325771868898
+A5,3,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5805487351633953
+A5,3,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5458127957420162
+A5,3,-1,weighted_overlap,context,phenomena,Thematic Match,0.24197928611738753
+A5,4,-1,actual,context,phenomena,Conclusion Typicality,0.6270293933710137
+A5,4,-1,actual,context,phenomena,Monotonicity,0.5928379164588494
+A5,4,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.673061954951204
+A5,4,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.5235379685636526
+A5,4,-1,actual,context,phenomena,Premise Diversity,0.6114077828143064
+A5,4,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.5822963645217585
+A5,4,-1,actual,context,phenomena,Thematic Match,0.6324186138099501
+A5,4,-1,noisy,context,phenomena,Conclusion Typicality,0.6360482246036062
+A5,4,-1,noisy,context,phenomena,Monotonicity,0.591753356274323
+A5,4,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.5900670796704935
+A5,4,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.5251093604996002
+A5,4,-1,noisy,context,phenomena,Premise Diversity,0.618357082322156
+A5,4,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.5746123947227271
+A5,4,-1,noisy,context,phenomena,Thematic Match,0.5563029898429581
+A5,4,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.7801226631948102
+A5,4,-1,raw_overlap,context,phenomena,Monotonicity,0.75127112455132
+A5,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.6936858578513246
+A5,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.7625672470853931
+A5,4,-1,raw_overlap,context,phenomena,Premise Diversity,0.7598939233734474
+A5,4,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.7624250929004571
+A5,4,-1,raw_overlap,context,phenomena,Thematic Match,0.45074419674358707
+A5,4,-1,uniform,context,phenomena,Conclusion Typicality,0.8456614305672137
+A5,4,-1,uniform,context,phenomena,Monotonicity,0.7835587749049253
+A5,4,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.7867233683074435
+A5,4,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.7759705591232665
+A5,4,-1,uniform,context,phenomena,Premise Diversity,0.8345998613404959
+A5,4,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.7656088430663529
+A5,4,-1,uniform,context,phenomena,Thematic Match,0.7112698755674144
+A5,4,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.5965338919217414
+A5,4,-1,weighted_overlap,context,phenomena,Monotonicity,0.5671226344540301
+A5,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.520201915769404
+A5,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.5734868815801634
+A5,4,-1,weighted_overlap,context,phenomena,Premise Diversity,0.5859283991823684
+A5,4,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.5715963857475892
+A5,4,-1,weighted_overlap,context,phenomena,Thematic Match,0.25342760286444
+B0,-1,-1,actual,context,phenomena,Conclusion Typicality,0.38762080224538314
+B0,-1,-1,actual,context,phenomena,Monotonicity,0.36751254129870325
+B0,-1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.44989334290254124
+B0,-1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3101838799659967
+B0,-1,-1,actual,context,phenomena,Premise Diversity,0.37471646220225835
+B0,-1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.3738899643089875
+B0,-1,-1,actual,context,phenomena,Thematic Match,0.27586678871563497
+B0,-1,-1,noisy,context,phenomena,Conclusion Typicality,0.39915839846256734
+B0,-1,-1,noisy,context,phenomena,Monotonicity,0.3699195052444248
+B0,-1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.34694523939079297
+B0,-1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.31368759941528446
+B0,-1,-1,noisy,context,phenomena,Premise Diversity,0.38479896126346447
+B0,-1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.3697772954280178
+B0,-1,-1,noisy,context,phenomena,Thematic Match,0.2238854267731985
+B0,-1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5372966216131747
+B0,-1,-1,raw_overlap,context,phenomena,Monotonicity,0.5010711847156686
+B0,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.43791035835193287
+B0,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.48176840033332197
+B0,-1,-1,raw_overlap,context,phenomena,Premise Diversity,0.5184120845421106
+B0,-1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.48938640173184583
+B0,-1,-1,raw_overlap,context,phenomena,Thematic Match,0.20477138504114453
+B0,-1,-1,uniform,context,phenomena,Conclusion Typicality,0.6187172735200345
+B0,-1,-1,uniform,context,phenomena,Monotonicity,0.5363698833378869
+B0,-1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5652305904741337
+B0,-1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.4942451853285799
+B0,-1,-1,uniform,context,phenomena,Premise Diversity,0.5936027110797155
+B0,-1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4972966712655373
+B0,-1,-1,uniform,context,phenomena,Thematic Match,0.3675184902497219
+B0,-1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4159362081168913
+B0,-1,-1,weighted_overlap,context,phenomena,Monotonicity,0.3788545369105058
+B0,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.3293156628502877
+B0,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.35664805975664987
+B0,-1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.4086905433391223
+B0,-1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.3655525952904653
+B0,-1,-1,weighted_overlap,context,phenomena,Thematic Match,0.13278971607748588
+B0,-1,0,neural,context,phenomena,Conclusion Typicality,0.4157723022144637
+B0,-1,0,neural,context,phenomena,Monotonicity,0.3608363491338752
+B0,-1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.31966046208288734
+B0,-1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.30297605677838363
+B0,-1,0,neural,context,phenomena,Premise Diversity,0.4053697883392602
+B0,-1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.34074316812098226
+B0,-1,0,neural,context,phenomena,Thematic Match,0.16761648519079045
+B0,-1,1,neural,context,phenomena,Conclusion Typicality,0.6020815706925114
+B0,-1,1,neural,context,phenomena,Monotonicity,0.46285603473711007
+B0,-1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.40541507232705704
+B0,-1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.4136806860552467
+B0,-1,1,neural,context,phenomena,Premise Diversity,0.5969558931383921
+B0,-1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.3969262723045606
+B0,-1,1,neural,context,phenomena,Thematic Match,0.3051469278020397
+B0,-1,2,neural,context,phenomena,Conclusion Typicality,0.377752466114691
+B0,-1,2,neural,context,phenomena,Monotonicity,0.3077756564202223
+B0,-1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.28462420726268867
+B0,-1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.2597367153788007
+B0,-1,2,neural,context,phenomena,Premise Diversity,0.38101535661261365
+B0,-1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.2970781465994215
+B0,-1,2,neural,context,phenomena,Thematic Match,0.134193239668068
+B0,-1,3,neural,context,phenomena,Conclusion Typicality,0.5423993120715201
+B0,-1,3,neural,context,phenomena,Monotonicity,0.43089815306870255
+B0,-1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.3787083232205497
+B0,-1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.3657057471814628
+B0,-1,3,neural,context,phenomena,Premise Diversity,0.5555095477593193
+B0,-1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.39757172843142985
+B0,-1,3,neural,context,phenomena,Thematic Match,0.2512732816207916
+B1,0,-1,actual,context,phenomena,Conclusion Typicality,0.36463234909059644
+B1,0,-1,actual,context,phenomena,Monotonicity,0.36301416610607457
+B1,0,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.4630165263205898
+B1,0,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3237356343057283
+B1,0,-1,actual,context,phenomena,Premise Diversity,0.3563362461624852
+B1,0,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.36645329194173554
+B1,0,-1,actual,context,phenomena,Thematic Match,0.2785329106534625
+B1,0,-1,noisy,context,phenomena,Conclusion Typicality,0.37754359854291764
+B1,0,-1,noisy,context,phenomena,Monotonicity,0.36645528403645816
+B1,0,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.35833057939896285
+B1,0,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.32729218423443757
+B1,0,-1,noisy,context,phenomena,Premise Diversity,0.3674369992768675
+B1,0,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.3625097315951362
+B1,0,-1,noisy,context,phenomena,Thematic Match,0.22949762621432834
+B1,0,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5356844637152032
+B1,0,-1,raw_overlap,context,phenomena,Monotonicity,0.5021069988961115
+B1,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4359744658504926
+B1,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.48426713069258764
+B1,0,-1,raw_overlap,context,phenomena,Premise Diversity,0.5099493986646839
+B1,0,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.4783613671128945
+B1,0,-1,raw_overlap,context,phenomena,Thematic Match,0.20277402061826927
+B1,0,-1,uniform,context,phenomena,Conclusion Typicality,0.6023074844508495
+B1,0,-1,uniform,context,phenomena,Monotonicity,0.5344064661018801
+B1,0,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5724301907658191
+B1,0,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5029041723369111
+B1,0,-1,uniform,context,phenomena,Premise Diversity,0.5814769292358609
+B1,0,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4862175769923092
+B1,0,-1,uniform,context,phenomena,Thematic Match,0.38516837501238305
+B1,0,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.41645674773780844
+B1,0,-1,weighted_overlap,context,phenomena,Monotonicity,0.3826954135610456
+B1,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.33007879512285065
+B1,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.3623888684489946
+B1,0,-1,weighted_overlap,context,phenomena,Premise Diversity,0.39380561816947035
+B1,0,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.35822087600004515
+B1,0,-1,weighted_overlap,context,phenomena,Thematic Match,0.13249472964843031
+B1,0,0,neural,BOTH,phenomena,Conclusion Typicality,0.44449107370269214
+B1,0,0,neural,BOTH,phenomena,Monotonicity,0.3855194348477798
+B1,0,0,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3516277070507335
+B1,0,0,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.3382190299553745
+B1,0,0,neural,BOTH,phenomena,Premise Diversity,0.42099643235774553
+B1,0,0,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.35488969033047507
+B1,0,0,neural,BOTH,phenomena,Thematic Match,0.1920321008616
+B1,0,0,neural,CI,phenomena,Conclusion Typicality,0.42775607130667337
+B1,0,0,neural,CI,phenomena,Monotonicity,0.3766627695249618
+B1,0,0,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.33867237320478244
+B1,0,0,neural,CI,phenomena,Non-Monotonicity (In-Category),0.32462706241277345
+B1,0,0,neural,CI,phenomena,Premise Diversity,0.41086094105165405
+B1,0,0,neural,CI,phenomena,Premise-Conclusion Similarity,0.34088042975911226
+B1,0,0,neural,CI,phenomena,Thematic Match,0.17488401196374767
+B1,0,0,neural,ISC,phenomena,Conclusion Typicality,0.41881917371966565
+B1,0,0,neural,ISC,phenomena,Monotonicity,0.3580479323203471
+B1,0,0,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3264657166398584
+B1,0,0,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3164632376453305
+B1,0,0,neural,ISC,phenomena,Premise Diversity,0.4074601697461159
+B1,0,0,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3326804448999645
+B1,0,0,neural,ISC,phenomena,Thematic Match,0.1812673590829722
+B1,0,1,neural,BOTH,phenomena,Conclusion Typicality,0.5024373735018923
+B1,0,1,neural,BOTH,phenomena,Monotonicity,0.406536501885973
+B1,0,1,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3582487938774413
+B1,0,1,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.36472412590532594
+B1,0,1,neural,BOTH,phenomena,Premise Diversity,0.4885564660343322
+B1,0,1,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.34316955965342344
+B1,0,1,neural,BOTH,phenomena,Thematic Match,0.2478248963346405
+B1,0,1,neural,CI,phenomena,Conclusion Typicality,0.4726757793165887
+B1,0,1,neural,CI,phenomena,Monotonicity,0.37227229945566376
+B1,0,1,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3264310634980662
+B1,0,1,neural,CI,phenomena,Non-Monotonicity (In-Category),0.34526124737017977
+B1,0,1,neural,CI,phenomena,Premise Diversity,0.47880732332047
+B1,0,1,neural,CI,phenomena,Premise-Conclusion Similarity,0.3445011675354993
+B1,0,1,neural,CI,phenomena,Thematic Match,0.21676874934603194
+B1,0,1,neural,ISC,phenomena,Conclusion Typicality,0.4685465775099385
+B1,0,1,neural,ISC,phenomena,Monotonicity,0.3834702936067173
+B1,0,1,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.34052853741005623
+B1,0,1,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3352397694783237
+B1,0,1,neural,ISC,phenomena,Premise Diversity,0.46421903763735217
+B1,0,1,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3370886152873153
+B1,0,1,neural,ISC,phenomena,Thematic Match,0.22357498722337446
+B1,0,2,neural,BOTH,phenomena,Conclusion Typicality,0.34537086471846473
+B1,0,2,neural,BOTH,phenomena,Monotonicity,0.31126607515426447
+B1,0,2,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.2920455199883419
+B1,0,2,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.2750681269847963
+B1,0,2,neural,BOTH,phenomena,Premise Diversity,0.3607584244285939
+B1,0,2,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.2880991591098432
+B1,0,2,neural,BOTH,phenomena,Thematic Match,0.12917998431713978
+B1,0,2,neural,CI,phenomena,Conclusion Typicality,0.34836960285065993
+B1,0,2,neural,CI,phenomena,Monotonicity,0.29626626815359564
+B1,0,2,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.2755867297210425
+B1,0,2,neural,CI,phenomena,Non-Monotonicity (In-Category),0.2517033665968163
+B1,0,2,neural,CI,phenomena,Premise Diversity,0.34997928466937916
+B1,0,2,neural,CI,phenomena,Premise-Conclusion Similarity,0.2857645409325632
+B1,0,2,neural,CI,phenomena,Thematic Match,0.11416136097627529
+B1,0,2,neural,ISC,phenomena,Conclusion Typicality,0.378129096088201
+B1,0,2,neural,ISC,phenomena,Monotonicity,0.3316337956389716
+B1,0,2,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3100947568868749
+B1,0,2,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.29197568587945943
+B1,0,2,neural,ISC,phenomena,Premise Diversity,0.40430517733329907
+B1,0,2,neural,ISC,phenomena,Premise-Conclusion Similarity,0.31654747517351484
+B1,0,2,neural,ISC,phenomena,Thematic Match,0.14794226724280557
+B1,0,3,neural,BOTH,phenomena,Conclusion Typicality,0.5023567294153568
+B1,0,3,neural,BOTH,phenomena,Monotonicity,0.39603133676804814
+B1,0,3,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3498244308850451
+B1,0,3,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.35909511851804693
+B1,0,3,neural,BOTH,phenomena,Premise Diversity,0.48691378677994235
+B1,0,3,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3353074582848957
+B1,0,3,neural,BOTH,phenomena,Thematic Match,0.24364039892550005
+B1,0,3,neural,CI,phenomena,Conclusion Typicality,0.4514002411708984
+B1,0,3,neural,CI,phenomena,Monotonicity,0.3781746258457185
+B1,0,3,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3294752720034401
+B1,0,3,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3135815028685092
+B1,0,3,neural,CI,phenomena,Premise Diversity,0.45373145089874406
+B1,0,3,neural,CI,phenomena,Premise-Conclusion Similarity,0.3416498757493426
+B1,0,3,neural,CI,phenomena,Thematic Match,0.19736536166933016
+B1,0,3,neural,ISC,phenomena,Conclusion Typicality,0.48735256153824075
+B1,0,3,neural,ISC,phenomena,Monotonicity,0.38586530848389744
+B1,0,3,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3357834056018924
+B1,0,3,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.33660000983592675
+B1,0,3,neural,ISC,phenomena,Premise Diversity,0.4877780271898501
+B1,0,3,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3276567591492141
+B1,0,3,neural,ISC,phenomena,Thematic Match,0.20327512308789109
+B1,1,-1,actual,context,phenomena,Conclusion Typicality,0.36163387781967526
+B1,1,-1,actual,context,phenomena,Monotonicity,0.36293729770180916
+B1,1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.44539140198429344
+B1,1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.31985937431776357
+B1,1,-1,actual,context,phenomena,Premise Diversity,0.33987076646922676
+B1,1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.3666103801186706
+B1,1,-1,actual,context,phenomena,Thematic Match,0.2666372273927637
+B1,1,-1,noisy,context,phenomena,Conclusion Typicality,0.37485722518565573
+B1,1,-1,noisy,context,phenomena,Monotonicity,0.3662592654466523
+B1,1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.35278773575340744
+B1,1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.32376899153946387
+B1,1,-1,noisy,context,phenomena,Premise Diversity,0.35106220657938975
+B1,1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.3626670848704802
+B1,1,-1,noisy,context,phenomena,Thematic Match,0.2279398755029439
+B1,1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5344513920925913
+B1,1,-1,raw_overlap,context,phenomena,Monotonicity,0.5003358926481074
+B1,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.43618644697633036
+B1,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4845799540265867
+B1,1,-1,raw_overlap,context,phenomena,Premise Diversity,0.5065530549812257
+B1,1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.47809694753814014
+B1,1,-1,raw_overlap,context,phenomena,Thematic Match,0.20252649467294917
+B1,1,-1,uniform,context,phenomena,Conclusion Typicality,0.6016579843261867
+B1,1,-1,uniform,context,phenomena,Monotonicity,0.5323055542965766
+B1,1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5571018149111318
+B1,1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5007487502148527
+B1,1,-1,uniform,context,phenomena,Premise Diversity,0.5662770519281194
+B1,1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.48583451721781085
+B1,1,-1,uniform,context,phenomena,Thematic Match,0.36521410442753005
+B1,1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.41605319780610095
+B1,1,-1,weighted_overlap,context,phenomena,Monotonicity,0.38158685562522965
+B1,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.3295368648178413
+B1,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.36405485887496536
+B1,1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.39461354783289504
+B1,1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.3584654916223563
+B1,1,-1,weighted_overlap,context,phenomena,Thematic Match,0.13332620905968412
+B1,1,0,neural,BOTH,phenomena,Conclusion Typicality,0.4300033220267067
+B1,1,0,neural,BOTH,phenomena,Monotonicity,0.381026191340515
+B1,1,0,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.321961263700668
+B1,1,0,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.33857268986146616
+B1,1,0,neural,BOTH,phenomena,Premise Diversity,0.4217234490833317
+B1,1,0,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3382021356238396
+B1,1,0,neural,BOTH,phenomena,Thematic Match,0.18424546715078838
+B1,1,0,neural,CI,phenomena,Conclusion Typicality,0.39624440659945076
+B1,1,0,neural,CI,phenomena,Monotonicity,0.35200860599408434
+B1,1,0,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.31256339790776794
+B1,1,0,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3029865136867492
+B1,1,0,neural,CI,phenomena,Premise Diversity,0.38460575964993765
+B1,1,0,neural,CI,phenomena,Premise-Conclusion Similarity,0.31475442488079525
+B1,1,0,neural,CI,phenomena,Thematic Match,0.15109460711393827
+B1,1,0,neural,ISC,phenomena,Conclusion Typicality,0.4015500731615648
+B1,1,0,neural,ISC,phenomena,Monotonicity,0.35864515393206203
+B1,1,0,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.30592188642019186
+B1,1,0,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.314805970617911
+B1,1,0,neural,ISC,phenomena,Premise Diversity,0.39584093433654105
+B1,1,0,neural,ISC,phenomena,Premise-Conclusion Similarity,0.32630494729997017
+B1,1,0,neural,ISC,phenomena,Thematic Match,0.1840378971802333
+B1,1,1,neural,BOTH,phenomena,Conclusion Typicality,0.5362154051747342
+B1,1,1,neural,BOTH,phenomena,Monotonicity,0.43975667760654596
+B1,1,1,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.40202004770658967
+B1,1,1,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.393866606117009
+B1,1,1,neural,BOTH,phenomena,Premise Diversity,0.5148554809577588
+B1,1,1,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.372682241886309
+B1,1,1,neural,BOTH,phenomena,Thematic Match,0.2889036961622337
+B1,1,1,neural,CI,phenomena,Conclusion Typicality,0.5674583032479129
+B1,1,1,neural,CI,phenomena,Monotonicity,0.4451263787799535
+B1,1,1,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3909629926509035
+B1,1,1,neural,CI,phenomena,Non-Monotonicity (In-Category),0.42579954728847674
+B1,1,1,neural,CI,phenomena,Premise Diversity,0.5712743988452832
+B1,1,1,neural,CI,phenomena,Premise-Conclusion Similarity,0.4030228086203204
+B1,1,1,neural,CI,phenomena,Thematic Match,0.2845894510585604
+B1,1,1,neural,ISC,phenomena,Conclusion Typicality,0.5812075698656537
+B1,1,1,neural,ISC,phenomena,Monotonicity,0.4874209876629237
+B1,1,1,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.42548654799055774
+B1,1,1,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.4271612763022827
+B1,1,1,neural,ISC,phenomena,Premise Diversity,0.578195521095156
+B1,1,1,neural,ISC,phenomena,Premise-Conclusion Similarity,0.4194941595892767
+B1,1,1,neural,ISC,phenomena,Thematic Match,0.3096353095782885
+B1,1,2,neural,BOTH,phenomena,Conclusion Typicality,0.3972773739342617
+B1,1,2,neural,BOTH,phenomena,Monotonicity,0.33428761418347397
+B1,1,2,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3156580171401559
+B1,1,2,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.2956184806520946
+B1,1,2,neural,BOTH,phenomena,Premise Diversity,0.3927872645986261
+B1,1,2,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.30305621973660846
+B1,1,2,neural,BOTH,phenomena,Thematic Match,0.14495807863943141
+B1,1,2,neural,CI,phenomena,Conclusion Typicality,0.3595491530293685
+B1,1,2,neural,CI,phenomena,Monotonicity,0.30293178296993084
+B1,1,2,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.2792475117673929
+B1,1,2,neural,CI,phenomena,Non-Monotonicity (In-Category),0.251809344322152
+B1,1,2,neural,CI,phenomena,Premise Diversity,0.35561986664208756
+B1,1,2,neural,CI,phenomena,Premise-Conclusion Similarity,0.28468935082110497
+B1,1,2,neural,CI,phenomena,Thematic Match,0.13259529575868095
+B1,1,2,neural,ISC,phenomena,Conclusion Typicality,0.37756174377493407
+B1,1,2,neural,ISC,phenomena,Monotonicity,0.3320584491643302
+B1,1,2,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3084206866694374
+B1,1,2,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.2904485870373479
+B1,1,2,neural,ISC,phenomena,Premise Diversity,0.3961448816110893
+B1,1,2,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3098473781816817
+B1,1,2,neural,ISC,phenomena,Thematic Match,0.138232494988037
+B1,1,3,neural,BOTH,phenomena,Conclusion Typicality,0.5189487176037548
+B1,1,3,neural,BOTH,phenomena,Monotonicity,0.42930238867667336
+B1,1,3,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3857205983816656
+B1,1,3,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.3725107478786948
+B1,1,3,neural,BOTH,phenomena,Premise Diversity,0.5256696190155595
+B1,1,3,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.36087578448503127
+B1,1,3,neural,BOTH,phenomena,Thematic Match,0.25659151322285256
+B1,1,3,neural,CI,phenomena,Conclusion Typicality,0.4629236299029469
+B1,1,3,neural,CI,phenomena,Monotonicity,0.37421986288704795
+B1,1,3,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3348963065079338
+B1,1,3,neural,CI,phenomena,Non-Monotonicity (In-Category),0.30628078706779266
+B1,1,3,neural,CI,phenomena,Premise Diversity,0.477376061858169
+B1,1,3,neural,CI,phenomena,Premise-Conclusion Similarity,0.34287818063813047
+B1,1,3,neural,CI,phenomena,Thematic Match,0.2079144475243562
+B1,1,3,neural,ISC,phenomena,Conclusion Typicality,0.4984757744439277
+B1,1,3,neural,ISC,phenomena,Monotonicity,0.4098793177498861
+B1,1,3,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.36220032614487185
+B1,1,3,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3527645103887547
+B1,1,3,neural,ISC,phenomena,Premise Diversity,0.4940802808296229
+B1,1,3,neural,ISC,phenomena,Premise-Conclusion Similarity,0.35604286515817024
+B1,1,3,neural,ISC,phenomena,Thematic Match,0.21148307748694187
+B1,2,-1,actual,context,phenomena,Conclusion Typicality,0.3631875715516869
+B1,2,-1,actual,context,phenomena,Monotonicity,0.3633368486111742
+B1,2,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.4589727287824209
+B1,2,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.32191077310958677
+B1,2,-1,actual,context,phenomena,Premise Diversity,0.3419947577553048
+B1,2,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.36332140485741027
+B1,2,-1,actual,context,phenomena,Thematic Match,0.2599237287299377
+B1,2,-1,noisy,context,phenomena,Conclusion Typicality,0.37621595706021177
+B1,2,-1,noisy,context,phenomena,Monotonicity,0.3664555691466634
+B1,2,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.3541106588853269
+B1,2,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.32568186211089295
+B1,2,-1,noisy,context,phenomena,Premise Diversity,0.35375970701982334
+B1,2,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.35941276941327893
+B1,2,-1,noisy,context,phenomena,Thematic Match,0.21598061298166954
+B1,2,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5343222273302812
+B1,2,-1,raw_overlap,context,phenomena,Monotonicity,0.4996057337747104
+B1,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.43827774673317693
+B1,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.48382370498025423
+B1,2,-1,raw_overlap,context,phenomena,Premise Diversity,0.5109660762788384
+B1,2,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.47581831299549265
+B1,2,-1,raw_overlap,context,phenomena,Thematic Match,0.20375933119220951
+B1,2,-1,uniform,context,phenomena,Conclusion Typicality,0.6044820876376142
+B1,2,-1,uniform,context,phenomena,Monotonicity,0.5328824660454614
+B1,2,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5676594291776152
+B1,2,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5010990386954244
+B1,2,-1,uniform,context,phenomena,Premise Diversity,0.5744567775424381
+B1,2,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4834174497420734
+B1,2,-1,uniform,context,phenomena,Thematic Match,0.3563391701397657
+B1,2,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4149146415437732
+B1,2,-1,weighted_overlap,context,phenomena,Monotonicity,0.38064290409916035
+B1,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.3330370972894991
+B1,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.3631184960278873
+B1,2,-1,weighted_overlap,context,phenomena,Premise Diversity,0.39701431196566245
+B1,2,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.35513433735638167
+B1,2,-1,weighted_overlap,context,phenomena,Thematic Match,0.13446732201630124
+B1,2,0,neural,BOTH,phenomena,Conclusion Typicality,0.41333118110623673
+B1,2,0,neural,BOTH,phenomena,Monotonicity,0.345408997077376
+B1,2,0,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.322321837027583
+B1,2,0,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.331189814344067
+B1,2,0,neural,BOTH,phenomena,Premise Diversity,0.3989815277925048
+B1,2,0,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3155403088474598
+B1,2,0,neural,BOTH,phenomena,Thematic Match,0.15889345454808895
+B1,2,0,neural,CI,phenomena,Conclusion Typicality,0.4111929865891984
+B1,2,0,neural,CI,phenomena,Monotonicity,0.36277066754360504
+B1,2,0,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.32929172939172
+B1,2,0,neural,CI,phenomena,Non-Monotonicity (In-Category),0.31343840211927443
+B1,2,0,neural,CI,phenomena,Premise Diversity,0.3946699765292442
+B1,2,0,neural,CI,phenomena,Premise-Conclusion Similarity,0.33305706045346206
+B1,2,0,neural,CI,phenomena,Thematic Match,0.1560041254600112
+B1,2,0,neural,ISC,phenomena,Conclusion Typicality,0.4240935078639363
+B1,2,0,neural,ISC,phenomena,Monotonicity,0.35152541598055764
+B1,2,0,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.32377301779918716
+B1,2,0,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.33053028787193106
+B1,2,0,neural,ISC,phenomena,Premise Diversity,0.42124899157924023
+B1,2,0,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3220088386685515
+B1,2,0,neural,ISC,phenomena,Thematic Match,0.16726629168075316
+B1,2,1,neural,BOTH,phenomena,Conclusion Typicality,0.5222961563243024
+B1,2,1,neural,BOTH,phenomena,Monotonicity,0.43347375311125863
+B1,2,1,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.38078640709176653
+B1,2,1,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.37902741736309387
+B1,2,1,neural,BOTH,phenomena,Premise Diversity,0.5140652948772922
+B1,2,1,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.37093370458680813
+B1,2,1,neural,BOTH,phenomena,Thematic Match,0.2449675316721184
+B1,2,1,neural,CI,phenomena,Conclusion Typicality,0.5336453973218569
+B1,2,1,neural,CI,phenomena,Monotonicity,0.4189394029354386
+B1,2,1,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3715235889748399
+B1,2,1,neural,CI,phenomena,Non-Monotonicity (In-Category),0.39494233276045176
+B1,2,1,neural,CI,phenomena,Premise Diversity,0.5279854105761027
+B1,2,1,neural,CI,phenomena,Premise-Conclusion Similarity,0.3801919882821332
+B1,2,1,neural,CI,phenomena,Thematic Match,0.2657479150252445
+B1,2,1,neural,ISC,phenomena,Conclusion Typicality,0.5526376021547247
+B1,2,1,neural,ISC,phenomena,Monotonicity,0.44866184131589104
+B1,2,1,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3910212252377979
+B1,2,1,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3915781098014204
+B1,2,1,neural,ISC,phenomena,Premise Diversity,0.5421595757278503
+B1,2,1,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3804275692639493
+B1,2,1,neural,ISC,phenomena,Thematic Match,0.24636467282663074
+B1,2,2,neural,BOTH,phenomena,Conclusion Typicality,0.36499901745885494
+B1,2,2,neural,BOTH,phenomena,Monotonicity,0.3195311685042383
+B1,2,2,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.2927058552722816
+B1,2,2,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.27982849195287507
+B1,2,2,neural,BOTH,phenomena,Premise Diversity,0.3738183958637642
+B1,2,2,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.2855652313838445
+B1,2,2,neural,BOTH,phenomena,Thematic Match,0.16916099138850654
+B1,2,2,neural,CI,phenomena,Conclusion Typicality,0.3935889641059433
+B1,2,2,neural,CI,phenomena,Monotonicity,0.32773213164058534
+B1,2,2,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.309442346306946
+B1,2,2,neural,CI,phenomena,Non-Monotonicity (In-Category),0.28673951112663626
+B1,2,2,neural,CI,phenomena,Premise Diversity,0.37090420598814205
+B1,2,2,neural,CI,phenomena,Premise-Conclusion Similarity,0.31273625555378914
+B1,2,2,neural,CI,phenomena,Thematic Match,0.146201648570461
+B1,2,2,neural,ISC,phenomena,Conclusion Typicality,0.35747889801904803
+B1,2,2,neural,ISC,phenomena,Monotonicity,0.3066861030620074
+B1,2,2,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.26415718965210033
+B1,2,2,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.25581885678868577
+B1,2,2,neural,ISC,phenomena,Premise Diversity,0.36411058155214326
+B1,2,2,neural,ISC,phenomena,Premise-Conclusion Similarity,0.2718008917806863
+B1,2,2,neural,ISC,phenomena,Thematic Match,0.15454082949986356
+B1,2,3,neural,BOTH,phenomena,Conclusion Typicality,0.516669734071897
+B1,2,3,neural,BOTH,phenomena,Monotonicity,0.4172823340623765
+B1,2,3,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3576545801136782
+B1,2,3,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.3701526178223996
+B1,2,3,neural,BOTH,phenomena,Premise Diversity,0.5006601674745198
+B1,2,3,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3591191435645675
+B1,2,3,neural,BOTH,phenomena,Thematic Match,0.21190121848416524
+B1,2,3,neural,CI,phenomena,Conclusion Typicality,0.4856249525582123
+B1,2,3,neural,CI,phenomena,Monotonicity,0.39582048642534945
+B1,2,3,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3450717628683046
+B1,2,3,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3251704360939086
+B1,2,3,neural,CI,phenomena,Premise Diversity,0.5011247151118912
+B1,2,3,neural,CI,phenomena,Premise-Conclusion Similarity,0.3551256319999237
+B1,2,3,neural,CI,phenomena,Thematic Match,0.21008243829090587
+B1,2,3,neural,ISC,phenomena,Conclusion Typicality,0.5277621118580152
+B1,2,3,neural,ISC,phenomena,Monotonicity,0.42810823204629916
+B1,2,3,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3556659320830406
+B1,2,3,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.36445549629557883
+B1,2,3,neural,ISC,phenomena,Premise Diversity,0.5116647033638533
+B1,2,3,neural,ISC,phenomena,Premise-Conclusion Similarity,0.370905318520481
+B1,2,3,neural,ISC,phenomena,Thematic Match,0.22952816413470217
+B1,3,-1,actual,context,phenomena,Conclusion Typicality,0.36243531779539817
+B1,3,-1,actual,context,phenomena,Monotonicity,0.3626792672591459
+B1,3,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.45122853944835967
+B1,3,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3233677584240422
+B1,3,-1,actual,context,phenomena,Premise Diversity,0.3572316946213677
+B1,3,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.3635051091379429
+B1,3,-1,actual,context,phenomena,Thematic Match,0.2672147108005639
+B1,3,-1,noisy,context,phenomena,Conclusion Typicality,0.3755774055697513
+B1,3,-1,noisy,context,phenomena,Monotonicity,0.36596023334282723
+B1,3,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.3516444761041428
+B1,3,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.32683429315313056
+B1,3,-1,noisy,context,phenomena,Premise Diversity,0.36846327148797253
+B1,3,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.3595922217164852
+B1,3,-1,noisy,context,phenomena,Thematic Match,0.2213047868750057
+B1,3,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5347348307044507
+B1,3,-1,raw_overlap,context,phenomena,Monotonicity,0.5008810135421126
+B1,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.43676617600663026
+B1,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.48494605327098433
+B1,3,-1,raw_overlap,context,phenomena,Premise Diversity,0.5107918690827004
+B1,3,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.47532638225609875
+B1,3,-1,raw_overlap,context,phenomena,Thematic Match,0.2045833200089588
+B1,3,-1,uniform,context,phenomena,Conclusion Typicality,0.6019177731958408
+B1,3,-1,uniform,context,phenomena,Monotonicity,0.5311998916296934
+B1,3,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5645243354808589
+B1,3,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5033685551612077
+B1,3,-1,uniform,context,phenomena,Premise Diversity,0.5770133290069411
+B1,3,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4832041667876795
+B1,3,-1,uniform,context,phenomena,Thematic Match,0.36946545621771415
+B1,3,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4167848674070727
+B1,3,-1,weighted_overlap,context,phenomena,Monotonicity,0.38176564367706944
+B1,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.330384275701227
+B1,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.3625089053535085
+B1,3,-1,weighted_overlap,context,phenomena,Premise Diversity,0.3970204468672881
+B1,3,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.3546865733969251
+B1,3,-1,weighted_overlap,context,phenomena,Thematic Match,0.13379329322863573
+B1,4,-1,actual,context,phenomena,Conclusion Typicality,0.36734165033162797
+B1,4,-1,actual,context,phenomena,Monotonicity,0.3612377426916234
+B1,4,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.4461318206749451
+B1,4,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3217025759673335
+B1,4,-1,actual,context,phenomena,Premise Diversity,0.3519637467126462
+B1,4,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.36513213907944153
+B1,4,-1,actual,context,phenomena,Thematic Match,0.2607222784433434
+B1,4,-1,noisy,context,phenomena,Conclusion Typicality,0.38002517858958845
+B1,4,-1,noisy,context,phenomena,Monotonicity,0.36482764879268004
+B1,4,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.3524225024434281
+B1,4,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.32566396370272765
+B1,4,-1,noisy,context,phenomena,Premise Diversity,0.36296375560631894
+B1,4,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.36117970857552245
+B1,4,-1,noisy,context,phenomena,Thematic Match,0.2237122146283013
+B1,4,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5342263112308546
+B1,4,-1,raw_overlap,context,phenomena,Monotonicity,0.5011093912673354
+B1,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4359888178051773
+B1,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.48395934269531654
+B1,4,-1,raw_overlap,context,phenomena,Premise Diversity,0.5073079666694024
+B1,4,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.4781683405540593
+B1,4,-1,raw_overlap,context,phenomena,Thematic Match,0.202907176209451
+B1,4,-1,uniform,context,phenomena,Conclusion Typicality,0.6054143296428097
+B1,4,-1,uniform,context,phenomena,Monotonicity,0.5340231009502606
+B1,4,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5598943946514042
+B1,4,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5032205683579717
+B1,4,-1,uniform,context,phenomena,Premise Diversity,0.5729602261902468
+B1,4,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4859275641974701
+B1,4,-1,uniform,context,phenomena,Thematic Match,0.36544757415969154
+B1,4,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.41578720505318917
+B1,4,-1,weighted_overlap,context,phenomena,Monotonicity,0.38079807700347384
+B1,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.32831097411367005
+B1,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.3639546817628243
+B1,4,-1,weighted_overlap,context,phenomena,Premise Diversity,0.3941522968124873
+B1,4,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.35661453877216504
+B1,4,-1,weighted_overlap,context,phenomena,Thematic Match,0.1321209262474352
+B2,0,-1,actual,context,phenomena,Conclusion Typicality,0.37026397243720816
+B2,0,-1,actual,context,phenomena,Monotonicity,0.3612192956528909
+B2,0,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.4555252157302486
+B2,0,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3258546226833254
+B2,0,-1,actual,context,phenomena,Premise Diversity,0.3412331930636018
+B2,0,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.36611334039471005
+B2,0,-1,actual,context,phenomena,Thematic Match,0.2568206711728103
+B2,0,-1,noisy,context,phenomena,Conclusion Typicality,0.38310412953258943
+B2,0,-1,noisy,context,phenomena,Monotonicity,0.36487598145869393
+B2,0,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.35308147541237
+B2,0,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.329721463725151
+B2,0,-1,noisy,context,phenomena,Premise Diversity,0.3535008398400127
+B2,0,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.36221032473635423
+B2,0,-1,noisy,context,phenomena,Thematic Match,0.21531482436424146
+B2,0,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5378514543374494
+B2,0,-1,raw_overlap,context,phenomena,Monotonicity,0.5058465386171292
+B2,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.43993675651752084
+B2,0,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.49029674426563086
+B2,0,-1,raw_overlap,context,phenomena,Premise Diversity,0.5113246625591121
+B2,0,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.4826779758360239
+B2,0,-1,raw_overlap,context,phenomena,Thematic Match,0.20222576990022512
+B2,0,-1,uniform,context,phenomena,Conclusion Typicality,0.6154241111961384
+B2,0,-1,uniform,context,phenomena,Monotonicity,0.5402034592961968
+B2,0,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5696752625961116
+B2,0,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5125683679378918
+B2,0,-1,uniform,context,phenomena,Premise Diversity,0.5845861721497315
+B2,0,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.49034356970858417
+B2,0,-1,uniform,context,phenomena,Thematic Match,0.35364646096054525
+B2,0,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4184257485447643
+B2,0,-1,weighted_overlap,context,phenomena,Monotonicity,0.38342128744601456
+B2,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.3315353206296801
+B2,0,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.3652899115066445
+B2,0,-1,weighted_overlap,context,phenomena,Premise Diversity,0.39732954891330374
+B2,0,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.3582745979514766
+B2,0,-1,weighted_overlap,context,phenomena,Thematic Match,0.13271709376667215
+B2,0,0,neural,BOTH,phenomena,Conclusion Typicality,0.39534833917673406
+B2,0,0,neural,BOTH,phenomena,Monotonicity,0.3336140114458192
+B2,0,0,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.2858693860340228
+B2,0,0,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.3156228234032563
+B2,0,0,neural,BOTH,phenomena,Premise Diversity,0.4035285102080302
+B2,0,0,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3199582357757535
+B2,0,0,neural,BOTH,phenomena,Thematic Match,0.17399841658442727
+B2,0,0,neural,CI,phenomena,Conclusion Typicality,0.4467549879151038
+B2,0,0,neural,CI,phenomena,Monotonicity,0.3838483130564279
+B2,0,0,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3461906622429
+B2,0,0,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3477685444265289
+B2,0,0,neural,CI,phenomena,Premise Diversity,0.4492500596880689
+B2,0,0,neural,CI,phenomena,Premise-Conclusion Similarity,0.35933711248582595
+B2,0,0,neural,CI,phenomena,Thematic Match,0.19235027456196652
+B2,0,0,neural,ISC,phenomena,Conclusion Typicality,0.4283692659971998
+B2,0,0,neural,ISC,phenomena,Monotonicity,0.3586571316494019
+B2,0,0,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.31109555105002584
+B2,0,0,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3232707623586369
+B2,0,0,neural,ISC,phenomena,Premise Diversity,0.43711415625733846
+B2,0,0,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3399302282869442
+B2,0,0,neural,ISC,phenomena,Thematic Match,0.21369160920442432
+B2,0,1,neural,BOTH,phenomena,Conclusion Typicality,0.4938023253290062
+B2,0,1,neural,BOTH,phenomena,Monotonicity,0.40287703808879227
+B2,0,1,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.35705855009734555
+B2,0,1,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.36086300985858694
+B2,0,1,neural,BOTH,phenomena,Premise Diversity,0.48737461010158395
+B2,0,1,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.35051254617219074
+B2,0,1,neural,BOTH,phenomena,Thematic Match,0.2255908795764773
+B2,0,1,neural,CI,phenomena,Conclusion Typicality,0.543585598299776
+B2,0,1,neural,CI,phenomena,Monotonicity,0.42492287173365234
+B2,0,1,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.37188096901309947
+B2,0,1,neural,CI,phenomena,Non-Monotonicity (In-Category),0.40204249164861644
+B2,0,1,neural,CI,phenomena,Premise Diversity,0.536743670894186
+B2,0,1,neural,CI,phenomena,Premise-Conclusion Similarity,0.38226107966918105
+B2,0,1,neural,CI,phenomena,Thematic Match,0.251631854874316
+B2,0,1,neural,ISC,phenomena,Conclusion Typicality,0.5087682357231877
+B2,0,1,neural,ISC,phenomena,Monotonicity,0.42028481384461863
+B2,0,1,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3670916077338298
+B2,0,1,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.36379618628758015
+B2,0,1,neural,ISC,phenomena,Premise Diversity,0.5063122921460789
+B2,0,1,neural,ISC,phenomena,Premise-Conclusion Similarity,0.37176196819282825
+B2,0,1,neural,ISC,phenomena,Thematic Match,0.24264450303717855
+B2,0,2,neural,BOTH,phenomena,Conclusion Typicality,0.36716811699140095
+B2,0,2,neural,BOTH,phenomena,Monotonicity,0.3173482176843215
+B2,0,2,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.29254011898102594
+B2,0,2,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.28512780343959293
+B2,0,2,neural,BOTH,phenomena,Premise Diversity,0.3864960818748928
+B2,0,2,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.2950366525731839
+B2,0,2,neural,BOTH,phenomena,Thematic Match,0.15309800069777904
+B2,0,2,neural,CI,phenomena,Conclusion Typicality,0.40883320916743415
+B2,0,2,neural,CI,phenomena,Monotonicity,0.3479044456204155
+B2,0,2,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3202760731174745
+B2,0,2,neural,CI,phenomena,Non-Monotonicity (In-Category),0.2961965408988477
+B2,0,2,neural,CI,phenomena,Premise Diversity,0.41240886645566316
+B2,0,2,neural,CI,phenomena,Premise-Conclusion Similarity,0.32492827576499217
+B2,0,2,neural,CI,phenomena,Thematic Match,0.14962362707977267
+B2,0,2,neural,ISC,phenomena,Conclusion Typicality,0.35727831738610827
+B2,0,2,neural,ISC,phenomena,Monotonicity,0.31572237360431127
+B2,0,2,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.29138345920128106
+B2,0,2,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.27359413169284186
+B2,0,2,neural,ISC,phenomena,Premise Diversity,0.36527755475248336
+B2,0,2,neural,ISC,phenomena,Premise-Conclusion Similarity,0.29622202047013485
+B2,0,2,neural,ISC,phenomena,Thematic Match,0.13402030983307425
+B2,0,3,neural,BOTH,phenomena,Conclusion Typicality,0.4965421696187673
+B2,0,3,neural,BOTH,phenomena,Monotonicity,0.42549272539037947
+B2,0,3,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3681352132612606
+B2,0,3,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.37240897951847096
+B2,0,3,neural,BOTH,phenomena,Premise Diversity,0.4921905483576988
+B2,0,3,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3685169859448731
+B2,0,3,neural,BOTH,phenomena,Thematic Match,0.2693878333649957
+B2,0,3,neural,CI,phenomena,Conclusion Typicality,0.5094758056065528
+B2,0,3,neural,CI,phenomena,Monotonicity,0.41220287929771215
+B2,0,3,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3714163108340918
+B2,0,3,neural,CI,phenomena,Non-Monotonicity (In-Category),0.35180660694176474
+B2,0,3,neural,CI,phenomena,Premise Diversity,0.5129966285327837
+B2,0,3,neural,CI,phenomena,Premise-Conclusion Similarity,0.372674108286988
+B2,0,3,neural,CI,phenomena,Thematic Match,0.24307165053285062
+B2,0,3,neural,ISC,phenomena,Conclusion Typicality,0.5155992611252045
+B2,0,3,neural,ISC,phenomena,Monotonicity,0.42877016066745294
+B2,0,3,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3629117298547378
+B2,0,3,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3693596773526739
+B2,0,3,neural,ISC,phenomena,Premise Diversity,0.49237701807756024
+B2,0,3,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3734702542770811
+B2,0,3,neural,ISC,phenomena,Thematic Match,0.27349075770431464
+B2,1,-1,actual,context,phenomena,Conclusion Typicality,0.37015818141545487
+B2,1,-1,actual,context,phenomena,Monotonicity,0.3663743984212249
+B2,1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.45146733334256534
+B2,1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3211759569377531
+B2,1,-1,actual,context,phenomena,Premise Diversity,0.3488030662903419
+B2,1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.36632988685410484
+B2,1,-1,actual,context,phenomena,Thematic Match,0.26721238259499625
+B2,1,-1,noisy,context,phenomena,Conclusion Typicality,0.38389045793678195
+B2,1,-1,noisy,context,phenomena,Monotonicity,0.36964960611616887
+B2,1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.35294877356296317
+B2,1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.3253035172466221
+B2,1,-1,noisy,context,phenomena,Premise Diversity,0.3609818954537946
+B2,1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.36237692479405875
+B2,1,-1,noisy,context,phenomena,Thematic Match,0.22759455138202053
+B2,1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5390431103556907
+B2,1,-1,raw_overlap,context,phenomena,Monotonicity,0.5046988961860505
+B2,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4400195012563524
+B2,1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4906964079687322
+B2,1,-1,raw_overlap,context,phenomena,Premise Diversity,0.5115182859496096
+B2,1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.4835415544706265
+B2,1,-1,raw_overlap,context,phenomena,Thematic Match,0.20594863048492135
+B2,1,-1,uniform,context,phenomena,Conclusion Typicality,0.6158336968387215
+B2,1,-1,uniform,context,phenomena,Monotonicity,0.5402559855188612
+B2,1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5590221255865158
+B2,1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5105845552960826
+B2,1,-1,uniform,context,phenomena,Premise Diversity,0.5892429881594642
+B2,1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4915062349446383
+B2,1,-1,uniform,context,phenomena,Thematic Match,0.36414794648502546
+B2,1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4183331219935742
+B2,1,-1,weighted_overlap,context,phenomena,Monotonicity,0.3822225800627051
+B2,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.33061122184427794
+B2,1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.36630462696113847
+B2,1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.396327622632979
+B2,1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.3581451547992747
+B2,1,-1,weighted_overlap,context,phenomena,Thematic Match,0.13539709087427712
+B2,1,0,neural,BOTH,phenomena,Conclusion Typicality,0.4089204025773725
+B2,1,0,neural,BOTH,phenomena,Monotonicity,0.36225535780487
+B2,1,0,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3346839884514177
+B2,1,0,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.3446766772299011
+B2,1,0,neural,BOTH,phenomena,Premise Diversity,0.40326511695558176
+B2,1,0,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3345847326183155
+B2,1,0,neural,BOTH,phenomena,Thematic Match,0.17654216833169323
+B2,1,0,neural,CI,phenomena,Conclusion Typicality,0.4091645498847918
+B2,1,0,neural,CI,phenomena,Monotonicity,0.345618039818422
+B2,1,0,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.31645791263767814
+B2,1,0,neural,CI,phenomena,Non-Monotonicity (In-Category),0.29805538964179135
+B2,1,0,neural,CI,phenomena,Premise Diversity,0.40480255602472803
+B2,1,0,neural,CI,phenomena,Premise-Conclusion Similarity,0.3219810830158691
+B2,1,0,neural,CI,phenomena,Thematic Match,0.1674532850362081
+B2,1,0,neural,ISC,phenomena,Conclusion Typicality,0.4122333144700527
+B2,1,0,neural,ISC,phenomena,Monotonicity,0.36067337142997125
+B2,1,0,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3238719906641825
+B2,1,0,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3272723471259277
+B2,1,0,neural,ISC,phenomena,Premise Diversity,0.41346803936219684
+B2,1,0,neural,ISC,phenomena,Premise-Conclusion Similarity,0.33568890662532314
+B2,1,0,neural,ISC,phenomena,Thematic Match,0.1877035207427556
+B2,1,1,neural,BOTH,phenomena,Conclusion Typicality,0.5135031208102897
+B2,1,1,neural,BOTH,phenomena,Monotonicity,0.422164238403974
+B2,1,1,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3813578172965047
+B2,1,1,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.38713992213418574
+B2,1,1,neural,BOTH,phenomena,Premise Diversity,0.5096127665689036
+B2,1,1,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.37179796581991426
+B2,1,1,neural,BOTH,phenomena,Thematic Match,0.24759013790248705
+B2,1,1,neural,CI,phenomena,Conclusion Typicality,0.5392871059020657
+B2,1,1,neural,CI,phenomena,Monotonicity,0.4158102682969576
+B2,1,1,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.36709341795288536
+B2,1,1,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3872400906157321
+B2,1,1,neural,CI,phenomena,Premise Diversity,0.5389394657039843
+B2,1,1,neural,CI,phenomena,Premise-Conclusion Similarity,0.37094037217970766
+B2,1,1,neural,CI,phenomena,Thematic Match,0.25534231200973223
+B2,1,1,neural,ISC,phenomena,Conclusion Typicality,0.5565295045761415
+B2,1,1,neural,ISC,phenomena,Monotonicity,0.4569502456909614
+B2,1,1,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.41217940299124356
+B2,1,1,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.41458508455225096
+B2,1,1,neural,ISC,phenomena,Premise Diversity,0.5633244780966868
+B2,1,1,neural,ISC,phenomena,Premise-Conclusion Similarity,0.40837208077938425
+B2,1,1,neural,ISC,phenomena,Thematic Match,0.28651299610850894
+B2,1,2,neural,BOTH,phenomena,Conclusion Typicality,0.3472745383702646
+B2,1,2,neural,BOTH,phenomena,Monotonicity,0.30600384559403077
+B2,1,2,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.2766457791179221
+B2,1,2,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.26174484591891695
+B2,1,2,neural,BOTH,phenomena,Premise Diversity,0.3601733378399387
+B2,1,2,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.2885509954933469
+B2,1,2,neural,BOTH,phenomena,Thematic Match,0.12407646657103918
+B2,1,2,neural,CI,phenomena,Conclusion Typicality,0.3756466816367337
+B2,1,2,neural,CI,phenomena,Monotonicity,0.3138507293629731
+B2,1,2,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.2922079530973619
+B2,1,2,neural,CI,phenomena,Non-Monotonicity (In-Category),0.26503357775983866
+B2,1,2,neural,CI,phenomena,Premise Diversity,0.3795520737775956
+B2,1,2,neural,CI,phenomena,Premise-Conclusion Similarity,0.2981437761894153
+B2,1,2,neural,CI,phenomena,Thematic Match,0.13219027449565526
+B2,1,2,neural,ISC,phenomena,Conclusion Typicality,0.34064253576500586
+B2,1,2,neural,ISC,phenomena,Monotonicity,0.3064044600623868
+B2,1,2,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.27279983109767064
+B2,1,2,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.2529015066645017
+B2,1,2,neural,ISC,phenomena,Premise Diversity,0.3348189900601047
+B2,1,2,neural,ISC,phenomena,Premise-Conclusion Similarity,0.294194214427271
+B2,1,2,neural,ISC,phenomena,Thematic Match,0.12103236634693192
+B2,1,3,neural,BOTH,phenomena,Conclusion Typicality,0.5011644015917069
+B2,1,3,neural,BOTH,phenomena,Monotonicity,0.3939001748135234
+B2,1,3,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.34245907950233945
+B2,1,3,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.36466753877183045
+B2,1,3,neural,BOTH,phenomena,Premise Diversity,0.5065901326705784
+B2,1,3,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.3454374946589042
+B2,1,3,neural,BOTH,phenomena,Thematic Match,0.2465542489379205
+B2,1,3,neural,CI,phenomena,Conclusion Typicality,0.45867742513015175
+B2,1,3,neural,CI,phenomena,Monotonicity,0.368340379842524
+B2,1,3,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.32172928312706384
+B2,1,3,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3159440179031329
+B2,1,3,neural,CI,phenomena,Premise Diversity,0.4705763321569081
+B2,1,3,neural,CI,phenomena,Premise-Conclusion Similarity,0.33079575435529707
+B2,1,3,neural,CI,phenomena,Thematic Match,0.18201306446603863
+B2,1,3,neural,ISC,phenomena,Conclusion Typicality,0.538208633147065
+B2,1,3,neural,ISC,phenomena,Monotonicity,0.41630218319755036
+B2,1,3,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3616165255387125
+B2,1,3,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.373679842832072
+B2,1,3,neural,ISC,phenomena,Premise Diversity,0.5462930603905128
+B2,1,3,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3710891683495522
+B2,1,3,neural,ISC,phenomena,Thematic Match,0.2686382728244695
+B2,2,-1,actual,context,phenomena,Conclusion Typicality,0.36972420534788114
+B2,2,-1,actual,context,phenomena,Monotonicity,0.36422379122348914
+B2,2,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.43310344058974815
+B2,2,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3223194706998444
+B2,2,-1,actual,context,phenomena,Premise Diversity,0.34972830679386463
+B2,2,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.3673182845863131
+B2,2,-1,actual,context,phenomena,Thematic Match,0.2670854748292704
+B2,2,-1,noisy,context,phenomena,Conclusion Typicality,0.3829312253649918
+B2,2,-1,noisy,context,phenomena,Monotonicity,0.3677082773337656
+B2,2,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.3454606777978064
+B2,2,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.3262451976981651
+B2,2,-1,noisy,context,phenomena,Premise Diversity,0.36152658599654236
+B2,2,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.36335242136372525
+B2,2,-1,noisy,context,phenomena,Thematic Match,0.21655195726333396
+B2,2,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5375194895983214
+B2,2,-1,raw_overlap,context,phenomena,Monotonicity,0.5049615969345599
+B2,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4388101773120065
+B2,2,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.49012145172299965
+B2,2,-1,raw_overlap,context,phenomena,Premise Diversity,0.5092512224764518
+B2,2,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.48313662413155356
+B2,2,-1,raw_overlap,context,phenomena,Thematic Match,0.2038124198824891
+B2,2,-1,uniform,context,phenomena,Conclusion Typicality,0.614031745392142
+B2,2,-1,uniform,context,phenomena,Monotonicity,0.5404740188462697
+B2,2,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5484956116365859
+B2,2,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5105609844771691
+B2,2,-1,uniform,context,phenomena,Premise Diversity,0.5846713426301001
+B2,2,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4912574057343708
+B2,2,-1,uniform,context,phenomena,Thematic Match,0.36321971292576155
+B2,2,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4171393161605143
+B2,2,-1,weighted_overlap,context,phenomena,Monotonicity,0.3830098060673793
+B2,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.32983813706289644
+B2,2,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.36497860646928526
+B2,2,-1,weighted_overlap,context,phenomena,Premise Diversity,0.3953399586024851
+B2,2,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.35881036570986535
+B2,2,-1,weighted_overlap,context,phenomena,Thematic Match,0.13415320483139315
+B2,2,0,neural,BOTH,phenomena,Conclusion Typicality,0.42116793886968296
+B2,2,0,neural,BOTH,phenomena,Monotonicity,0.3694179107468899
+B2,2,0,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3079812040677235
+B2,2,0,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.3380506562506571
+B2,2,0,neural,BOTH,phenomena,Premise Diversity,0.4068664301210389
+B2,2,0,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.33384732549714713
+B2,2,0,neural,BOTH,phenomena,Thematic Match,0.18656357908929766
+B2,2,0,neural,CI,phenomena,Conclusion Typicality,0.3726346143320226
+B2,2,0,neural,CI,phenomena,Monotonicity,0.3323012050348565
+B2,2,0,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.29489307554024813
+B2,2,0,neural,CI,phenomena,Non-Monotonicity (In-Category),0.2946750011069588
+B2,2,0,neural,CI,phenomena,Premise Diversity,0.366100905026269
+B2,2,0,neural,CI,phenomena,Premise-Conclusion Similarity,0.3187298596398468
+B2,2,0,neural,CI,phenomena,Thematic Match,0.14412683026811868
+B2,2,0,neural,ISC,phenomena,Conclusion Typicality,0.3874404699071135
+B2,2,0,neural,ISC,phenomena,Monotonicity,0.34874074308202496
+B2,2,0,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.29579928869073757
+B2,2,0,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.31135195434253926
+B2,2,0,neural,ISC,phenomena,Premise Diversity,0.36011516612209205
+B2,2,0,neural,ISC,phenomena,Premise-Conclusion Similarity,0.3294831387333958
+B2,2,0,neural,ISC,phenomena,Thematic Match,0.16328450149563214
+B2,2,1,neural,BOTH,phenomena,Conclusion Typicality,0.4339100622089263
+B2,2,1,neural,BOTH,phenomena,Monotonicity,0.36339316912926733
+B2,2,1,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.3260368195558813
+B2,2,1,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.3298966822748045
+B2,2,1,neural,BOTH,phenomena,Premise Diversity,0.43402804282981394
+B2,2,1,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.31381883560947343
+B2,2,1,neural,BOTH,phenomena,Thematic Match,0.19406664447277053
+B2,2,1,neural,CI,phenomena,Conclusion Typicality,0.5247650630933927
+B2,2,1,neural,CI,phenomena,Monotonicity,0.40924371517732316
+B2,2,1,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3580766118108381
+B2,2,1,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3752155522767628
+B2,2,1,neural,CI,phenomena,Premise Diversity,0.5257912661642619
+B2,2,1,neural,CI,phenomena,Premise-Conclusion Similarity,0.3634469631953281
+B2,2,1,neural,CI,phenomena,Thematic Match,0.24287412775676362
+B2,2,1,neural,ISC,phenomena,Conclusion Typicality,0.544369388658699
+B2,2,1,neural,ISC,phenomena,Monotonicity,0.44616095756563684
+B2,2,1,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.4069119631897012
+B2,2,1,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.4057226875557247
+B2,2,1,neural,ISC,phenomena,Premise Diversity,0.5448378572112917
+B2,2,1,neural,ISC,phenomena,Premise-Conclusion Similarity,0.39141720204149194
+B2,2,1,neural,ISC,phenomena,Thematic Match,0.254334864010563
+B2,2,2,neural,BOTH,phenomena,Conclusion Typicality,0.4018510447762921
+B2,2,2,neural,BOTH,phenomena,Monotonicity,0.342005325689357
+B2,2,2,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.2994384953583122
+B2,2,2,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.31452662379011215
+B2,2,2,neural,BOTH,phenomena,Premise Diversity,0.3829005948341265
+B2,2,2,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.30122003457765173
+B2,2,2,neural,BOTH,phenomena,Thematic Match,0.2048877343369025
+B2,2,2,neural,CI,phenomena,Conclusion Typicality,0.4110692721777182
+B2,2,2,neural,CI,phenomena,Monotonicity,0.33581995757371813
+B2,2,2,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.31298166409356526
+B2,2,2,neural,CI,phenomena,Non-Monotonicity (In-Category),0.28762742303374556
+B2,2,2,neural,CI,phenomena,Premise Diversity,0.4223899818934137
+B2,2,2,neural,CI,phenomena,Premise-Conclusion Similarity,0.31124939710356925
+B2,2,2,neural,CI,phenomena,Thematic Match,0.17175088356272397
+B2,2,2,neural,ISC,phenomena,Conclusion Typicality,0.37577448463005386
+B2,2,2,neural,ISC,phenomena,Monotonicity,0.32390837309735904
+B2,2,2,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.28619037119846646
+B2,2,2,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.29510605173380094
+B2,2,2,neural,ISC,phenomena,Premise Diversity,0.3610814348051908
+B2,2,2,neural,ISC,phenomena,Premise-Conclusion Similarity,0.30119696517439537
+B2,2,2,neural,ISC,phenomena,Thematic Match,0.1670964532453668
+B2,2,3,neural,BOTH,phenomena,Conclusion Typicality,0.4071144269699317
+B2,2,3,neural,BOTH,phenomena,Monotonicity,0.3474292778525607
+B2,2,3,neural,BOTH,phenomena,Non-Monotonicity (Cross-Category),0.31164133412786243
+B2,2,3,neural,BOTH,phenomena,Non-Monotonicity (In-Category),0.29891626304618707
+B2,2,3,neural,BOTH,phenomena,Premise Diversity,0.40294566500091517
+B2,2,3,neural,BOTH,phenomena,Premise-Conclusion Similarity,0.284145711430252
+B2,2,3,neural,BOTH,phenomena,Thematic Match,0.20904240411806435
+B2,2,3,neural,CI,phenomena,Conclusion Typicality,0.46399379249043676
+B2,2,3,neural,CI,phenomena,Monotonicity,0.37240396074270365
+B2,2,3,neural,CI,phenomena,Non-Monotonicity (Cross-Category),0.3317165822460835
+B2,2,3,neural,CI,phenomena,Non-Monotonicity (In-Category),0.3199085576442876
+B2,2,3,neural,CI,phenomena,Premise Diversity,0.4726981564038774
+B2,2,3,neural,CI,phenomena,Premise-Conclusion Similarity,0.33871852164081384
+B2,2,3,neural,CI,phenomena,Thematic Match,0.21191811206500444
+B2,2,3,neural,ISC,phenomena,Conclusion Typicality,0.5243134456533852
+B2,2,3,neural,ISC,phenomena,Monotonicity,0.4257074576713383
+B2,2,3,neural,ISC,phenomena,Non-Monotonicity (Cross-Category),0.3699397896070676
+B2,2,3,neural,ISC,phenomena,Non-Monotonicity (In-Category),0.3511006670593025
+B2,2,3,neural,ISC,phenomena,Premise Diversity,0.5145892608508041
+B2,2,3,neural,ISC,phenomena,Premise-Conclusion Similarity,0.34721911854930465
+B2,2,3,neural,ISC,phenomena,Thematic Match,0.25964990983931135
+B2,3,-1,actual,context,phenomena,Conclusion Typicality,0.37279244083006985
+B2,3,-1,actual,context,phenomena,Monotonicity,0.3698890304844661
+B2,3,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.4455472582625519
+B2,3,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3270507352442733
+B2,3,-1,actual,context,phenomena,Premise Diversity,0.3545019803760926
+B2,3,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.36657157071344676
+B2,3,-1,actual,context,phenomena,Thematic Match,0.24831241476811444
+B2,3,-1,noisy,context,phenomena,Conclusion Typicality,0.3855785970903329
+B2,3,-1,noisy,context,phenomena,Monotonicity,0.3730417607477635
+B2,3,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.3492164463999018
+B2,3,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.33074094490220507
+B2,3,-1,noisy,context,phenomena,Premise Diversity,0.36550999484872393
+B2,3,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.3626087605892937
+B2,3,-1,noisy,context,phenomena,Thematic Match,0.2125337511385674
+B2,3,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5370906819164822
+B2,3,-1,raw_overlap,context,phenomena,Monotonicity,0.5074136687297693
+B2,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4393891401081492
+B2,3,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4908672678921751
+B2,3,-1,raw_overlap,context,phenomena,Premise Diversity,0.5112620832107206
+B2,3,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.4824454756466979
+B2,3,-1,raw_overlap,context,phenomena,Thematic Match,0.20327472796967033
+B2,3,-1,uniform,context,phenomena,Conclusion Typicality,0.6174994593106428
+B2,3,-1,uniform,context,phenomena,Monotonicity,0.5443783797469275
+B2,3,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5631477256884052
+B2,3,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.511913360297577
+B2,3,-1,uniform,context,phenomena,Premise Diversity,0.5803518939979976
+B2,3,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4904834226099322
+B2,3,-1,uniform,context,phenomena,Thematic Match,0.34567388077414174
+B2,3,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4160349988077669
+B2,3,-1,weighted_overlap,context,phenomena,Monotonicity,0.38564897868559683
+B2,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.331701879340957
+B2,3,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.366446956447132
+B2,3,-1,weighted_overlap,context,phenomena,Premise Diversity,0.39786403468342824
+B2,3,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.35815341976138315
+B2,3,-1,weighted_overlap,context,phenomena,Thematic Match,0.13339504174300704
+B2,4,-1,actual,context,phenomena,Conclusion Typicality,0.3716493511301221
+B2,4,-1,actual,context,phenomena,Monotonicity,0.36516618645926985
+B2,4,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.4486846620090802
+B2,4,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.3235734719847408
+B2,4,-1,actual,context,phenomena,Premise Diversity,0.352645848568452
+B2,4,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.368195153760775
+B2,4,-1,actual,context,phenomena,Thematic Match,0.26688951936559596
+B2,4,-1,noisy,context,phenomena,Conclusion Typicality,0.38476553626905075
+B2,4,-1,noisy,context,phenomena,Monotonicity,0.36884506684827045
+B2,4,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.3490083132109285
+B2,4,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.32747824832037836
+B2,4,-1,noisy,context,phenomena,Premise Diversity,0.36453598833469913
+B2,4,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.3642068269382258
+B2,4,-1,noisy,context,phenomena,Thematic Match,0.2258401923137824
+B2,4,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.5378273330735135
+B2,4,-1,raw_overlap,context,phenomena,Monotonicity,0.5059400437972926
+B2,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.4390917745736145
+B2,4,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.4897516243161423
+B2,4,-1,raw_overlap,context,phenomena,Premise Diversity,0.5127645523729544
+B2,4,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.48378491820969144
+B2,4,-1,raw_overlap,context,phenomena,Thematic Match,0.20387006926097376
+B2,4,-1,uniform,context,phenomena,Conclusion Typicality,0.6158941643041315
+B2,4,-1,uniform,context,phenomena,Monotonicity,0.5424127468763194
+B2,4,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5658962280945184
+B2,4,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5103879524121424
+B2,4,-1,uniform,context,phenomena,Premise Diversity,0.591120359066727
+B2,4,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.49188888714947165
+B2,4,-1,uniform,context,phenomena,Thematic Match,0.3625518666491685
+B2,4,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.4175981241470074
+B2,4,-1,weighted_overlap,context,phenomena,Monotonicity,0.38329337452030793
+B2,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.32993163871713593
+B2,4,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.3656113047310882
+B2,4,-1,weighted_overlap,context,phenomena,Premise Diversity,0.39619222314361996
+B2,4,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.3592322714032133
+B2,4,-1,weighted_overlap,context,phenomena,Thematic Match,0.1337879557770295
+B_reference_random,-1,-1,actual,context,phenomena,Conclusion Typicality,0.3510480657129467
+B_reference_random,-1,-1,actual,context,phenomena,Monotonicity,0.3640351142886477
+B_reference_random,-1,-1,actual,context,phenomena,Non-Monotonicity (Cross-Category),0.43994492792188644
+B_reference_random,-1,-1,actual,context,phenomena,Non-Monotonicity (In-Category),0.32473596123679316
+B_reference_random,-1,-1,actual,context,phenomena,Premise Diversity,0.3344877713462984
+B_reference_random,-1,-1,actual,context,phenomena,Premise-Conclusion Similarity,0.3585362312169956
+B_reference_random,-1,-1,actual,context,phenomena,Thematic Match,0.25842743983222116
+B_reference_random,-1,-1,noisy,context,phenomena,Conclusion Typicality,0.3640230682266797
+B_reference_random,-1,-1,noisy,context,phenomena,Monotonicity,0.367294716622337
+B_reference_random,-1,-1,noisy,context,phenomena,Non-Monotonicity (Cross-Category),0.34936767390918855
+B_reference_random,-1,-1,noisy,context,phenomena,Non-Monotonicity (In-Category),0.32863107939381053
+B_reference_random,-1,-1,noisy,context,phenomena,Premise Diversity,0.34697198851023564
+B_reference_random,-1,-1,noisy,context,phenomena,Premise-Conclusion Similarity,0.3547509748392217
+B_reference_random,-1,-1,noisy,context,phenomena,Thematic Match,0.2272981212215194
+B_reference_random,-1,-1,raw_overlap,context,phenomena,Conclusion Typicality,0.531007317263352
+B_reference_random,-1,-1,raw_overlap,context,phenomena,Monotonicity,0.4985435585093591
+B_reference_random,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.43126443882538995
+B_reference_random,-1,-1,raw_overlap,context,phenomena,Non-Monotonicity (In-Category),0.48311221554477995
+B_reference_random,-1,-1,raw_overlap,context,phenomena,Premise Diversity,0.5033983340120596
+B_reference_random,-1,-1,raw_overlap,context,phenomena,Premise-Conclusion Similarity,0.46733286985649447
+B_reference_random,-1,-1,raw_overlap,context,phenomena,Thematic Match,0.2042279502235663
+B_reference_random,-1,-1,uniform,context,phenomena,Conclusion Typicality,0.5859779138877553
+B_reference_random,-1,-1,uniform,context,phenomena,Monotonicity,0.5276830787530589
+B_reference_random,-1,-1,uniform,context,phenomena,Non-Monotonicity (Cross-Category),0.5445167093916433
+B_reference_random,-1,-1,uniform,context,phenomena,Non-Monotonicity (In-Category),0.5011363732330951
+B_reference_random,-1,-1,uniform,context,phenomena,Premise Diversity,0.5630122803389244
+B_reference_random,-1,-1,uniform,context,phenomena,Premise-Conclusion Similarity,0.4747575277336014
+B_reference_random,-1,-1,uniform,context,phenomena,Thematic Match,0.3697670340940105
+B_reference_random,-1,-1,weighted_overlap,context,phenomena,Conclusion Typicality,0.41457337772927294
+B_reference_random,-1,-1,weighted_overlap,context,phenomena,Monotonicity,0.3820722611455913
+B_reference_random,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (Cross-Category),0.32758792767851286
+B_reference_random,-1,-1,weighted_overlap,context,phenomena,Non-Monotonicity (In-Category),0.36334888479763644
+B_reference_random,-1,-1,weighted_overlap,context,phenomena,Premise Diversity,0.39044499633408614
+B_reference_random,-1,-1,weighted_overlap,context,phenomena,Premise-Conclusion Similarity,0.3510363576038656
+B_reference_random,-1,-1,weighted_overlap,context,phenomena,Thematic Match,0.13402523272550132
+B_reference_random,-1,0,neural,context,phenomena,Conclusion Typicality,0.48173481123081435
+B_reference_random,-1,0,neural,context,phenomena,Monotonicity,0.4188121560315357
+B_reference_random,-1,0,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.3695928846354409
+B_reference_random,-1,0,neural,context,phenomena,Non-Monotonicity (In-Category),0.37592959795702113
+B_reference_random,-1,0,neural,context,phenomena,Premise Diversity,0.4610361686988959
+B_reference_random,-1,0,neural,context,phenomena,Premise-Conclusion Similarity,0.3727780584303186
+B_reference_random,-1,0,neural,context,phenomena,Thematic Match,0.2256085375717195
+B_reference_random,-1,1,neural,context,phenomena,Conclusion Typicality,0.4165781904888451
+B_reference_random,-1,1,neural,context,phenomena,Monotonicity,0.3521865130243625
+B_reference_random,-1,1,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.317880135708071
+B_reference_random,-1,1,neural,context,phenomena,Non-Monotonicity (In-Category),0.3205086034815115
+B_reference_random,-1,1,neural,context,phenomena,Premise Diversity,0.42584374849640855
+B_reference_random,-1,1,neural,context,phenomena,Premise-Conclusion Similarity,0.32129045855103233
+B_reference_random,-1,1,neural,context,phenomena,Thematic Match,0.21289109812314172
+B_reference_random,-1,2,neural,context,phenomena,Conclusion Typicality,0.36743154011598905
+B_reference_random,-1,2,neural,context,phenomena,Monotonicity,0.30024094010351543
+B_reference_random,-1,2,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.27107400575144097
+B_reference_random,-1,2,neural,context,phenomena,Non-Monotonicity (In-Category),0.28441339535240584
+B_reference_random,-1,2,neural,context,phenomena,Premise Diversity,0.37239697023284385
+B_reference_random,-1,2,neural,context,phenomena,Premise-Conclusion Similarity,0.27093999963167087
+B_reference_random,-1,2,neural,context,phenomena,Thematic Match,0.1762557690656599
+B_reference_random,-1,3,neural,context,phenomena,Conclusion Typicality,0.45613985633905474
+B_reference_random,-1,3,neural,context,phenomena,Monotonicity,0.39109048803220503
+B_reference_random,-1,3,neural,context,phenomena,Non-Monotonicity (Cross-Category),0.35603968102480216
+B_reference_random,-1,3,neural,context,phenomena,Non-Monotonicity (In-Category),0.35668609087879805
+B_reference_random,-1,3,neural,context,phenomena,Premise Diversity,0.4588260406166958
+B_reference_random,-1,3,neural,context,phenomena,Premise-Conclusion Similarity,0.346982896916077
+B_reference_random,-1,3,neural,context,phenomena,Thematic Match,0.22437145462718985

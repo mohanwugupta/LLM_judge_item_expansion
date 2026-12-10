@@ -1,0 +1,31 @@
+{
+  "caveat": "Measured native prefixes; extrapolation, not a completion guarantee",
+  "conservative_two_worker_hours": 12.763797800025593,
+  "estimated_checkpoint_bytes": 7206371328,
+  "estimated_serial_hours": 12.763797800025593,
+  "estimated_two_worker_hours": 6.381898900012796,
+  "free_disk_bytes": 450560000000,
+  "prefix_exact_parity_tests_passed": true,
+  "profiles": [
+    {
+      "epochs": 5,
+      "id": "A0_context_seed0",
+      "peak_rss_bytes": 852410368,
+      "seconds": 4.131456375005655
+    },
+    {
+      "epochs": 5,
+      "id": "B1_draw0_CI_seed0",
+      "peak_rss_bytes": 893976576,
+      "seconds": 1.2364121669670567
+    },
+    {
+      "epochs": 1,
+      "id": "B1_draw0_ISC_seed0",
+      "peak_rss_bytes": 1394786304,
+      "seconds": 3.795373750035651
+    }
+  ],
+  "training_prefixes_retained": true,
+  "workers": 2
+}

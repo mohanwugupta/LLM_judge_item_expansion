@@ -1,0 +1,12 @@
+id,valid,primary,source_positives_preserved,structural_zeros_preserved,row_margins,column_margins,nested_feature_margins,task_and_retention_row_margins,category_feature_margins,hard_constraints_valid,lost_positive_cells,completion_movement,all_positive_movement,symmetric_cell_changes
+B0,True,True,,,,,,,,,,,,
+B1_draw0,True,True,True,True,True,True,True,True,True,True,9928.0,0.24517212426532325,0.1800899724278044,19856.0
+B1_draw1,True,True,True,True,True,True,True,True,True,True,9913.0,0.24480169901713833,0.17981787839210564,19826.0
+B1_draw2,True,True,True,True,True,True,True,True,True,True,9954.0,0.24581419469551044,0.1805616020896822,19908.0
+B1_draw3,True,False,True,True,True,True,True,True,True,True,9963.0,0.24603644984442138,0.18072485851110143,19926.0
+B1_draw4,True,False,True,True,True,True,True,True,True,True,9888.0,0.24418432360349682,0.17936438833260776,19776.0
+B2_draw0,True,True,True,True,True,True,True,True,True,True,9572.0,0.23638069837506792,0.17363227398055434,19144.0
+B2_draw1,True,True,True,True,True,True,True,True,True,True,9619.0,0.23754136415271399,0.17448483529241038,19238.0
+B2_draw2,True,True,True,True,True,True,True,True,True,True,9595.0,0.23694868375561812,0.17404948483529242,19190.0
+B2_draw3,True,False,True,True,True,True,True,True,True,True,9511.0,0.23487430236578258,0.17252575823537947,19022.0
+B2_draw4,True,False,True,True,True,True,True,True,True,True,9557.0,0.236010273126883,0.1733601799448556,19114.0
