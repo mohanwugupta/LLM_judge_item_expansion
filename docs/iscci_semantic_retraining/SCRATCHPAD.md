@@ -6651,3 +6651,114 @@ scorer: maximum probability difference1.1920928955078125e-7,tolerance1e-6. Thus
 the deliberately extreme seed0diagnostic examples are genuine selected model
 disagreements, not query-index errors or representative average performance.
 Three bounded archives were byte-verified, total1,986,411,066compressed bytes.
+
+## 2026-12-10: Causal Semantic Environments A/B
+
+Request: implement the next causal stage from attachment
+`c6998a38-872c-4a13-86be-4ba9628ccca5`, based on main9809e63. New ISC40 and
+ISC-CI400 fits are authorized here; no providers, labels, B5, architecture or
+duration extensions. Existing studies and checkpoints remain untouched.
+
+Scientific specification frozen before implementation/outcome screening:
+`causal_environments/SCIENTIFIC_SPECIFICATION.md`. New study roots:
+`artifacts/causal_environments_20261210_v1` and corresponding `reports/` under
+`ISC-CI_LLM_validation`. Source identities, matrix hashes and all planned fits
+are in `run_manifest.json`; computational purposes/fit rows are also readable in
+`COMPUTATIONAL_MANIFEST.md`.
+
+### RED / GREEN Evidence
+
+- New selection, hard-null constraints and exact information: missing module RED,
+  six tests GREEN initially. New sampler validator separately failed its import
+  before implementation, then passed its independent8192-draw test.
+- Preparation, frozen-matrix integrity and schedule guards: RED import, then GREEN.
+- Native ISC and CI prefix/resume tests compare every state tensor with an
+  uninterrupted synthetic run, exactly; frozen embeddings also compare exactly.
+- Execution manifest: missing module RED, then GREEN; invalid environments cannot
+  enter training. Changed checkpoint/source hashes are rejected.
+- Hierarchical paired statistics: missing module RED, then GREEN; deterministic
+  predictions have no pseudo-seeds and fixed references no pseudo-matrices.
+- Swap kernel produces identical matrices to existing v6_training.random_completion
+  under identical row/column strata and seeds.
+- Expanded final preflight: **55 passed in6.94s**. Output saved in preflight.json.
+  One pretraining hash refresh for expanded tests is fully audited in
+  `causal_environments/ENGINEERING_REVISIONS.md`; predecessor manifest preserved.
+
+### Validity and Feasibility
+
+Verified common228 original contexts325 and unified contexts1406. Exact prevalence
+matching is impossible (maximum171 versus134). Approximate matching uses frozen
+exact bin quotas and normalized Wasserstein tolerance. All five A4/A5 independent
+candidate pairs pass cross-category, prevalence, degree-distribution and duplicate
+controls; earliest three are primary. A2/A3 likewise have three primary draws.
+
+All ten B1/B2 independent candidate matrices pass source-positive, K10 structural
+zero, full/nested feature/object margin and row-task/CI-retention constraints,
+movement and final-quarter plateau checks. B1 completion movement24.42–24.60%;
+B2 23.49–23.75%. These chains are not claimed to be independent uniform equilibrium
+draws; independence refers to their RNG initializations. New nulls add row-task
+controls beyond the historical random reference, which stays separately labeled.
+
+Conditional information search:16 candidates per draw,5draws. Only one draw yields
+a valid high/low information pair, insufficient for three-matrix replication.
+Advanced B3-F/B3-O/B4-R: all nine attempted optimizations fail their frozen matching
+gates. Failed candidates/diagnostics are retained. These are finite-search
+feasibility findings, not evidence of no possible manipulation or cognitive effect.
+No invalid conditional manipulation enters neural training.
+
+### Resource Gate and Current State
+
+Primary manifest:24new ISC40 fits,128new ISC-CI400 fits,8exact checkpoint reuses
+(four actual V6 and four historical random references). Each new null encoder is
+shared between its ISC-only and BOTH branches, not retrained twice. A0/A1 use the
+same full-human350 encoder per paired seed, not a mismatching human277 encoder.
+
+Native prefix profiling: A0CI5epochs4.13s; B1CI5epochs1.24s;
+B1ISC1epoch3.80s. Peak process RSS1.40GB; estimated retained checkpoints7.21GB;
+free disk450.56GB. Forecast6.38h at two workers, conservative12.76h (not a runtime
+guarantee). Prefix weights/optimizer/RNG are retained for parity-verified resume.
+No scientific completion claim yet: offline screening and the production queue
+must finish, scorer parity and final report gates must pass before publication.
+Conditional source-inventory replication remains a subsequent validity/resource
+gate after the primary human-context comparisons, not an automatically claimed
+completed result.
+
+### Reproduction
+
+From project root, using the existing .venv:
+
+```bash
+export PYTHONPATH=ISC-CI_LLM_validation:.
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+.venv/bin/python -m semantic_retraining.causal_study --stage preflight
+.venv/bin/python -m semantic_retraining.causal_study --stage prepare
+.venv/bin/python -m semantic_retraining.causal_study --stage offline
+.venv/bin/python -m semantic_retraining.causal_study --stage plan
+.venv/bin/python -m semantic_retraining.causal_study --stage profile
+.venv/bin/python -m semantic_retraining.causal_study --stage launch
+.venv/bin/python -m semantic_retraining.causal_study --stage status
+```
+
+Coordinator runs A0/A1 first, writes common-domain reversal interpretation gate,
+then trains the fixed B semantic jobs and remaining CI jobs. Every completed model
+gets original human item/trial predictions, original scorer parity, posterior/query
+diagnostics, and unchanged frozen encoder checks. Post-training analyses reuse
+original scoring and clustered bootstrap utilities, cross matrix draws/items/seeds,
+report direct mechanism/stage contrasts with Holm adjustments and equivalence
+only for intervals contained in ±.05r. Qualitative simulations remain separate.
+Automatic final evaluation/reporting is implemented; empirical synthesis and
+additional replication recommendations require inspection after completion.
+
+Launch verification: detached caffeinate coordinator PID6974started successfully.
+First A0seed0fit progressed through epochs25and50after restoring its safe
+5epochprefix. No foreground production process is required for continued work.
+One complete reused B0seed0evaluation passed all original scorer-parity checks
+and generated all original human item/trial predictions plus256sampler probes.
+See `causal_environments/INTERIM_FEASIBILITY.md` for completed offline findings,
+conditional-search failures and explicit limits. The complete request is preserved
+as `causal_environments/IMPLEMENTATION_REQUEST.md`.
+
+Postlaunch smoke: A0seed0andseed1completed400epochs; A0seed0also completed original
+item/trial prediction, scorer parity and probe diagnostics. Remaining paired
+reference fits are active. Implementation/interim documentation may be committed
+separately as in-progress work; no completed empirical synthesis is claimed.
