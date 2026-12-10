@@ -6794,3 +6794,64 @@ Archive verification completed:4parts,2,762,666,678compressed bytes,2,842members
 Each archived member was read back and matched to its original SHA256. The
 publication manifest retains the complete member/hash inventory and explicit
 exclusion/interpretation scope. Remote publication is pending the git push below.
+
+## 2026-12-10: Computational Foundations, Initial Implementation
+
+New request attachmentee26d549-fb3e-4660-9252-61803bc6d558, based on published
+73f45d2. Reviewed mega_prd, the supplied literature synthesis, existing native
+training/scoring adapters and common-domain causal tables. Primary Saxe source
+verified as PNAS2019, DOI10.1073/pnas.1820226116:
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6561300/ . Its deep-linear account is
+an approximation/motivation, not a result assumed to hold for nonlinear ISC.
+
+Specification and scope/status are under computational_foundations/. New versioned
+artifact/report root: computational_foundations_20261210_v1. Native references
+and historical matrices/checkpoints/reports remain unchanged. No paid calls,
+new labels or new semantic-feature randomizations.
+
+Source registry covers14environments and56exact checkpoints, plus available
+semantic milestones. Kept full-training domains distinct from common228. Task
+SVD derives actual full semantic+aux targets and equal positive object-task pair
+sampling. Because each feature has exactly one task, the specified target
+unfolding Gram reduces to V V'/M; do not describe a fictitious task-reweighting
+effect. Original human numeric task IDs are not assigned invented names.
+
+Corrected framing: common228 neural similarity macro.5412versus.5396, versus
+exact.5141versus.6536. These are descriptive macro averages; the neural failure
+to gain from richer information, not a large replicated deficit, motivates this
+stage. Osherson undefined estimates are retained and audited, not zero-filled.
+
+TDD: missing component imports RED, then passing math/probe/training tests. A
+specific near-constant test exposed severe cancellation in uncentered covariance
+(estimatedr.00143for a known near-perfect association); centering fixes it without
+changing historical artifacts. Truly constant four-cell statistics remain undefined.
+Another test caught sklearn squeezing one-target ridge outputs; explicit reshaping
+corrected it. Signed alternative-input exact resume parity passes every weight
+tensor against uninterrupted native CI updates. Combined current suite:
+**67passed in8.17s**. No real cognitive model was retrained by these tests.
+
+Offline coordinator launched detached under caffeinate, PID50429, exclusive lock.
+Four-cell analysis completed108task/dataset/metric rows with paired matrix/seed/item
+uncertainty and a genuinely shared AA reference. Human350representations and all
+15initial accessibility readouts passed their data smoke. Run is progressing through
+the remaining environments, then hybrid localization. Logs:
+artifacts/computational_foundations_20261210_v1/offline.log.
+
+Implemented a contingent52-fit native CI400 alternative-input plan and trainer:
+PCA/SVD replicated primary comparisons; RP/identity pilots; targeted PCA+B1
+compensation. No alternative production training has started: offline completion,
+actual-input runtime/memory profiling and final review remain gates. Raw-input
+training is supplementary and not silently included in a wide sweep.
+
+This is partial implementation/in-progress work, NOT the full PRD completed.
+WORKFLOW.md enumerates missing triplet/subspace analyses, oracle/prototype
+validation, information-matched behavioral extensions, final figures, empirical
+synthesis and publication. Initial offline completion has an explicit scope
+label and must not be mistaken for completion of the whole study.
+
+Real-checkpoint localization smoke also passed on B0_context_seed0: all original
+common human item/trial hybrid predictions and512training/uniform-support query
+decompositions were saved with verified checkpoint/context hashes. Analytic
+generating-context membership is saved as a diagnostic oracle, not a native
+prototype intervention. The detached offline run remains active; no alternative
+production fit has been launched and the full scientific stage remains incomplete.
