@@ -1,0 +1,82 @@
+[
+  {
+    "figure": 1,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_01.pdf": "530f336f94bce7c2257fa28f91857a1a25e2d8b2e9e0a5069922948ac3c52843",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_01.png": "6134bfc59c4e7fc25bbbfc1e4bae2b2e6afafb133edbda13b7991796ba99bb3d",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_01_source.csv": "dffe7d0769c07c5574f6ec04aa4f3f1f0c4f80ffd3df361683e7b66e511e11a3"
+    },
+    "nonblank": true,
+    "title": "Controlled modifications within ISC-CI"
+  },
+  {
+    "figure": 2,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_02.pdf": "e55a186f28d3f64f5fd13b4e5bf779a3b892f3fe70421ff46439999aa1bcc474",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_02.png": "326f9dcf994f5aae275da4abc622980e6849ad5c7e20236c263b32966a2fad1b",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_02_source.csv": "a7c55aabb1bfaac12b60b08adfad1d703249fba050ab6432fb7865b5549aa900"
+    },
+    "nonblank": true,
+    "title": "Information-matched query application; paired inference in tables"
+  },
+  {
+    "figure": 3,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_03.pdf": "bc6b33455a85bc9f9cea751190dca69e88b62c8ecb8bb9d525bac47414aa51bb",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_03.png": "2343575444f17842796d375e62a9da837aece0a8d0e27cb8e22eab3aaa282646",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_03_source.csv": "bb1448375490f8fa96e6b0f4efed7cb331361cf6667f8528419f28cd3174f657"
+    },
+    "nonblank": true,
+    "title": "Known-object versus object-disjoint membership reconstruction"
+  },
+  {
+    "figure": 4,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_04.pdf": "1bb54cbc4ecdde962be3f7695c73086c4dbcedf9e6b1041b0b9503450df23804",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_04.png": "9a198befd03e5ca68be9f0d802606ea78b44e8e9f41275a28d0e1dd1a51432f2",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_04_source.csv": "0c9e675a7a779dea4d80530e8dc75be2f8886923cff340648314ebfe0aca78c4"
+    },
+    "nonblank": true,
+    "title": "Reliability grid; source and seed details retained in source tables"
+  },
+  {
+    "figure": 5,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_05.pdf": "c0db79cf331c59b8d41cbea6442303b0253ffa0da694848dae25225f48f4c52a",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_05.png": "424ea0780f8e3ef2cf893b1b27010efaa676a36b2a7ea4e3d5dd7adef13b7658",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_05_source.csv": "368e11831a54ad73e0013430d1b6a91a192676b85bbdeb3e6fde5a8fa7a6b607"
+    },
+    "nonblank": true,
+    "title": "Fixed, adaptive and learned integration with native context probabilities"
+  },
+  {
+    "figure": 6,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_06.pdf": "136ed4fade18a4c15214eb1088266c25bb9a6ce9ac7545cd3ddf6e2d00b82562",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_06.png": "4e634fcba4bc73829a8db172d10764d603c6dfcf72b3399715e5923e0376c19f",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_06_source.csv": "befc0ec4f312e95e23a93f62a529ed0ddd2f0eb65fa5365723818ec69eb41bdd"
+    },
+    "nonblank": true,
+    "title": "Synthetic exact collisions and a limited conjunction-aware remedy"
+  },
+  {
+    "figure": 7,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_07.pdf": "93b449b721d721fa0b6f54a098f6801d36ec450e9d67141c3e2f84424c24b644",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_07.png": "694d55ebf231d307ae73e9f91fde335c77df9ba32da9051bd9854dcdd6d029f5",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_07_source.csv": "4954c9f3000ef0974e664af02a811ec13788d3deabcecca236d146e9d3d716ed"
+    },
+    "nonblank": true,
+    "title": "Pooling alternatives; parameter count and padding confounds reported"
+  },
+  {
+    "figure": 8,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_08.pdf": "adb01bbad94189850944cf17adfbe58803c178656f8ebdb743e0811c8f9763ad",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_08.png": "aad813f5fd6c2a048d1112b6bcc5d4e2dbc96f8c40cce08d4651bd5bcd80f2a8",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/hybrid_improvements_20261210_v1/figures/figure_08_source.csv": "6a5b6bb163c6baa7c6f4242ed7f130ed096e3027710368e697ad0c4ac39266cd"
+    },
+    "nonblank": true,
+    "title": "Native and component-modified ISC-CI; no unsupported combination"
+  }
+]

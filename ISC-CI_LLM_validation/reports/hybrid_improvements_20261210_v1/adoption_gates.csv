@@ -1,0 +1,13 @@
+environment,component,difference,ci_low,ci_high,seeds,episodes,computational_improvement,behavioral_noninferiority,coverage_gate,eligible
+human_original,Q1_explicit,-0.010741537009608716,-0.012448459982374031,-0.00892452424110402,4,512,True,False,see per-comparison coverage; must be >=90%,False
+human_original,I_adaptive,-0.011593376084801325,-0.013534036627687231,-0.009580883722453882,4,512,True,False,see per-comparison coverage; must be >=90%,False
+human_original,P_cardinality,-0.0004526023235723463,-0.001766823893353525,0.0006973521389862166,4,512,False,False,see per-comparison coverage; must be >=90%,False
+human_original,P_product,-9.708168461466417e-05,-0.001368859663041565,0.0010583374849847268,4,512,False,False,see per-comparison coverage; must be >=90%,False
+human_unified,Q1_explicit,-0.004258239676784861,-0.004838176789736543,-0.0036972004956892374,4,512,True,False,see per-comparison coverage; must be >=90%,False
+human_unified,I_adaptive,-0.0044323288313476115,-0.005019657619077264,-0.0038973893573105494,4,512,True,False,see per-comparison coverage; must be >=90%,False
+human_unified,P_cardinality,-0.0002602575481020331,-0.0007232971228255167,0.00020208477858366596,4,512,False,False,see per-comparison coverage; must be >=90%,False
+human_unified,P_product,-0.0005666933257453442,-0.0008781661887599327,-0.0002970608788567217,4,512,False,False,see per-comparison coverage; must be >=90%,False
+v6,Q1_explicit,-0.004688968243278515,-0.006462544271226543,-0.0032654651091572288,4,512,True,False,see per-comparison coverage; must be >=90%,False
+v6,I_adaptive,-0.004862519413718655,-0.006532140271279771,-0.0034169307533091576,4,512,True,False,see per-comparison coverage; must be >=90%,False
+v6,P_cardinality,-0.000558874538432662,-0.001072415715866533,-0.00016628169615839447,4,512,False,False,see per-comparison coverage; must be >=90%,False
+v6,P_product,-0.0009455575291488208,-0.0017502491415441396,-0.0001950701282581659,4,512,False,False,see per-comparison coverage; must be >=90%,False

@@ -6915,3 +6915,117 @@ launch. Did not bypass that rejection. Changed the coordinator to compute/packag
 only by default; repository publication requires a separately authorized --publish
 option or a later explicit push. The unaffected scientific work continues under
 normal workspace permissions. No automatic Git write/push is enabled in this run.
+
+## Hybrid ISC-CI Improvements: New Versioned Study
+
+Implemented the attached hybrid-modeling PRD at03cf649in separate
+hybrid_improvements_20261210_v1artifact/report roots. Reviewed the completed
+foundation reports, theoretical mega PRD, and local original ISC/ISC-CImanuscripts
+(including CIpp23-24support supervision/pooling). Frozen hypotheses, readout inputs,
+uncertainty/adoption rules and resource limits precede new behavioral evaluations.
+
+Reused32frozen context checkpoints. New native-fit manifest contains12ISC40and
+60CI400fits: three independent intermediate B1matrices/four seeds and only the
+three targeted reliability cells, plus cardinality/product pooling for original
+human, unified human and V6. No reference retraining or new labels/APIcalls.
+Each intermediate preserves every prior B1hard invariant; observed displacement
+~.1224-.1229versus~.2448-.2458at the reused endpoints. These are completion-movement
+fractions relative to V6, not independently known semantic accuracy.
+
+TDDRED/GREEN evidence is in hybrid_improvements/TDD_EVIDENCE.md. Initial94-test
+combined preflight passed in20.31seconds; later regression additions are included
+in the authoritative saved preflight.json. Real A0/seed0application smoke finished
+all six matched readouts and unedited original-scorer parity. Source/checkpoint
+hashes are unchanged. Vectorized nested ridge matches the previous decoder.
+
+Important controls: object-disjoint versus known-object reconstruction separate;
+same posterior/memberships for analytic versus learned recalibration; covariance-
+aware estimated gates rather than independent-evidence weighting; exact grid versus
+native-label-head inference named separately; deterministic predictions not fake
+network seeds; shared AA not repeated per matrix. Products and dispersion retain
+equivalent pair information, so only product is trained. Products do NOT solve all
+mean collisions, as an explicit synthetic counterexample demonstrates. Three-
+premise original probes remain OOD evaluation, never additional training supports.
+
+Profiled retained native prefixes:~2.07serial training hours excluding analyses,
+peak process RSS1.28GB; one worker,6GBRSS,25GBdisk,48CPU-hour ceilings. Original
+CI400sampler/loss/optimizer, frozen semantic hubs and128wide layers are preserved.
+Appended pooling capacity is reported, not attributed uniquely to information.
+The coordinator carries remaining stages through original human scoring, paired
+intervals, independent combination gates, ten reports and eight figures. No
+completed-science/publication claim is made before their separate final markers.
+Reproduction/resumption commands are in hybrid_improvements/WORKFLOW.md.
+
+Final expanded preflight:99passed in8.20seconds. Additional guards cover initially
+swappable completion positives versus all completion positives, an input-only
+masking diagnostic with exact pair parity, unknown/undefined entropy preservation,
+unchanged padding/query weights, and report/tamper-safe resumption. These add no
+fits or new feature judgments. The long scientific run remains incomplete until
+its final gate; publication is separate from launch.
+
+Production coordinator launched successfully, recorded PID43158, with caffeinate
+and one-thread BLAS/torch settings. Final launch preflight:100passed in10.16seconds.
+At the first live check6/32application comparisons were complete; the72new native
+fits remained queued. All19frozen code/test/entry/dependency/notes hashes matched.
+The CLI now follows the existing project-root import pattern and is tested without
+PYTHONPATH from an unrelated directory. No paid calls, old artifact edits, or
+publication occurred. Final reports/figures and publication remain completion-gated.
+
+## December 11: Hybrid Analytic Missingness Repair And Resume
+
+Conditional publication check found an interrupted run, NOT a completed study.
+All32application evaluations had completed; the first raw analytic reliability
+cell failed the strict neural completeness guard on intentionally undefined exact
+predictions. No full new training fit had completed. Did not publish partial work.
+
+TDD RED: missing analytic_task_predictions, then four empty-premise-group AxisError
+regressions from the unedited original scorer. GREEN:108tests passed in13.27seconds
+(the resumed coordinator also reruns preflight). The repair reuses analytic_items,
+retains every trial and explicit missingness reasons, rejects unexpected nonfinite
+predictions for defined supports, and leaves the original neural guard unchanged.
+All four mechanisms passed the first real raw-grid cell's original-scorer parity:
+6930item rows each,6877finite predictions; no missing response was filled as zero.
+
+Preserved all19original source snapshots, original code_registry.json, failure
+status/log and preflight, and1344hashes covering the completed32evaluations. The
+five changed implementation files plus new tests/documentation have a separate
+versioned registry selected through active_code_revision.json. Parent snapshots,
+frozen scientific inputs, live sources and completed outputs are all verified.
+This is not a scientific-condition change or a resource-budget reset. See
+hybrid_improvements/ANALYTIC_MISSINGNESS_REPAIR.md and the engineering_revisions/
+analytic_missingness_v1artifact directory for the complete audit trail.
+
+Resumed coordinator recorded PID93914. Completed application work is skipped;
+raw reliability evaluation and the planned training/evaluation stages continue.
+No GitHub push occurred because the full completion gate has not passed.
+
+## December 11: Hybrid Study Completed And Publication Requested
+
+The user's conditional publication request was honored only after scientific
+completion. All 32 application comparisons, 27 raw reliability cells, 108 hub
+cells, 88 native integration cases and 12 pooling analyses are now complete.
+All 72 new fits completed: 12 ISC40, 36 intermediate CI400 and 24 pooling CI400.
+References were reused, not retrained. Ten reports and eight PNG/PDF figures with
+CSV sources passed the final reproducibility, coverage and original-scoring gates.
+No component passed the joint adoption criteria; no unsupported combination was
+trained. This is a scientific result, not an incomplete conditional stage.
+
+Two further audited engineering repairs preserved all completed work. The initial
+wide-table aggregation reached 9.95 GB and triggered the 6 GB memory safeguard.
+Chunked selected-column categorical reading retained all 7,823,970 rows while
+using approximately 1.70 GB standalone peak RSS. Cumulative CPU use and the prior
+violation remain recorded; no cap was raised. TDD RED/GREEN culminated in 113
+passing tests, including original-versus-bounded statistical parity. A final
+novel-stimulus metadata error passed an existing candidate key twice to dict;
+the tested repair preserves the existing ID and refuses a mismatch. Final GREEN:
+115 tests passed in 9.42 seconds, with two unchanged upstream pandas warnings.
+
+The original registry and all successive source snapshots remain intact. Active
+novel_records_v1 is a separate verified successor to bounded_statistics_v1 and
+analytic_missingness_v1; completed outputs and prior report/prediction hashes are
+retained. No scientific condition, scoring threshold or model weight changed in
+these repairs. Reproduction commands and detailed RED/GREEN evidence are in
+hybrid_improvements/WORKFLOW.md and TDD_EVIDENCE.md. Scientific completion is
+recorded in artifacts/hybrid_improvements_20261210_v1/complete.json; remote push
+success is recorded separately in publication_complete.json only after verifying
+the remote main commit. The user's current request authorizes that publication.

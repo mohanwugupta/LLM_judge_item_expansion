@@ -1,0 +1,3 @@
+support,native_x,native_y,product_x,product_y,target_query
+A+B,1,1,0,0,0
+C+D,1,1,1,0,1

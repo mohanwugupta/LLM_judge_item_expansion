@@ -1,0 +1,20 @@
+architecture,x,y,label
+Native ISC-CI,1.6,4.7,"Support embeddings
+(frozen 64D)"
+Native ISC-CI,5.0,4.7,"Context inference
+(128D)"
+Native ISC-CI,8.3,4.7,Context probabilities
+Native ISC-CI,2.0,1.6,Query embedding
+Native ISC-CI,5.2,1.6,"Learned query
+computation"
+Native ISC-CI,8.4,1.6,Membership score
+Hybrid ISC-CI,1.6,4.7,"Support embeddings
+(frozen 64D)"
+Hybrid ISC-CI,5.0,4.7,"Context inference
+(128D)"
+Hybrid ISC-CI,8.3,4.7,Context probabilities
+Hybrid ISC-CI,2.0,1.6,"Explicit / reconstructed
+memberships"
+Hybrid ISC-CI,5.4,1.6,"Posterior-weighted sum
++ optional recalibration"
+Hybrid ISC-CI,8.7,1.6,Membership score

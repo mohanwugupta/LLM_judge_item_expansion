@@ -1,0 +1,20 @@
+{
+  "version": "hybrid_improvements_20261210_v1",
+  "reference_commit": "03cf6497a1dc48884146ac8cbba9cbe8e70ce5d9",
+  "seeds": [0, 1, 2, 3],
+  "matrix_draws": [0, 1, 2],
+  "isc_epochs": 40,
+  "ci_epochs": 400,
+  "episodes_per_epoch": 1024,
+  "readout_train_episodes": 2048,
+  "readout_test_episodes": 512,
+  "readout_l2": 0.01,
+  "bootstrap_draws": 2000,
+  "intermediate_fraction_of_endpoint": 0.5,
+  "semantic_neighbors": 10,
+  "pooling_conditions": ["cardinality", "product"],
+  "workers": 1,
+  "resource_limits": {"rss_bytes": 6000000000, "disk_bytes": 25000000000, "cpu_hours": 48},
+  "no_paid_calls": true,
+  "no_reference_retraining": true
+}
