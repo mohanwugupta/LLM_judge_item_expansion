@@ -50,3 +50,4 @@ ISC-CI_LLM_validation/reports/semantic_characterization_20261209_v1/**/sampled_c
 ISC-CI_LLM_validation/inputs/experience_bayes_20261209_outputs.part*.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/reports/experience_bayes_20261209_v1/*.csv.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/inputs/causal_environments_20261210_outputs.part*.tar.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/inputs/computational_foundations_20261210_outputs.part*.tar.gz filter=lfs diff=lfs merge=lfs -text

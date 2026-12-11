@@ -1,0 +1,18 @@
+{
+  "caveat": "Native2epoch signed-input prefixes retained; extrapolation includes startup and is not a runtime guarantee",
+  "estimated_serial_hours": 5.833129972219467,
+  "peak_process_rss_bytes": 500940800,
+  "profiles": [
+    {
+      "epochs": 2,
+      "id": "human_unified_PCA64_seed0",
+      "seconds": 2.0191603749990463
+    },
+    {
+      "epochs": 2,
+      "id": "v6_PCA64_seed0",
+      "seconds": 1.0399079169146717
+    }
+  ],
+  "workers": 1
+}

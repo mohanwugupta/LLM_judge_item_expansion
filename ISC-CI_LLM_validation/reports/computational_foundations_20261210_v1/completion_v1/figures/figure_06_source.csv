@@ -1,0 +1,13 @@
+condition,mechanism,pearson_r
+human_original_ISC64,exact,0.5140577894157996
+human_original_ISC64,hybrid,0.5243348853760109
+human_original_ISC64,native,0.5412189726770253
+human_unified_ISC64,exact,0.6536456134177624
+human_unified_ISC64,hybrid,0.6366161475242271
+human_unified_ISC64,native,0.5396307315815699
+nova_ISC64,exact,0.5363084001272108
+nova_ISC64,hybrid,0.49632622853258923
+nova_ISC64,native,0.4937138980291879
+v6_ISC64,exact,0.6093103001304344
+v6_ISC64,hybrid,0.6026588777161325
+v6_ISC64,native,0.5281396701878829

@@ -1,5 +1,57 @@
 # Computational Foundations: Execution Status
 
+## Completion Update
+
+The smaller implementation command is now being carried through the remaining
+stages by foundations_finish. The earlier sections below record the initial phase
+and are superseded by this update; they are not a current claim of incompleteness
+in the code. The scientific run itself is still in progress.
+
+The52primary alternative-input CI400fits have started from their retained profile
+prefixes. Native reference models are reused. The completion coordinator runs all
+remaining diagnostics, waits for that queue, profiles/runs one supplementary raw
+human-unified input pilot, and runs12targeted common228standardization sensitivity
+fits (ISC/PCA/SVD, four seeds). These are the required preprocessing controls, not
+a broad representation/source/inventory factorial. All inputs/contexts are fixed
+before training; no new labels, feature judgments or paid calls are made.
+
+Supplementary analyses now include full and common-domain original triplets with
+all verified mapping variants; mode/subspace and feature-specific geometry;
+identical-target NOVA controls; exact-versus-near-duplicate exclusion; verified
+category/original-size probes; existing-milestone accessibility trajectories;
+independently validated context prototypes; explicit analytic context oracles;
+hybrid original-scorer parity; context KL/calibration and query diagnostics;
+matched decision-rule/precision sensitivity; semantic-informed behavioral
+extensions; directly paired information-matched factorial interactions; and
+novel degradation predictions requiring three matrix draws and four seeds.
+
+The coordinator writes numerical synthesis and ten figures with source tables.
+Completion requires source/checkpoint hashes, original scoring parity, all
+planned fits, preserved frozen inputs, baseline/reliability tables and nonblank
+figures. It then packages byte-verified LFS archives locally. Automatic commit/push
+is disabled by default and requires separate authorization; the permission reviewer
+rejected the bundled unattended-publication launch. Publication refuses a pre-existing staged index, changed frozen
+scientific code, changed LFS attributes, a non-main branch or a failed gate; it
+does not reset/rebase/force-push user changes. Interrupted progress/checkpoints
+are preserved. No completed-study claim is made before the final markers exist.
+
+```bash
+export PYTHONPATH=ISC-CI_LLM_validation:.
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+.venv/bin/python -m semantic_retraining.foundations_finish --stage status
+tail -f ISC-CI_LLM_validation/artifacts/computational_foundations_20261210_v1/completion_v1/coordinator.log
+```
+
+Final reports will be under
+`ISC-CI_LLM_validation/reports/computational_foundations_20261210_v1/completion_v1/`.
+Scientific completion and remote publication have separate JSONmarkers. See
+COMPLETION_SPECIFICATION.md for frozen additional choices and limitations.
+
+Current validation:78tests passed in10.50seconds, including a ten-figure/report
+fixture, immutable-report resume, saturated float64 clipping, stable undefined-
+correlation handling, shared-reference interaction draws and a publication gate
+that refuses any Git action before scientific completion.
+
 This implements a staged study, not a claim that the entire implementation
 command has already been completed. Historical artifacts are unchanged.
 

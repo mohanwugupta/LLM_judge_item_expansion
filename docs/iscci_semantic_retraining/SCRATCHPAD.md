@@ -6855,3 +6855,63 @@ decompositions were saved with verified checkpoint/context hashes. Analytic
 generating-context membership is saved as a diagnostic oracle, not a native
 prototype intervention. The detached offline run remains active; no alternative
 production fit has been launched and the full scientific stage remains incomplete.
+
+## Computational Foundations: Completing The Smaller Implementation Command
+
+User explicitly asked to finish the remaining work, not just the initial offline
+pass. Native references and all historical artifacts remain untouched. The52-fit
+contingent plan passed its actual signed-input profile: peak process RSS500,940,800
+bytes; conservative serial5.83hours. Started the native CI400queue detached under
+caffeinate (PID56472), using the existing retained prefixes and fixed paired seeds.
+At this checkpoint41/52new fits had completed. No ISC encoder has been retrained.
+
+Added completion_v1supplements, not edits to earlier results: original triplets in
+common228and each verified full training domain; object-space subspaces and mode
+energies; feature-specific geometry; reconstructed LLM-domain annotations without
+inventing original human task names; exact-only/near-duplicate raw sensitivities;
+identical NOVA-target readouts; verified metadata/category and original size tasks;
+and intermediate-checkpoint accessibility. Original name mappings and exclusions
+are reused rather than guessed.
+
+Completed a real B0hybrid-scoring smoke against the unedited original helper.
+The remaining diagnostic implementation includes independently sampled prototype
+construction/validation, query comparisons on the SAME held-out episodes only
+when validation passes, explicit exact-posterior/generating-context analytic
+readouts, float64clipping diagnostics, context KL/calibration and shared-defined
+semantic-informed/native interaction differences. Existing smoke artifacts are
+retained; corrected prototype and precision outputs use child version2folders.
+
+Required preprocessing sensitivity: grand mean/RMSmatching alone does not match
+coordinate means. Added only human-unified ISC/PCA/SVD common228standardization,
+four seeds each (12fits), with retained two-epoch profiling. This changes spectrum
+as well as mean and is NOT an isolated padding-mean intervention. Original native
+references and the52primary conditions are unchanged. Raw human-unified input is
+one separately resource-gated supplementary fit, not a raw-input factorial.
+
+Statistical safeguards: centered near-constant correlation computation, undefined
+seed statistics cannot produce a false tiny bootstrap p-value, no zero imputation,
+strict paired seed intersections for pilots, no pilot equivalence claims, shared
+AA references, direct environment-by-mechanism interaction intervals and Holm
+families. Novel predictions are degradation DELTAS against the same AAcheckpoint,
+not raw disagreement in a single corrupted network. Every candidate remains saved
+and plausibility flagged; no new human/LLM responses are collected.
+
+New tests include original-score/readout invariants, numerical clipping at1e-9,
+prototype validation, object-space rotation invariance, shared-reference draws,
+report/figure generation and idempotent integrity verification. Current full
+suite:78passed in10.50s. The publisher is tested to refuse partial studies before
+any Git/network action. Source/request/addendum and model/data hashes are frozen
+before the completion coordinator runs. Code changes thereafter stop the gate.
+
+The remaining run is orchestrated end-to-end by foundations_finish: supplements,
+training wait/resume, raw/preprocessing controls, original-parity verification,
+numerical reports, ten PNG/PDFfigures with CSVsources, final reproducibility gates,
+byte-verified LFS bundles, then guarded main-branch commit/push. No broad architecture
+search, training extension, new feature collection or paid API call is authorized.
+Do not claim completion or publication until the separate final markers confirm it.
+
+Permission audit: the reviewer rejected the bundled unattended GitHub-publication
+launch. Did not bypass that rejection. Changed the coordinator to compute/package
+only by default; repository publication requires a separately authorized --publish
+option or a later explicit push. The unaffected scientific work continues under
+normal workspace permissions. No automatic Git write/push is enabled in this run.
