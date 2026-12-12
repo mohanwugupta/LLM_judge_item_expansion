@@ -1,0 +1,24 @@
+{
+  "figure": 8,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_08.pdf": "794f93d2f634f6a046ecfc222cce46093b1af065b2d0bff226eb924193cc4a28",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_08.png": "ff3e8b5641f5c5fb124b567035e3ca4db1e8b8815467a8a26cf99b400642f04c",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_08_source.csv": "514e04522c06afefabb85d6dfda59931023e74b0f42bf651427f31b9661141ff"
+  },
+  "nonblank": true,
+  "note": "Registered feasibility failure, not cross-category absence or behavioral irrelevance. No valid primary draws: no task-effect estimates. Necessary/sufficient claims are not supported.",
+  "scientific_status": "scientific_stop",
+  "signature": "8c285866a404ca309c802beebc823f00366d2903566dd6753fda944b23deea18",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_contrasts.csv": "797717f9e722749cfec2c4c2c860451602de487132d40476b5e03094dbed0910",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_interactions.csv": "f9b7682668a52b148c5d15a99ba4e81f1544cfd3915e35e852b97b198b6fc5af",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv": "e932da6594e0ee9de45543b115bd517088918738d47f4c5d68261e94dc07daff"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_contrasts.csv",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_interactions.csv"
+  ],
+  "title": "Cross-category task consequences: UNTESTED",
+  "undefined_rows_not_zero_filled": 0
+}

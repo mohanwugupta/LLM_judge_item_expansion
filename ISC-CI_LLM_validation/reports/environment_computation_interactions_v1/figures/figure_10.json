@@ -1,0 +1,22 @@
+{
+  "figure": 10,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_10.pdf": "e03c90789d73026fb496f6dc909270d4739e0179838a2c228592d6617f16f583",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_10.png": "0b4f575e48ce907421fb0b8d0fa886fb47d765080ed529bc9313cf042fd5696d",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_10_source.csv": "9e1998753cc5735504f0f8a4168362bcb0b39476c1956358edc79db45f43759d"
+  },
+  "nonblank": true,
+  "note": "Counts of prespecified outcome tests, not independent effect estimates. Distinguish deterioration, noninferiority, missing coverage and inconclusive precision; do not relax the frozen adoption gates.",
+  "scientific_status": "evaluated",
+  "signature": "85176391f3961f438caa416ed7aebeb4e696fca32a47306f050c497e273b49ac",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_gates.csv": "226041042dc702e75d33090da84b1413f661f0c99f7e170b10ed6a3e7e86ae16",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_outcomes.csv": "f60a4b1eb6d821566f46b9813301def92bc59a27f711e4e49f67f2aa770f275e"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_outcomes.csv",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_gates.csv"
+  ],
+  "title": "Behavioral tradeoffs and adoption-gate failures",
+  "undefined_rows_not_zero_filled": 0
+}

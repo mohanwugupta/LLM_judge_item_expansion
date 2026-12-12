@@ -1,0 +1,22 @@
+{
+  "figure": 5,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_05.pdf": "d134d7642a2d44c844233e83e41ba961a3152ba2afd32ef74e9602ed53599cf5",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_05.png": "cb5dfa277ce8a8867fa7da3c1e2d01f418e4ce5c8da10802dd8ce360dd6e0777",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_05_source.csv": "01e5666a7a44d35450b5186e1ff9ee693ba9a1295184a3a783a8461f5f88dc44"
+  },
+  "nonblank": true,
+  "note": "Each point is a paired representation/partition/draw/seed/decoder. Exact-support memberships supply the posterior; no CI training on excluded targets. Descriptive association, not causal mediation.",
+  "scientific_status": "evaluated",
+  "signature": "a6b5bc5af05117ee3206219845a2f67137a09f1180400642883fa4ac33860517",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/query_diagnostics.csv": "1cab9aaa5e2c3c644b128f14313379414b725d2ae7d731e8240a0d26fca3f7a2",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv": "9cd950852358eedf72dfc10f1797ec06192a62eef2f51d8cbd7cb3f69b090bc2"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/query_diagnostics.csv"
+  ],
+  "title": "Accessibility and reconstructed query prediction",
+  "undefined_rows_not_zero_filled": 0
+}

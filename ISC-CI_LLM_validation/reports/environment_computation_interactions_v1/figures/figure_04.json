@@ -1,0 +1,20 @@
+{
+  "figure": 4,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_04.pdf": "667e83e3cbc476c714893295a359930123ad33e52b5ff62457a0f48a839183c5",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_04.png": "a27f1cc0c8ad190aa38a5b7e4d628a2d6261861b32edc216eee61f46079cad9e",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_04_source.csv": "0d9e1a65833f8fb767573e574dee1f673ca9c05ad3ce5ccf42051f3e2345727f"
+  },
+  "nonblank": true,
+  "note": "Frozen representations have seen these target properties. Fixed-budget nonlinear decoder failure is not proof of information absence.",
+  "scientific_status": "evaluated",
+  "signature": "d5d89efd9a9afdb9f8be089bda283b641041d3144c6c513852591311e2ef4a5e",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv": "9cd950852358eedf72dfc10f1797ec06192a62eef2f51d8cbd7cb3f69b090bc2"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv"
+  ],
+  "title": "Linear, logistic and nonlinear accessibility",
+  "undefined_rows_not_zero_filled": 0
+}

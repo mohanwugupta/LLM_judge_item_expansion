@@ -1,0 +1,61 @@
+{
+  "allow_training": true,
+  "maximum_fits": 48,
+  "no_stage_extensions": true,
+  "planned_fits": 0,
+  "scientific_stops": [
+    {
+      "draw": 0,
+      "environment": "v6",
+      "reasons": [
+        "D1cross_invalid_target_or_constraints",
+        "D2matchedrandom_invalid_target_or_constraints",
+        "control_not_separated"
+      ]
+    },
+    {
+      "draw": 1,
+      "environment": "v6",
+      "reasons": [
+        "D1cross_invalid_target_or_constraints",
+        "D2matchedrandom_invalid_target_or_constraints",
+        "control_not_separated"
+      ]
+    },
+    {
+      "draw": 2,
+      "environment": "v6",
+      "reasons": [
+        "D1cross_invalid_target_or_constraints",
+        "D2matchedrandom_invalid_target_or_constraints",
+        "control_not_separated"
+      ]
+    },
+    {
+      "draw": 0,
+      "environment": "nova",
+      "reasons": [
+        "D1cross_invalid_target_or_constraints",
+        "control_not_separated"
+      ]
+    },
+    {
+      "draw": 1,
+      "environment": "nova",
+      "reasons": [
+        "D1cross_invalid_target_or_constraints",
+        "control_not_separated"
+      ]
+    },
+    {
+      "draw": 2,
+      "environment": "nova",
+      "reasons": [
+        "D1cross_invalid_target_or_constraints",
+        "control_not_separated"
+      ]
+    }
+  ],
+  "status": "scientific_stop",
+  "trained_fits": []
+}

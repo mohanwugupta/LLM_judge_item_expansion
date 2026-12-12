@@ -1,0 +1,11 @@
+environment,measure,value,label,data_kind
+nova,Attempted independent draws,3.0,nova / Attempted independent draws,feasibility_diagnostic_not_behavior
+nova,Valid primary draws,0.0,nova / Valid primary draws,feasibility_diagnostic_not_behavior
+nova,Minimum registered removals per draw,15248.0,nova / Minimum registered removals per draw,feasibility_diagnostic_not_behavior
+nova,Minimum achieved removals per draw,15248.0,nova / Minimum achieved removals per draw,feasibility_diagnostic_not_behavior
+nova,Maximum removal shortfall,0.0,nova / Maximum removal shortfall,feasibility_diagnostic_not_behavior
+v6,Attempted independent draws,3.0,v6 / Attempted independent draws,feasibility_diagnostic_not_behavior
+v6,Valid primary draws,0.0,v6 / Valid primary draws,feasibility_diagnostic_not_behavior
+v6,Minimum registered removals per draw,3636.0,v6 / Minimum registered removals per draw,feasibility_diagnostic_not_behavior
+v6,Minimum achieved removals per draw,2956.0,v6 / Minimum achieved removals per draw,feasibility_diagnostic_not_behavior
+v6,Maximum removal shortfall,680.0,v6 / Maximum removal shortfall,feasibility_diagnostic_not_behavior

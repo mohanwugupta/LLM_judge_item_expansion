@@ -7029,3 +7029,167 @@ hybrid_improvements/WORKFLOW.md and TDD_EVIDENCE.md. Scientific completion is
 recorded in artifacts/hybrid_improvements_20261210_v1/complete.json; remote push
 success is recorded separately in publication_complete.json only after verifying
 the remote main commit. The user's current request authorizes that publication.
+
+## December 11: Environmental And Computational Interactions V1
+
+Implementing the new attached batch against b53b407, under separate
+environment_computation_interactions_v1 artifact/report roots. Read mega_prd and
+the preceding causal, computational and hybrid specifications/results. Historical
+scientific code, matrices, predictions, checkpoints and reports are unchanged.
+The four scientific workstreams are sampling experience, target-excluded semantic
+learning, environment-by-mechanism interactions, and cross-category structure;
+the supplemental workstream repairs inference and adds a truly independent query
+readout. No paid calls, new labels, human responses or reference retraining.
+
+Completed early inexpensive work: 100 exact sampling-policy/environment cases
+(original/unified human, V6, NOVA) with Monte Carlo native-sampler exposure checks
+and original-scorer parity. Uniform sampling reproduces native episode arrays,
+RNG and training prefixes exactly; nonuniform Adam/RNG resume also matches. Two
+actual native two-epoch profiles are retained, not retimed zero-update resumes.
+The first prespecified V6 specificity/seed0 CI400 fit starts after its separate
+25-test scientific gate, while final report integration is prepared. This does
+not wait for unrelated workstream preparation or select a condition by outcomes.
+
+The undefined-statistic defect was reproduced: 114 of 284 frozen computational
+contrasts had undefined observed values with numerical p-values. Exact targets
+slightly above one caused invalid Bernoulli target entropy. Rebuilding losses
+from saved predictions with float64 validation and <=1e-12 roundoff correction
+removes the numerical missingness without any model forwards or retraining.
+Guard-only and rebuilt tables are separately saved. Nonfinite observed values
+now suppress inference, finite bootstrap denominators are explicit, and Holm
+retains all family members while correcting defined tests only. The complete
+original outcome inventory yields 432 adoption checks and no eligible components;
+frozen decisions are unchanged. See reports/E for numerical audit and sources.
+
+Reused 33 environment/analytic leaves and 136 historical neural evaluations in C.
+The deduplicated plan adds 148 CI400 fits (64 sampling, 84 targeted PCA/SVD null
+crossings) and 64 target-excluded ISC40 fits, plus 24 small independent query
+readouts and separate decoder/trajectory jobs. Uniform and all matching controls
+are reused. The initial native-only forecast is 7.21 serial hours / 21.63 with
+3x contingency, excluding analyses and small readouts; measured input-specific
+profiles and the shared 48 CPU-hour, 25 GB, 6 GB RSS safeguards still gate work.
+One neural-fit lock prevents concurrent training; independent analyses may run
+alongside it. Partial checkpoints retain Adam/RNG and immutable input identities.
+
+D has zero valid primary draws under the registered feasibility gates. V6 source
+constraints limit removal; relaxed candidates are separately named. NOVA fails
+registered bridge-change/separation thresholds. This is a feasibility result for
+this construction, not proof that manipulation is impossible or bridges are
+behaviorally irrelevant. Invalid candidates are not trained; task-specific causal
+effects remain untested. Do not relax gates retrospectively or manufacture zeros.
+
+Each module has RED-before-implementation and GREEN evidence in the corresponding
+study docs and validation logs. Final combined preflight, source/code registries,
+missing_fit_manifest.json, resource_forecast.json and per-workstream completion
+records are authoritative. The batch is not complete merely because preparation
+or early analyses finished. Final ten reports, HTML, ten source-backed figures,
+paired uncertainty and publication remain gated on completed workstreams or
+documented scientific feasibility stops. No completed-study push is claimed here.
+
+Sampling resumption audit found that the inherited native state signature does
+not contain the new context prior. Added external per-milestone journals binding
+prior-file SHA, condition, seed, epoch, native signature and untouched state SHA.
+RED caught missing binding checks, RNG corruption accepted by weights-only checks,
+and milestone/exposure mismatch; GREEN now rejects all three. Original training
+code and updates remain unchanged. The human two-epoch prefix and first complete
+V6 specificity/seed0 state were attested by deterministic content-level replay,
+including Adam/RNG/sampling counts. The400-epoch validation replay took117.888087
+CPU seconds, is charged separately, and did not change the original checkpoint
+or state hashes. It is not an additional experimental condition. Subsequent
+resumes must verify the prior journal; no silent policy substitution is allowed.
+
+Publication regression tests additionally require every artifact referenced by
+completion records to be archived, even an intermediate state. This avoids
+restoration failures caused by omitting bound files. RED/GREEN validation logs
+are retained and packaged; compressed report tables are Git LFS tracked. The
+optional --publish-on-complete path remains strictly scientific/hash gated.
+
+The final stable source-bound preflight passed 305 tests in 40.56 seconds,
+with two unchanged upstream pandas warnings and no source changes during tests.
+The 29-file code registry was frozen before the detached coordinator launch.
+The coordinator is running with --publish-on-complete, under the existing
+resource bounds and one-neural-fit lock. At the latest observed status, six
+of 64 A native models were complete; B had completed five scheduled diagnostic
+jobs and was still running. C, D and the E independent readouts remained queued.
+These are progress observations, not scientific completion or publication.
+Use the workflow's status command for current counts. Final outputs and remote
+publication remain conditional on all completion, statistics and integrity gates.
+
+## December 12: Resume Environmental Interaction Evaluations
+
+The first coordinator completed all 212 unconditional main fits and A/B/C but
+stopped before finalization: D passed an anonymous dict where the frozen context
+simulation needs row.name for deterministic seeding; E's fourteenth readout
+finished 80 optimization passes but exceeded scorer parity by a float32 batching
+effect (approximately 0.000012 versus tolerance 0.00001). Thirteen E readouts
+were already complete. No main model needs retraining.
+
+Applied a separately recorded evaluation_resume_v1 engineering successor,
+preserving original source snapshots, code registry and 11,149 completion/output/
+checkpoint hashes. D retains the named Series. Unfinished E behavioral inference
+is rowwise through the same frozen weights, making upstream and reusable scorer
+batch partitions numerically identical without relaxing tolerance. Actual failed
+checkpoint parity is now exactly zero for induction (874 arguments) and phenomena
+(4,006). Original thirteen completed readouts remain unchanged; the fourteenth
+reuses its saved 80-pass optimizer state. A/B/C are verified and skipped.
+
+RED covered the original context failure, completed-workstream reexecution and
+missing archived successor validation. Targeted GREEN: 72 passed in 4.26 seconds.
+Stable full source-bound GREEN: 311 passed, two unchanged upstream warnings,
+30.32 seconds. Evidence and commands: environment_computation_interactions/
+RECOVERY_TDD.md and the new study's validation/recovery logs. Resource counters,
+scientific settings and conditional C6 scope are unchanged. Resume/publication
+are still completion-gated; this note does not claim final scientific completion.
+
+The first resume stopped before job dispatch because the original D preparation
+manifest retained its original source SHA. The evaluation_resume_v2 successor
+now verifies that original code SHA against archived bytes and the current code
+against the tested successor, rejecting data changes or unregistered hashes.
+Both prior registries and the D manifest remain unchanged; the pointer change
+names and hashes its predecessor. Mandatory publication members now include all
+source snapshots required by the registry, including preserved failure logs.
+Added RED tests cover these cases. Final targeted GREEN: 75 passed in 3.70 seconds;
+stable full GREEN: 314 passed, two upstream warnings, 30.46 seconds. AST parity
+confirms unchanged readout architecture/optimizer/schedule and D manipulation,
+policy, preparation and training functions. All evidence is in validation/recovery.
+
+The repaired detached coordinator was launched with --publish-on-complete and
+observed alive after preparation and the inexpensive E audit completed. A separate
+read-only check confirms that D's original manifest verifies through its archived
+source binding and still schedules zero new D fits. The current launch is a
+resume, not a rerun of the 212 completed main models. Scientific completion,
+remaining readouts/evaluations, conditional C6 decision and final publication
+are still pending; historical failed attempts remain visible in coordinator.log.
+
+## December 12: Environmental Interaction Batch Complete
+
+All 212 unconditional native models, all 24 independent readouts, and A--E
+workstreams are complete. The registered conditional C6 gate did not trigger;
+no extra fits were launched. D remains a documented manipulation-feasibility
+stop, not an estimated zero behavioral effect. All 24 readouts passed their
+registered validation-convergence diagnostic. No component passed the joint
+adoption criteria. Ten root reports, ten PNG/PDF figures with source tables,
+the consolidated HTML report, and the scientific reproducibility manifest are
+written and verified. Source, checkpoint and report integrity checks pass.
+Resource accounting ended at 31,603.62 checked CPU seconds, 4.653 GB maximum
+observed RSS, and 18.061 GB local study artifacts, within the unchanged caps.
+
+Automatic publication staged the completed study and 23 verified Git LFS
+archives, then stopped because INDEPENDENT_QUERY_APPLICATION.md contains one
+extra blank line at EOF. Preserve its verified bytes and all scientific hashes:
+the manual publication continuation uses git -c core.whitespace=-blank-at-eof
+diff --cached --check, disabling only that cosmetic check for this invocation,
+not changing repository configuration or evaluation gates. All 291 staged paths
+were confirmed to belong to this study. Completion and remote-publication
+records remain distinct; publication_complete.json is written only after the
+remote main commit is verified. No science or figures are regenerated.
+
+The 48 Git LFS objects (approximately 16 GB) uploaded, but the idle SSH transport
+closed before the branch update. The retry uses command-local SSH keepalives.
+GitHub then rejected B/query_diagnostics.csv (746,841,462 bytes), the only
+remaining ordinary Git blob above 100 MB. Added an exact-path Git LFS attribute
+without changing the CSV, report manifest, archive, scientific code or outputs.
+The rejected unpublished commit is preserved on local branch
+archive/environment-interactions-pre-lfs-20261212; only that unpublished commit
+is amended to replace the large blob with its LFS pointer. No published history
+is rewritten and no force push is used. Uploaded objects are reused on retry.

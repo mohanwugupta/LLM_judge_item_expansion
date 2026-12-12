@@ -1,0 +1,9 @@
+{
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/nova_D0_seed2/native/items.csv.gz": "f045b81bc0a6d4148fcb7a8ba3f66835ff306a673f4a4064c7b10b8ee1b38a49",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/nova_D0_seed2/native/scorer_parity.csv": "abc63985456d4bc3a7e397f85e8f17f364d27b4b1147f05da7ba277c8e82fa0d",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/nova_D0_seed2/native/trials.csv.gz": "cd49afb4daf2e604f57a3d2bff0a7b274e51c170120a492e9721fa82d56ae966"
+  },
+  "fixed_decision_parameters": true,
+  "original_scorer_parity": true
+}

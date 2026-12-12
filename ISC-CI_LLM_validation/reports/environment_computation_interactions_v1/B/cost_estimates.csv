@@ -1,0 +1,17 @@
+environment,partition,new_isc40_fits,objects,outputs,patterns,estimated_peak_bytes,estimated_disk_bytes,estimated_cpu_hours,requires_measured_profile_before_full_fit,method,no_ci_fits
+human_unified,stratified_draw0,4,350,2887,6707,444596536,161915776,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+human_unified,coherent_draw0,4,350,2813,6531,435816328,158250112,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+human_unified,cross_category_draw0,4,350,2888,6707,444654320,161965312,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+human_unified,matched_random_draw0,4,350,2863,6676,442403968,160726912,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+human_unified,stratified_draw1,4,350,2881,6695,443936200,161618560,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+human_unified,coherent_draw1,4,350,2840,6537,437493328,159587584,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+human_unified,cross_category_draw1,4,350,2888,6696,444366208,161965312,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+human_unified,matched_random_draw1,4,350,2859,6674,442121904,160528768,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,stratified_draw0,4,277,11523,5839,857363584,587466112,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,coherent_draw0,4,277,11511,5833,856185952,586871680,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,cross_category_draw0,4,277,11526,5832,856853120,587614720,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,matched_random_draw0,4,277,11505,5827,855313936,586574464,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,stratified_draw1,4,277,11511,5832,856091360,586871680,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,coherent_draw1,4,277,11520,5838,857116400,587317504,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,cross_category_draw1,4,277,11526,5839,857516104,587614720,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True
+v6,matched_random_draw1,4,277,11506,5825,855175576,586624000,,True,Actual retained target width/pair count; 5 milestone model+resume pairs; epoch1 profiling prefix; dense diagnostics allowance,True

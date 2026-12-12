@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "911af74708cc546d2ad0adcf755bbe4d98dda5c351fb51c10bd925c7298202f6",
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/common_D0_calibration.csv": "b773936540febe80e0ab966ddf4b77da07dcc0233739be4a095466826ab4274d",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/common_D0_probabilities.npz": "1ebcf9fdfa85924f6e715f1639a06153fdbf3df94c0d0e07c5533fd54cd1b57c",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/common_D0_query_diagnostics.csv": "3c041c755c86a001c0a43e64fbce348c48d04e80f6223e5e42168e6e3eb6de4e",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/native/complete.json": "26cc111c55543874077783ff23694d657cc364247724d9cc61a7bd006f3eaf24",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/native/items.csv.gz": "cd46528c1ad2d62e8517156be7d6889dcdac908f95797c62ca3b045f784aca30",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/native/scorer_parity.csv": "8dadfdadc62ada1d9dd8dd4ca95118377162cb52ceeac6d85c7d5d43e1945c24",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/native/trials.csv.gz": "97f5595916060076aee46e5050cd4e5f75db7855d70a330db4c10e0805e8c32b",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/own_calibration.csv": "b773936540febe80e0ab966ddf4b77da07dcc0233739be4a095466826ab4274d",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/own_probabilities.npz": "1ebcf9fdfa85924f6e715f1639a06153fdbf3df94c0d0e07c5533fd54cd1b57c",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/neural/v6_D0_seed0/own_query_diagnostics.csv": "3c041c755c86a001c0a43e64fbce348c48d04e80f6223e5e42168e6e3eb6de4e"
+  }
+}

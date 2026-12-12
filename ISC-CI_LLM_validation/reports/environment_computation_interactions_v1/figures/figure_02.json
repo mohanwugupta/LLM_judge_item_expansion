@@ -1,0 +1,22 @@
+{
+  "figure": 2,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_02.pdf": "99ba3adcd9876da96ccca7348df220971f69187e173e5b9edf5a56d452271cb3",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_02.png": "46b0d21c99e4f10f67f1c3ed848ec0c6e376d06d0f98f8f2ba4f680b7ba5c312",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_02_source.csv": "bb13c1bc62238624cf3c245c563410d1221a6990dbe15d21426e1805688e09e9"
+  },
+  "nonblank": true,
+  "note": "Prespecified policy families, equal-weight means across four seeds and three shuffled draws where applicable; descriptive points, not CIs. Full IDs join A/manifest.json. Paired intervals remain in A/paired_computational_intervals.csv.",
+  "scientific_status": "evaluated",
+  "signature": "19a3e3fae9afd2960dfef1e7b429b07059a127124d1566213657177450f15de2",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/environment_computation_interactions_v1/A/manifest.json": "72a19f5b4536133a9104e712ffeabd842aa4d616b52ebbe59192e0da95bf71e3",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/computational_summary.csv": "93237d27dc1b5ff1539d78b2668dde8ceba3fe014643edb4b29cc780f2ca225a"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/computational_summary.csv",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/environment_computation_interactions_v1/A/manifest.json"
+  ],
+  "title": "Exact-reference versus learned query inference",
+  "undefined_rows_not_zero_filled": 0
+}

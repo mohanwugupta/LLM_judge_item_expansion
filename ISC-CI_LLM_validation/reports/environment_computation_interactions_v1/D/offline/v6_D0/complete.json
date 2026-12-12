@@ -1,0 +1,14 @@
+{
+  "exact_posterior": true,
+  "expectation": "MC supports, not exhaustive exact expectation",
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/common_D0_probabilities.npz": "9203a5c4871209e52163b902b74799d518e002698b07ed181f0197dc52c520a9",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/exact/complete.json": "3b8693c42ddb75a1746ea88d33047c514b6fa6be0c38e15d124fd9a90d70a706",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/exact/items.csv.gz": "016442573c0a420d23e40a0e2ad5a4fdeff4e47bb226d15d77b52fb00cbc7b7a",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/exact/scorer_parity.csv": "048fd9a5740f2d3f4895338db3837a5009fe06265dafd33c24495816b5678965",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/exact/trials.csv.gz": "a6703ab5862a6b8b83ba8e46ccba23e94e94c29d131747cbb56f5495090a37ff",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/own_probabilities.npz": "9203a5c4871209e52163b902b74799d518e002698b07ed181f0197dc52c520a9",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/probes.csv": "ae7c581fd0a88311bcb26a0e3c174a125cf9e02cd5eb815099588e7094a6fca6",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/static_items.csv.gz": "2f4dc21b62f5845cf68718242b16a9082f397cdfcaa9ef33d2b7ecaa280199c1"
+  }
+}

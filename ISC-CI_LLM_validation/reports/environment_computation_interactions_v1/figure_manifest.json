@@ -1,0 +1,216 @@
+[
+  {
+    "figure": 1,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_01.pdf": "59152a1a44e6d5e4153adad85accb590f8b1d6e36483f739fd1975c6bb7763d8",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_01.png": "184c8f39e81566b652371515e8928a764a360f9569de0c0aa0df6bd7a18ecc37",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_01_source.csv": "c7c2df869d2b9383a5512a3a3b381c34aea94436e07302bf11e68c842cce8a37"
+    },
+    "nonblank": true,
+    "note": "Effective contexts under each registered prior; exact prior moments. Posterior uncertainty and MC parity remain in the source tables.",
+    "scientific_status": "evaluated",
+    "signature": "9eaeaedcaae241885a8bd245f1e20137a14597ba9cbbcdb42bb3c263f114537c",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/experience_summary.csv": "3fc40e83cd3b2d3a1d9033de7309b19cea1d9801a089eb62d6ccbfe7d7305003"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/experience_summary.csv"
+    ],
+    "title": "Context sampling and induced experience",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 2,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_02.pdf": "99ba3adcd9876da96ccca7348df220971f69187e173e5b9edf5a56d452271cb3",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_02.png": "46b0d21c99e4f10f67f1c3ed848ec0c6e376d06d0f98f8f2ba4f680b7ba5c312",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_02_source.csv": "bb13c1bc62238624cf3c245c563410d1221a6990dbe15d21426e1805688e09e9"
+    },
+    "nonblank": true,
+    "note": "Prespecified policy families, equal-weight means across four seeds and three shuffled draws where applicable; descriptive points, not CIs. Full IDs join A/manifest.json. Paired intervals remain in A/paired_computational_intervals.csv.",
+    "scientific_status": "evaluated",
+    "signature": "19a3e3fae9afd2960dfef1e7b429b07059a127124d1566213657177450f15de2",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/environment_computation_interactions_v1/A/manifest.json": "72a19f5b4536133a9104e712ffeabd842aa4d616b52ebbe59192e0da95bf71e3",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/computational_summary.csv": "93237d27dc1b5ff1539d78b2668dde8ceba3fe014643edb4b29cc780f2ca225a"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/computational_summary.csv",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/artifacts/environment_computation_interactions_v1/A/manifest.json"
+    ],
+    "title": "Exact-reference versus learned query inference",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 3,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_03.pdf": "f1908cab4e3b2f336fb33d95cb3af8bd13a976000a092d488a6cc7572d038d1d",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_03.png": "f99035cfc52d36a916d5e72389ff8af7c1df5ba4f27fed2e1115ed6137b28c98",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_03_source.csv": "bfaa26ed5a8dc8d3fe46b9a84647160a65ebf9e4b188d602fb73c12da3544161"
+    },
+    "nonblank": true,
+    "note": "Descriptive macro feature/seed/draw balanced Brier; lower is better. OOF decoder transfer on known objects, not encoding unseen concepts. Paired tests are separate.",
+    "scientific_status": "evaluated",
+    "signature": "2e8fd5519b7ab24552fd96de8c04db18e4ba2118ab9df9d5908357b181f3c792",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/paired_contrasts.csv": "16891d595a7cf460f473afe9844599c433d4d6cdcea6d436322ad122cac82fdb",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv": "9cd950852358eedf72dfc10f1797ec06192a62eef2f51d8cbd7cb3f69b090bc2"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/paired_contrasts.csv"
+    ],
+    "title": "Target-excluded semantic property recovery",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 4,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_04.pdf": "667e83e3cbc476c714893295a359930123ad33e52b5ff62457a0f48a839183c5",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_04.png": "a27f1cc0c8ad190aa38a5b7e4d628a2d6261861b32edc216eee61f46079cad9e",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_04_source.csv": "0d9e1a65833f8fb767573e574dee1f673ca9c05ad3ce5ccf42051f3e2345727f"
+    },
+    "nonblank": true,
+    "note": "Frozen representations have seen these target properties. Fixed-budget nonlinear decoder failure is not proof of information absence.",
+    "scientific_status": "evaluated",
+    "signature": "d5d89efd9a9afdb9f8be089bda283b641041d3144c6c513852591311e2ef4a5e",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv": "9cd950852358eedf72dfc10f1797ec06192a62eef2f51d8cbd7cb3f69b090bc2"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv"
+    ],
+    "title": "Linear, logistic and nonlinear accessibility",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 5,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_05.pdf": "d134d7642a2d44c844233e83e41ba961a3152ba2afd32ef74e9602ed53599cf5",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_05.png": "cb5dfa277ce8a8867fa7da3c1e2d01f418e4ce5c8da10802dd8ce360dd6e0777",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_05_source.csv": "01e5666a7a44d35450b5186e1ff9ee693ba9a1295184a3a783a8461f5f88dc44"
+    },
+    "nonblank": true,
+    "note": "Each point is a paired representation/partition/draw/seed/decoder. Exact-support memberships supply the posterior; no CI training on excluded targets. Descriptive association, not causal mediation.",
+    "scientific_status": "evaluated",
+    "signature": "a6b5bc5af05117ee3206219845a2f67137a09f1180400642883fa4ac33860517",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/query_diagnostics.csv": "1cab9aaa5e2c3c644b128f14313379414b725d2ae7d731e8240a0d26fca3f7a2",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv": "9cd950852358eedf72dfc10f1797ec06192a62eef2f51d8cbd7cb3f69b090bc2"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/query_diagnostics.csv"
+    ],
+    "title": "Accessibility and reconstructed query prediction",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 6,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_06.pdf": "b381eae472918e2e2951fdc867f2826f1cac23cf74c7254fc1fda20f90e28eb3",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_06.png": "d09847c0134b6ccec412544a7f28dd38079def436edb5c0c1319ecd46a93d55f",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_06_source.csv": "87de6905c7325c830cc143e79073e83de055b136edd59debb9b57d3b1ff1c57b"
+    },
+    "nonblank": true,
+    "note": "Direct paired interaction estimates and intervals, not differences of significance. No averaging correlations across datasets. Other stages and task interactions remain in C tables.",
+    "scientific_status": "evaluated",
+    "signature": "e7fc564f483bea803c5abaa4367b5b25b01c7e3e8b23552673579899f993807f",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/C/interaction_estimates.csv": "8b36a20c9ce313ad83a0dc8face757929ee6c389bcbcc5581b6412205bcb2359"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/C/interaction_estimates.csv"
+    ],
+    "title": "Environment by computational mechanism interactions",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 7,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_07.pdf": "b1851ffa99f6f1d7114e16bd4bae0de1f0b91c30bfb79607b44cd06448275ba3",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_07.png": "05d8ab70c2affa49cc80fbb7e3ad4b5ac31931ba528ad2f2fafc9cb66742ad70",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_07_source.csv": "68a96b192b3bfceac43db05a5a51d4cfe58b427bd5cf604ba0e638eae4873b23"
+    },
+    "nonblank": true,
+    "note": "All candidates, including invalid and separately named relaxed draws. Bridge decrease is a structural diagnostic, not a behavioral effect. Registered drop gate: 0.05; separation gate: 0.02; control movement: 0.25.",
+    "scientific_status": "evaluated",
+    "signature": "a7c6bdf6feca52c2db36d876e9ec76ea06539cfb7ab499f86bd0fbe06b720e26",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv": "e932da6594e0ee9de45543b115bd517088918738d47f4c5d68261e94dc07daff"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv"
+    ],
+    "title": "Cross-category manipulation validity",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 8,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_08.pdf": "794f93d2f634f6a046ecfc222cce46093b1af065b2d0bff226eb924193cc4a28",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_08.png": "ff3e8b5641f5c5fb124b567035e3ca4db1e8b8815467a8a26cf99b400642f04c",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_08_source.csv": "514e04522c06afefabb85d6dfda59931023e74b0f42bf651427f31b9661141ff"
+    },
+    "nonblank": true,
+    "note": "Registered feasibility failure, not cross-category absence or behavioral irrelevance. No valid primary draws: no task-effect estimates. Necessary/sufficient claims are not supported.",
+    "scientific_status": "scientific_stop",
+    "signature": "8c285866a404ca309c802beebc823f00366d2903566dd6753fda944b23deea18",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_contrasts.csv": "797717f9e722749cfec2c4c2c860451602de487132d40476b5e03094dbed0910",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_interactions.csv": "f9b7682668a52b148c5d15a99ba4e81f1544cfd3915e35e852b97b198b6fc5af",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv": "e932da6594e0ee9de45543b115bd517088918738d47f4c5d68261e94dc07daff"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_contrasts.csv",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/task_interactions.csv"
+    ],
+    "title": "Cross-category task consequences: UNTESTED",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 9,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_09.pdf": "4ac0e3051c10fdc912c0629a5ea2c5a3abbf9f9bdfcc43566b0f8c5661c6b407",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_09.png": "799cb46994a132a35938b518eb73f3ef035ce306f4c2603dbae03b13a7fb3beb",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_09_source.csv": "2edb65084ac2a51348ea988f1211c2e772078c66c96c8cbe28b7239d0ba24b08"
+    },
+    "nonblank": true,
+    "note": "Four-seed paired Brier-excess contrasts; positive learned-minus-reference favors the reference. Analytical-superiority interpretation is forbidden if any readout fails convergence.",
+    "scientific_status": "evaluated",
+    "signature": "c8fa52bddb714d5c2c1f85e995ca7adbe798a2bfbaff79da263d5e66d359ed06",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_application_status.csv": "d8537a68567a60911579f3001928f20073d21427ae7d60f0fe9b1062ed244b21",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_computational.csv": "33dffd1542dcf2541020e329c251babfa8d5c33be530c7b48b8a81fa643db281"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_computational.csv",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_application_status.csv"
+    ],
+    "title": "Mathematical versus independently learned application",
+    "undefined_rows_not_zero_filled": 0
+  },
+  {
+    "figure": 10,
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_10.pdf": "e03c90789d73026fb496f6dc909270d4739e0179838a2c228592d6617f16f583",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_10.png": "0b4f575e48ce907421fb0b8d0fa886fb47d765080ed529bc9313cf042fd5696d",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_10_source.csv": "9e1998753cc5735504f0f8a4168362bcb0b39476c1956358edc79db45f43759d"
+    },
+    "nonblank": true,
+    "note": "Counts of prespecified outcome tests, not independent effect estimates. Distinguish deterioration, noninferiority, missing coverage and inconclusive precision; do not relax the frozen adoption gates.",
+    "scientific_status": "evaluated",
+    "signature": "85176391f3961f438caa416ed7aebeb4e696fca32a47306f050c497e273b49ac",
+    "source_hashes": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_gates.csv": "226041042dc702e75d33090da84b1413f661f0c99f7e170b10ed6a3e7e86ae16",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_outcomes.csv": "f60a4b1eb6d821566f46b9813301def92bc59a27f711e4e49f67f2aa770f275e"
+    },
+    "source_tables": [
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_outcomes.csv",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/adoption_gates.csv"
+    ],
+    "title": "Behavioral tradeoffs and adoption-gate failures",
+    "undefined_rows_not_zero_filled": 0
+  }
+]

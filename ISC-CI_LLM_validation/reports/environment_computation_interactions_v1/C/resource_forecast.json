@@ -1,0 +1,16 @@
+{
+  "estimated_cpu_hours": 9.705807224536922,
+  "estimated_disk_bytes": 4481365728,
+  "evaluation_excluded": true,
+  "extrapolation_not_a_guarantee": true,
+  "milestones": [
+    2,
+    100,
+    400
+  ],
+  "new_ci_fits": 84,
+  "new_isc_fits": 0,
+  "reference_context_width": 3758,
+  "reused_ci_cells": 12,
+  "timing_contingency": 2
+}

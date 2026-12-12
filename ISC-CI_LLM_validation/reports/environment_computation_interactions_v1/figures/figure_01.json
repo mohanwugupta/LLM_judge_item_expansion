@@ -1,0 +1,20 @@
+{
+  "figure": 1,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_01.pdf": "59152a1a44e6d5e4153adad85accb590f8b1d6e36483f739fd1975c6bb7763d8",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_01.png": "184c8f39e81566b652371515e8928a764a360f9569de0c0aa0df6bd7a18ecc37",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_01_source.csv": "c7c2df869d2b9383a5512a3a3b381c34aea94436e07302bf11e68c842cce8a37"
+  },
+  "nonblank": true,
+  "note": "Effective contexts under each registered prior; exact prior moments. Posterior uncertainty and MC parity remain in the source tables.",
+  "scientific_status": "evaluated",
+  "signature": "9eaeaedcaae241885a8bd245f1e20137a14597ba9cbbcdb42bb3c263f114537c",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/experience_summary.csv": "3fc40e83cd3b2d3a1d9033de7309b19cea1d9801a089eb62d6ccbfe7d7305003"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/A/experience_summary.csv"
+  ],
+  "title": "Context sampling and induced experience",
+  "undefined_rows_not_zero_filled": 0
+}

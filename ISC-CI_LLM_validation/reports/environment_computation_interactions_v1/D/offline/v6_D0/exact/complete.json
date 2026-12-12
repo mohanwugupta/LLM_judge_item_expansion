@@ -1,0 +1,9 @@
+{
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/exact/items.csv.gz": "016442573c0a420d23e40a0e2ad5a4fdeff4e47bb226d15d77b52fb00cbc7b7a",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/exact/scorer_parity.csv": "048fd9a5740f2d3f4895338db3837a5009fe06265dafd33c24495816b5678965",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/offline/v6_D0/exact/trials.csv.gz": "a6703ab5862a6b8b83ba8e46ccba23e94e94c29d131747cbb56f5495090a37ff"
+  },
+  "fixed_decision_parameters": true,
+  "original_scorer_parity": true
+}

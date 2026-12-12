@@ -1,0 +1,22 @@
+{
+  "figure": 3,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_03.pdf": "f1908cab4e3b2f336fb33d95cb3af8bd13a976000a092d488a6cc7572d038d1d",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_03.png": "f99035cfc52d36a916d5e72389ff8af7c1df5ba4f27fed2e1115ed6137b28c98",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_03_source.csv": "bfaa26ed5a8dc8d3fe46b9a84647160a65ebf9e4b188d602fb73c12da3544161"
+  },
+  "nonblank": true,
+  "note": "Descriptive macro feature/seed/draw balanced Brier; lower is better. OOF decoder transfer on known objects, not encoding unseen concepts. Paired tests are separate.",
+  "scientific_status": "evaluated",
+  "signature": "2e8fd5519b7ab24552fd96de8c04db18e4ba2118ab9df9d5908357b181f3c792",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/paired_contrasts.csv": "16891d595a7cf460f473afe9844599c433d4d6cdcea6d436322ad122cac82fdb",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv": "9cd950852358eedf72dfc10f1797ec06192a62eef2f51d8cbd7cb3f69b090bc2"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/reconstruction.csv",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/B/paired_contrasts.csv"
+  ],
+  "title": "Target-excluded semantic property recovery",
+  "undefined_rows_not_zero_filled": 0
+}

@@ -1,0 +1,20 @@
+{
+  "figure": 6,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_06.pdf": "b381eae472918e2e2951fdc867f2826f1cac23cf74c7254fc1fda20f90e28eb3",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_06.png": "d09847c0134b6ccec412544a7f28dd38079def436edb5c0c1319ecd46a93d55f",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_06_source.csv": "87de6905c7325c830cc143e79073e83de055b136edd59debb9b57d3b1ff1c57b"
+  },
+  "nonblank": true,
+  "note": "Direct paired interaction estimates and intervals, not differences of significance. No averaging correlations across datasets. Other stages and task interactions remain in C tables.",
+  "scientific_status": "evaluated",
+  "signature": "e7fc564f483bea803c5abaa4367b5b25b01c7e3e8b23552673579899f993807f",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/C/interaction_estimates.csv": "8b36a20c9ce313ad83a0dc8face757929ee6c389bcbcc5581b6412205bcb2359"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/C/interaction_estimates.csv"
+  ],
+  "title": "Environment by computational mechanism interactions",
+  "undefined_rows_not_zero_filled": 0
+}

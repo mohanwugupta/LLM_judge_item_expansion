@@ -1,0 +1,8 @@
+outcome,task,dataset,mean_prediction,interpretation
+behavioral,phenomena,Conclusion Typicality,0.4740698283569067,descriptive_only_no_human_outcome
+behavioral,phenomena,Monotonicity,0.4226628826203406,descriptive_only_no_human_outcome
+behavioral,phenomena,Non-Monotonicity (Cross-Category),0.38671793537784604,descriptive_only_no_human_outcome
+behavioral,phenomena,Non-Monotonicity (In-Category),0.3741637114406964,descriptive_only_no_human_outcome
+behavioral,phenomena,Premise Diversity,0.4774418500006824,descriptive_only_no_human_outcome
+behavioral,phenomena,Premise-Conclusion Similarity,0.40006797331804406,descriptive_only_no_human_outcome
+behavioral,phenomena,Thematic Match,0.2332194961031793,descriptive_only_no_human_outcome

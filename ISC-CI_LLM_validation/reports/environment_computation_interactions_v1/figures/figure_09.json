@@ -1,0 +1,22 @@
+{
+  "figure": 9,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_09.pdf": "4ac0e3051c10fdc912c0629a5ea2c5a3abbf9f9bdfcc43566b0f8c5661c6b407",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_09.png": "799cb46994a132a35938b518eb73f3ef035ce306f4c2603dbae03b13a7fb3beb",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_09_source.csv": "2edb65084ac2a51348ea988f1211c2e772078c66c96c8cbe28b7239d0ba24b08"
+  },
+  "nonblank": true,
+  "note": "Four-seed paired Brier-excess contrasts; positive learned-minus-reference favors the reference. Analytical-superiority interpretation is forbidden if any readout fails convergence.",
+  "scientific_status": "evaluated",
+  "signature": "c8fa52bddb714d5c2c1f85e995ca7adbe798a2bfbaff79da263d5e66d359ed06",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_application_status.csv": "d8537a68567a60911579f3001928f20073d21427ae7d60f0fe9b1062ed244b21",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_computational.csv": "33dffd1542dcf2541020e329c251babfa8d5c33be530c7b48b8a81fa643db281"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_computational.csv",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/E/independent_query_application_status.csv"
+  ],
+  "title": "Mathematical versus independently learned application",
+  "undefined_rows_not_zero_filled": 0
+}

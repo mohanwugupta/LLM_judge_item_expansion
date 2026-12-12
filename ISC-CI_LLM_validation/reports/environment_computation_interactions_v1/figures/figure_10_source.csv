@@ -1,0 +1,10 @@
+environment,classification,outcome_tests,label
+human_original,inconclusive_precision,102,inconclusive_precision
+human_original,noninferior,36,noninferior
+human_original,reliable_deterioration,6,reliable_deterioration
+human_unified,inconclusive_precision,54,inconclusive_precision
+human_unified,noninferior,86,noninferior
+human_unified,reliable_deterioration,4,reliable_deterioration
+v6,inconclusive_precision,55,inconclusive_precision
+v6,noninferior,87,noninferior
+v6,reliable_deterioration,2,reliable_deterioration

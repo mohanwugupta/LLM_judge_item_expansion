@@ -1,0 +1,9 @@
+environment,family,variant,draw,distribution,support_stratum,total_supports,defined_supports,context_entropy_bits,query_entropy_bits,context_information_bits,exact_posterior,expectation
+v6,D0,source_k10,-1,common_D0,cross_category,20,20,1.7752975809430385,0.1474188491610035,10.100451770477019,True,Monte Carlo over supports
+v6,D0,source_k10,-1,common_D0,within_category,492,492,6.3569075354978395,0.10143771483793523,5.518841815922217,True,Monte Carlo over supports
+v6,D0,source_k10,-1,own,cross_category,20,20,1.7752975809430385,0.1474188491610035,10.100451770477019,True,Monte Carlo over supports
+v6,D0,source_k10,-1,own,within_category,492,492,6.3569075354978395,0.10143771483793523,5.518841815922217,True,Monte Carlo over supports
+nova,D0,unrestricted,-1,common_D0,cross_category,171,171,5.583311203300196,0.46698039783845485,6.666987214606137,True,Monte Carlo over supports
+nova,D0,unrestricted,-1,common_D0,within_category,341,341,8.117015173215634,0.45380192952285653,4.133283244690699,True,Monte Carlo over supports
+nova,D0,unrestricted,-1,own,cross_category,171,171,5.583311203300196,0.46698039783845485,6.666987214606137,True,Monte Carlo over supports
+nova,D0,unrestricted,-1,own,within_category,341,341,8.117015173215634,0.45380192952285653,4.133283244690699,True,Monte Carlo over supports

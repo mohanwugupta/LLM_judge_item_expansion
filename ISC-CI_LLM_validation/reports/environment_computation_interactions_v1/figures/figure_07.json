@@ -1,0 +1,20 @@
+{
+  "figure": 7,
+  "files": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_07.pdf": "b1851ffa99f6f1d7114e16bd4bae0de1f0b91c30bfb79607b44cd06448275ba3",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_07.png": "05d8ab70c2affa49cc80fbb7e3ad4b5ac31931ba528ad2f2fafc9cb66742ad70",
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/figures/figure_07_source.csv": "68a96b192b3bfceac43db05a5a51d4cfe58b427bd5cf604ba0e638eae4873b23"
+  },
+  "nonblank": true,
+  "note": "All candidates, including invalid and separately named relaxed draws. Bridge decrease is a structural diagnostic, not a behavioral effect. Registered drop gate: 0.05; separation gate: 0.02; control movement: 0.25.",
+  "scientific_status": "evaluated",
+  "signature": "a7c6bdf6feca52c2db36d876e9ec76ea06539cfb7ab499f86bd0fbe06b720e26",
+  "source_hashes": {
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv": "e932da6594e0ee9de45543b115bd517088918738d47f4c5d68261e94dc07daff"
+  },
+  "source_tables": [
+    "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/environment_computation_interactions_v1/D/validity.csv"
+  ],
+  "title": "Cross-category manipulation validity",
+  "undefined_rows_not_zero_filled": 0
+}

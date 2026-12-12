@@ -1,0 +1,19 @@
+{
+  "version": "environment_computation_interactions_v1",
+  "reference_commit": "b53b4074dc2a3c949ccd4f697899b3d0d15d6d85",
+  "seeds": [0, 1, 2, 3],
+  "matrix_draws": [0, 1, 2],
+  "isc_epochs": 40,
+  "ci_epochs": 400,
+  "episodes_per_epoch": 1024,
+  "bootstrap_draws": 2000,
+  "readout_train_episodes": 2048,
+  "readout_test_episodes": 512,
+  "sampling_effective_fraction": 0.8,
+  "sampling_primary": ["A2_specificity", "A5_cross_category"],
+  "analysis_workers": 2,
+  "training_workers": 1,
+  "resource_limits": {"rss_bytes": 6000000000, "disk_bytes": 25000000000, "cpu_hours": 48},
+  "no_paid_calls": true,
+  "no_reference_retraining": true
+}
