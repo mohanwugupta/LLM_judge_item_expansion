@@ -1,0 +1,7 @@
+# Consolidated Research Results
+
+Reference 1cf236d8f3b02710b29d891a09b840e0de352468. [Frozen configuration](../../configs/functional_predictive_foundations.json). Historical artifacts unchanged; four paired neural seeds are not four environments. No paid calls, new labels, human responses or encoder/context training.
+
+Semantic structure, its learned accessibility, the distribution of context experience and the application rule are distinct determinants of model behavior. Automated feature inventories provide a way to vary these factors, not a proof that any particular cognitive mechanism is uniquely correct. Global geometry is insufficient, statistical compression is a strong accessibility control, and input quality changes the usefulness of learned application. The new matched control results and out-of-sample risk tests qualify these claims; independently observed human generalization remains unresolved.
+
+[A](EXPERIMENT_A_FUNCTIONAL_SEMANTIC_CONTROL.md), [B](EXPERIMENT_B_PREDICTIVE_ERROR_THEORY.md), [C](EXPERIMENT_C_INDEPENDENT_BEHAVIORAL_VALIDATION.md), [D](EXPERIMENT_D_CONDITIONAL_MECHANISM_ANALYSIS.md), [ledger](MASTER_RESEARCH_QUESTION_LEDGER.csv). Historical comparison labels and source inventories are preserved; source-only, completion, probability threshold and min-prevalence choices must not be collapsed into a single V4 condition. Neither improved reconstruction nor a failed external coverage gate justifies replacing native ISC-CI.

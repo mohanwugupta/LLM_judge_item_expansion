@@ -80,3 +80,9 @@ ISC-CI_LLM_validation/inputs/mechanistic_foundations_v1_outputs.part22.tar.gz fi
 ISC-CI_LLM_validation/inputs/mechanistic_foundations_v1_outputs.part23.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/inputs/mechanistic_foundations_v1_outputs.part24.tar.gz filter=lfs diff=lfs merge=lfs -text
 ISC-CI_LLM_validation/inputs/mechanistic_foundations_v1_outputs.part25.tar.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/inputs/functional_predictive_foundations_v1_outputs.part*.tar.zst filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/**/*.csv.gz filter=lfs diff=lfs merge=lfs -text
+ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/**/*.npz filter=lfs diff=lfs merge=lfs -text
+# Preserve verbatim upstream warning output in frozen test evidence.
+ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/TDD_EVIDENCE.md whitespace=-blank-at-eol
+ISC-CI_LLM_validation/artifacts/functional_predictive_foundations_v1/publication_recovery_v1/regression.log whitespace=-blank-at-eol

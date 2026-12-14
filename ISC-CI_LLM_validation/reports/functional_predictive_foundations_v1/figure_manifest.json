@@ -1,0 +1,122 @@
+[
+  {
+    "caption": "Paired differences versus native; A analytic controls are all-target matched. Neither axis establishes a beneficial tradeoff by itself.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_01.pdf": "f5b0a8fc14eaa6fa532525468fa7bb707ae9dbe1dea72f3135921212b5ae446d",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_01.png": "ec85c6abdcad753d71050fe23ed3fa1058fb4089d36ea9655a97c7124c3ebbf4",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_01_source.csv": "65e6e69ae560caca0bbd89a67c5ae6277661370eba74550c3eeb9650c17cf712"
+    },
+    "nonblank": true,
+    "number": 1,
+    "rows": 10,
+    "title": "Does better feature access preserve semantic control?"
+  },
+  {
+    "caption": "Same downstream rows, targets, schedules and capacity within family. Direct heads explicitly mask; learned heads must suppress irrelevant outputs.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_02.pdf": "e3e372568e879089d2a29a7b5291a71e7a4f2c60dba7c7f52a88ad5185bfeca2",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_02.png": "0f5b0380e5f4ec6c8ccffd88e359bae12ca1d7dfb9d98d96f3d0ead2e574897f",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_02_source.csv": "3c9d66b194df35394fa56f27b4bf184df18ca40ee7a305aca8ba754f36bc80cc"
+    },
+    "nonblank": true,
+    "number": 2,
+    "rows": 24,
+    "title": "Information-matched frozen-hub control"
+  },
+  {
+    "caption": "Both axes derive from training-query errors; they are not measured test prediction accuracy.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_03.pdf": "00ebaf7dc9e668811ac579bac5c9e5eaf8252d24881e430375cda449b702dabc",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_03.png": "2bca228f4c669853a805b4a46554e0d7a6e292a293184e507fdf01b75d8fc76d",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_03_source.csv": "94939717b6e5554e4c186bd47990fed13a8150dbbc65796a5b4edba5e55a6280"
+    },
+    "nonblank": true,
+    "number": 3,
+    "rows": 424,
+    "title": "Global and posterior-relevant errors differ"
+  },
+  {
+    "caption": "E1--E5 match global error and FP/FN counts exactly; featurewise/prevalence residual confounds are reported. Error structure is not uniquely identified by MSE.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_04.pdf": "df9fc9593f51bfda088833a184386244e8d9cae6e30fd121a518f48e9a0e1554",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_04.png": "daabb5591502a1871d1e54124cd8e59101b71fe9195d17f65de047ba61295af1",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_04_source.csv": "073e5b03830df571dd36252aabc9647efe78ce3417f20c470f6b1436a3aa93f4"
+    },
+    "nonblank": true,
+    "number": 4,
+    "rows": 504,
+    "title": "Equal error counts, different error placement"
+  },
+  {
+    "caption": "Exact retrospective identity: total=a\u00b2+b\u00b2+2ab. A negative cross term is cancellation, not negative error or causal mediation.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_05.pdf": "6fd8dbfba2d666e889466152a725be897747e0c5368c4db1ece45a0ce5ffce37",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_05.png": "4171d6e8d611c28ea964ab53453219b34f761075e93d4562156e1c811c00b81f",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_05_source.csv": "1178ea80617828be6842eb12f0594432e7361bdf2294bac3a31cfa998e320959"
+    },
+    "nonblank": true,
+    "number": 5,
+    "rows": 192,
+    "title": "Context and membership errors can cancel"
+  },
+  {
+    "caption": "Empirical grouped response, not an exact derivation of learned application. Previously examined representations are retrospective transfer.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_06.pdf": "0a46ce1eb056e2d59c4ec04e845e9184dc718636a529bc9e70e9f7e286d8cbc3",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_06.png": "60ae56d52449ad5ada8ecb78039ee393536119b5afc0d83280f905983ac18c4c",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_06_source.csv": "705c10a6a932c0cb83334d3aec0f4a91e1307fb6b777e17e088005bc70aa84ae"
+    },
+    "nonblank": true,
+    "number": 6,
+    "rows": 96,
+    "title": "Controlled errors predict actual-representation risk?"
+  },
+  {
+    "caption": "Signed within-representation contrasts; direct interactions, not differences between significance levels.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_07.pdf": "1b2da3694354473d7d5b40b736aee252218fcabdcf5ee2e05dd1900a90b8b520",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_07.png": "26eaef2ca0f921843f183d32fd04513aa8944d5fd8e9e1523886b9296ada5ac2",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_07_source.csv": "043ac9c85db6ed4022eec1bba07269e0c66d42f27c05bf5fcfa213ab0566c9f2"
+    },
+    "nonblank": true,
+    "number": 7,
+    "rows": 48,
+    "title": "Predicting the direction of mechanism advantages"
+  },
+  {
+    "caption": "Coverage is not a human effect estimate. No independent source meets both frozen gates; no outcomes are fabricated.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_08.pdf": "f39a93af58fd62407d27ca187383ab5617d2b813a469b047aeec4fe16978ed15",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_08.png": "d8bf03efe83667187d7e962b985a32cd277345d6d63424cf16e76b291f96921e",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_08_source.csv": "9bc4d4a59a07c11733ec9395f812110ff57d6d409e723aa396c0fc098bde73ab"
+    },
+    "nonblank": true,
+    "number": 8,
+    "rows": 24,
+    "title": "Independent behavioral evidence remains a coverage problem"
+  },
+  {
+    "caption": "Cardinality-dependent mass and without-replacement denominator are included. Three-plus premises are unsupported, not assigned an exact posterior.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_09.pdf": "e3e0e4a29d04535ab4b01accbe2b6190dfd2f456296ad8d4eaf75ac4840722c3",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_09.png": "8702c437de8df49aa52068d732a3ae82758ec00615d88a6a703ef3ec579732f1",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_09_source.csv": "617c82a7aa95b4154563e2238e60fde46a6dd28a249812ea49baa46e497080b6"
+    },
+    "nonblank": true,
+    "number": 9,
+    "rows": 240,
+    "title": "Sampler-correct premise-extension prediction"
+  },
+  {
+    "caption": "Automated feature construction enables interventions; similarity geometry alone, an exact identity, or an in-sample fit does not establish an account of human cognition.",
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_10.pdf": "7c0d3752feda6178b3ecba9eec736f14fe1e5865ebebaac6efaf79d164aedbc9",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_10.png": "233cd547bee0d069be843b993d4ab8a96974e6d11db2f375d3317740abe9f4a0",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/figures/figure_10_source.csv": "7db51e7b24aa581db46c4878af067e92296260ca2689ef7223df5463695a69a9"
+    },
+    "nonblank": true,
+    "number": 10,
+    "rows": 5,
+    "title": "Semantic knowledge, learning and inference are distinct claims"
+  }
+]

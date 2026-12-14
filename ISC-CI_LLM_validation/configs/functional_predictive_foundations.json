@@ -1,0 +1,17 @@
+{
+  "version": "functional_predictive_foundations_v1",
+  "reference_commit": "1cf236d8f3b02710b29d891a09b840e0de352468",
+  "no_paid_calls": true,
+  "no_encoder_training": true,
+  "no_reference_changes": true,
+  "seeds": [0, 1, 2, 3],
+  "primary_environments": ["human_unified", "v6"],
+  "representations": ["R0", "R3_joint", "R3w_matched", "R5_PCA64", "R6_SVD64", "R7_RP64"],
+  "controller": {"epochs": 40, "batch_size": 64, "learning_rate": 0.05, "holdout": 0.2, "draws": [0, 1]},
+  "application_passes": 80,
+  "bootstrap_draws": 2000,
+  "training_workers": 1,
+  "analysis_workers": 2,
+  "resource_limits": {"cpu_hours": 48, "rss_bytes": 6000000000, "disk_bytes": 25000000000},
+  "external_eligibility": {"minimum_items": 20, "minimum_coverage": 0.5, "minimum_items_per_level": 5, "maximum_premises": 2, "aliases": "existing verified aliases only"}
+}

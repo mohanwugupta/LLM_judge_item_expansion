@@ -7331,3 +7331,127 @@ compressed bytes, 27,523 members) but stopped on git add with exit 128. This is 
 publication failure, not a model/analysis failure: complete.json is true and every
 workstream is complete. Retrying staging/publication with the required local Git
 write permissions, without changing scientific code, reports or archived outputs.
+
+## 2026-12-14: Functional And Predictive Foundations V1 Started
+
+New PRD archived in the successor namespace; reference commit is
+`1cf236d8f3b02710b29d891a09b840e0de352468`. The mechanistic study is already
+complete and published. No historical scientific code, checkpoints or matrices
+are changed by this successor. The starting worktree was clean.
+
+Registered design: 192 common-control fits (six frozen representations, two
+environments, four paired seeds, two object/task draws, two fixed heads), 96 new
+application readouts and 328 reused readouts. No semantic encoder or CI400 fits.
+An outcome-blind R0/R3 NOVA control replication is capped at32 conditional fits.
+Source identities, the original ISC capability inventory and exact potential fit
+inventory precede new neural fitting. Human350/full2541semantic+355auxiliary
+pretraining is preserved; the common228 downstream domain does not replace it.
+
+Implemented exact error/cross-term and sampler-cardinality identities, bounded
+rank8 conditional error moments, E1--E5 fixed-matrix corruptions, prospective
+prediction freezes, grouped predictive responses, paired item/seed uncertainty,
+source-backed reporting and a scoped completion-only local publisher. Reuse the
+existing subprocess coordinator, one-fit lock and cumulative resource safeguards.
+
+Observed RED/GREEN evidence: initial math6 failures then6passes; controller4
+failures then4passes; prediction3failures then3passes; initial external3failures
+then3passes; native/packing/freeze validation4failures then4passes; statistics3
+failures then3passes; conditional/forecast/report gates3failures then3passes.
+Later targeted RED/GREEN checks cover unused-item independence, original workbook
+sentinels, weighted covariance and paired episode/query bootstraps. Native replay
+caught the upstream eval()->overridden train(False) incompatibility: explicit
+nn.Module mode switching preserves the original forward computation. Exact native
+prediction/checkpoint parity and resumed-prefix parity pass on fixtures. Two
+end-to-end fixture workflows also pass; these are not new scientific models.
+
+The public Han repository was pinned at
+`0888856bbce044dbc3e4d80d644864781952ab24`; GitHub and Zenodo are the same study.
+Outcome-blind coverage: Experiment1 201/796 compatible, with51unused compatible
+records; Experiment2 658/1228 compatible but652were already evaluated, leaving6.
+Neither passes both frozen independence and coverage gates. Bhatia's original
+OSF repository is available (not missing code). Archived its file metadata,
+original scoring source and checksummed workbooks without executing external
+code. Bhatia1/3 common-domain coverage is100/300 and72/300, all previously used;
+Experiments2/4 require unrepresented category conclusions. No independent source
+passes the gates. Norm/model-generated example sheets are not silently treated
+as new induction responses. Twenty-four source tables/experiments are audited.
+
+Initial RED math raw log is retained. Other RED outputs were observed in tool
+results and are summarized as such, not fabricated as raw logs. A broad test
+collection attempt also encountered seven unrelated legacy import errors because
+nltk/pyarrow are absent. Required preflight uses all new tests and the unchanged
+previous mechanistic regression suite; this is not a claim that every historical
+test ran. Added openpyxl3.1.5 for read-only original workbook parsing and a
+supplemental requirements file. Full preflight, real-prefix resource profiling,
+production execution and final publication are subsequent gates, not yet claimed
+complete by this entry. See the new WORKFLOW.md for reproduction commands.
+
+Final preflight and retained-prefix profiling passed. All43 new tests passed
+in4.73s; the source-bound regression suite passed434 tests in50.57s, with only
+the two unchanged upstream pandas warnings. Evidence is archived under the new
+study's validation/preflight directory. Additional RED/GREEN checks bind the
+registry files themselves, preserve historical family-specific corrections, keep
+shared corruption draws shared across seeds, balance prospective response and
+contrast directions, exclude the live resource ledger from publication archives,
+and make the completion scratchpad note append-only and idempotent.
+
+The code and four source/input registries are now frozen. Six real retained
+prefixes completed: one epoch for each of the two controller heads in each
+primary environment, plus one application pass per environment. The profile gate
+passed with23058.96 expectedCPU-s (6.41h),46117.93 conservativeCPU-s (12.81h),
+and17,657,286,960 estimated additional output bytes. These are computational
+forecasts, not elapsed-time promises or completed full schedules. Prefix state,
+optimizer and RNG are retained for exact resumption; parity tests passed.
+
+Production command (no paid calls, no encoder/CI400 fits, no automatic push):
+`.venv/bin/python ISC-CI_LLM_validation/run_functional_predictive_foundations.py --stage launch --commit-on-complete`
+The coordinator appends to artifacts/functional_predictive_foundations_v1/
+coordinator.log and gates final reports and the scoped local commit on verified
+scientific completion. Actual launch/process evidence follows below; this note
+alone does not claim that execution or publication completed.
+
+Launch verified: coordinatorPID81919, macOS caffeinate active, repeated frozen
+preflight passed, C's original-source/independence audit completed, and both A/B
+workers are running. First progress check found2 completed40epoch controller
+fits and39 frozen B forecast sets, with0 test cases scored yet and empty worker
+error logs. This is early execution evidence, not scientific completion. Current
+progress and any later failures are recorded in workstreams/*/status.json and
+append-only logs; final publication remains completion-gated.
+
+## Functional Predictive Foundations V1: Scientific Completion
+
+Completed 192 common-controller fits and 96 new application readouts; no ISC or CI400 retraining. All registered workstreams and report/source gates passed. Scientific resource snapshot: 9947.62 checked CPU-seconds. Independent human validation remains unestablished under the frozen coverage/independence gates. Complete results: ISC-CI_LLM_validation/reports/functional_predictive_foundations_v1/index.html. Publication verifies bounded archives before a scoped local commit. No automatic push; see publication_complete.json for the actual commit outcome.
+
+## 2026-12-14: Functional Study Publication Recovery
+
+The user requested collating and pushing the completed study. All A--D gates,
+192 controller fits, 96 application readouts, 424 inference evaluations, ten
+figures and final reports are complete. Reentrant finalize verified the original
+source/checkpoint/report hashes without retraining or regenerating reports.
+Neither conditional NOVA nor native-query reverse-engineering gates triggered.
+
+Publication stopped before the local commit because raw results plus fifteen
+gzip copies reached25,444,993,087bytes, above the unchanged25GB cap. The scientific
+completion manifest remains valid. A separate publication-only XZ repackager
+preserves all required regular-file members, verifies every decompressed SHA256,
+audits removal of only regenerable unpublished gzip copies, and records resources
+without resetting the old ledger. Original scientific code and manifests remain
+frozen. Unlicensed third-party originals remain local with retrieval metadata.
+
+TDD: three expected missing-module failures, then three `_lzma` environment
+failures; implementation switched to the installed XZ CLI without weakening
+roundtrip, tamper, membership, traversal or scoped-cleanup assertions. All46
+new-study/recovery tests passed in5.80s. Original434-test preflight is preserved.
+See PUBLICATION_RECOVERY.md for commands. Archive verification, commit and remote
+push verification are subsequent outcomes, not asserted complete by this entry.
+
+Publication recovery verified all8,212 selected members in15 Zstandard bundles,
+7,906,178,509 archive bytes. Raw results plus archives are21,007,852,438bytes,
+below the unchanged25GB ceiling; old failed-run accounting is preserved. XZ was
+replaced after a deliberately stopped slow partial attempt, with180CPU-s
+conservatively reserved and the original measurements retained. No scientific
+code, matrices, checkpoints, predictions or reports changed. All437 relevant
+regression tests passed in50.88s (the same two upstream pandas warnings); raw
+GREEN evidence is in publication_recovery_v1/regression.log. The original434-test
+scientific preflight remains unchanged. Git LFS staging and remote verification
+follow this completed packaging gate.

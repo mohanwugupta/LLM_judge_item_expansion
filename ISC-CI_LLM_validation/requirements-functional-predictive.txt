@@ -1,0 +1,3 @@
+# Supplement the frozen scientific training environment; no model API client.
+-r requirements-hybrid-improvements.txt
+openpyxl==3.1.5

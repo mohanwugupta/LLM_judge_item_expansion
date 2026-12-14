@@ -1,0 +1,9 @@
+# Behavioral Provenance
+
+Reference 1cf236d8f3b02710b29d891a09b840e0de352468. [Frozen configuration](../../configs/functional_predictive_foundations.json). Historical artifacts unchanged; four paired neural seeds are not four environments. No paid calls, new labels, human responses or encoder/context training.
+
+[Han outcome-blind item audit](../../artifacts/functional_predictive_foundations_v1/C/coverage_v2/item_coverage.csv.gz); [Bhatia item audit](../../artifacts/functional_predictive_foundations_v1/C/Bhatia_coverage/item_coverage.csv.gz).
+
+Independent human validation is not established: no source meets both the frozen compatibility and independence gates. There are 1240 unused compatible records across these sources; this sum is not a pool of independent human experiments and may include model-generated examples. Incompatible or previously used data cannot establish a negative behavioral result.
+
+Public sources: [Han repository](https://github.com/S-J-HAN/InductiveReasoningInLargeLanguageModels), [same-study Zenodo CC-BY4.0 archive](https://zenodo.org/records/8393168), [Bhatia original OSF](https://osf.io/gebqv/). Han repository MIT license and Zenodo license are separately recorded. OSF original checksums and download metadata are retained; no license for a third-party model is inferred from public accessibility. The original OSF node returned no license metadata; its unmodified code/workbooks remain local and are excluded from publication bundles, with checksums and retrieval commands retained. Outcome-blind tables use stimulus columns only. Historical argument signatures ignore premise order but preserve conclusion and premise count; aliases come only from the original singular/plural file. Unused items do not become a fully external experiment. The old preliminary coverage audit is preserved as v1; v2 adds the necessary unused-item gate.

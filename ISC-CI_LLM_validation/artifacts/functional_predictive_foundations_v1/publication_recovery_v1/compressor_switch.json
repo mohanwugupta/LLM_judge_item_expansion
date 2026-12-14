@@ -1,0 +1,11 @@
+{
+  "reason": "Stop slow XZ packaging attempt and use installed Zstandard; no scientific file changes",
+  "discarded": "inputs/functional_predictive_foundations_v1_outputs.part01.tar.xz.partial",
+  "observed_python_cpu_seconds": 43.92,
+  "observed_compressor_cpu_seconds": 61.87,
+  "conservative_attempt_charge_cpu_seconds": 180.0,
+  "superseded_recovery_cpu_seconds": 3.3379890000000003,
+  "superseded_total_cpu_seconds": 10417.604896000004,
+  "preceding_study_cpu_seconds": 10414.266907000005,
+  "all_raw_scientific_files_retained": true
+}

@@ -1,0 +1,25 @@
+dataset,compatible,total,unused_compatible,independent_gate,strength_rating_source
+Han2023_Experiment1,201,796,51,False,True
+Han2023_Experiment2,658,1228,6,False,True
+Bhatia2024/Osherson Predictions,0,22,0,False,False
+Bhatia2024/Premise Typicality,0,254,0,False,False
+Bhatia2024/Premise Similarity,658,1662,169,False,False
+Bhatia2024/Premise Diversity General,0,356,0,False,False
+Bhatia2024/Premise Diversity Specific,298,1592,288,False,False
+Bhatia2024/Conclusion Specificity,0,154,0,False,False
+Bhatia2024/Inclusion Fallacy,287,1070,86,False,False
+Bhatia2024/Inclusion Fallacy Sloman,0,72,0,False,False
+Bhatia2024/Monotonicity General,0,2356,0,False,False
+Bhatia2024/Monotonicity Specific,484,2166,146,False,False
+Bhatia2024/Non-Monotonicity General,0,508,0,False,False
+Bhatia2024/Non-Monotonicity Specific,834,3324,344,False,False
+Bhatia2024/Conclusion Typicality,569,1392,147,False,False
+Bhatia2024/Property Type,0,784,0,False,False
+Bhatia2024/Property Relevance,3,34,3,False,False
+Bhatia2024/Old - Rips,32,60,0,False,True
+Bhatia2024/Old - Osherson E2,0,45,0,False,True
+Bhatia2024/Old - Osherson E4,0,36,0,False,True
+Bhatia2024/New - Exp 1,100,300,0,False,True
+Bhatia2024/New - Exp 2,0,60,0,False,True
+Bhatia2024/New - Exp 3,72,300,0,False,True
+Bhatia2024/New - Exp 4,0,300,0,False,True

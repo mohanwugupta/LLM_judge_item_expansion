@@ -1,0 +1,26 @@
+........................................................................ [ 16%]
+........................................................................ [ 32%]
+........................................................................ [ 49%]
+........................................................................ [ 65%]
+........................................................................ [ 82%]
+........................................................................ [ 98%]
+.....                                                                    [100%]
+=============================== warnings summary ===============================
+ISC-CI_LLM_validation/tests/test_hybrid_improvements_pipeline.py::test_adapter_parity_uses_original_helper_not_native_architecture_constructor
+  /Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/upstream/IntegratedSemanticsControlContextInference/analysis.py:48: SettingWithCopyWarning: 
+  A value is trying to be set on a copy of a slice from a DataFrame.
+  Try using .loc[row_indexer,col_indexer] = value instead
+  
+  See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+    single_premise_arguments["ISC-CI"] = (
+
+ISC-CI_LLM_validation/tests/test_hybrid_improvements_pipeline.py::test_adapter_parity_uses_original_helper_not_native_architecture_constructor
+  /Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/upstream/IntegratedSemanticsControlContextInference/analysis.py:71: SettingWithCopyWarning: 
+  A value is trying to be set on a copy of a slice from a DataFrame.
+  Try using .loc[row_indexer,col_indexer] = value instead
+  
+  See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+    two_premise_arugments["ISC-CI"] = (
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+437 passed, 2 warnings in 50.88s
