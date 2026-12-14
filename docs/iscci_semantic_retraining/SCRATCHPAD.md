@@ -7193,3 +7193,141 @@ The rejected unpublished commit is preserved on local branch
 archive/environment-interactions-pre-lfs-20261212; only that unpublished commit
 is amended to replace the large blob with its LFS pointer. No published history
 is rewritten and no force push is used. Uploaded objects are reused on retry.
+
+## 2026-12-12: Mechanistic Foundations Implementation
+
+New study: artifacts/reports `mechanistic_foundations_v1`; prior verified main
+e78936b9ebdeb40e7b516bded0a145f97faa3029 remains immutable. Read the attached PRD,
+mega PRD, original implementations/manuscripts and prior reports. The scientific
+specification was written before new expensive training. No paid calls, labels,
+new responses, reference retraining or automatic architectural adoption.
+
+Completed initial offline audits: 832 frozen nonmonotonicity traces (16 models x
+52 common original items), per-context algebraic contributions and exact original
+scorer parity; original full-object training target fingerprints, objective/task
+allocation, within-model gradients and previous decoder records. The centered
+context-label heads are full column rank 128/128 for all 16 models. This is a
+theoretical injectivity result, not a claim of float32 losslessness or easy
+accessibility. Actual-probability round trips and matched readouts are separate.
+
+Named objective interventions retain ISC40; R3w is the necessary native expected
+target-weighting control for joint reconstruction. Probes use train-only nested
+selection, float64 optimization, explicit gradient diagnostics and two fixed
+nonlinear starts. Primary A plan is 120 new/24 reused ISC fits, not reference
+retraining. B manipulates Z while X, supports and context inference stay frozen;
+M4 estimates reliability only from sampler-observed training cells and M5 is
+explicitly privileged. B has independent crossed train/test corruption axes;
+zero-noise transfer must retain both independent trained readouts. The 160-pass
+sensitivity forks exact 80-pass optimizer/RNG states without rewriting its
+completed baseline. C hidden/label controls share the identical semantic query
+embedding, never align coordinates and report parameter counts.
+
+TDD raw RED/GREEN logs are `/tmp/mechanistic_*.log` during implementation and are
+archived under the new study's validation directory before launch. Every new
+component began with an executed expected failing test, followed by implementation
+and a passing targeted suite. The first complete new-component regression was
+66 passed in 22.25 s; additional transfer and crossed-pairing tests followed.
+The full old/new regression, actual-prefix forecast and production launch are
+separate gates; this entry does not claim those gates or new training completed.
+
+Reproduction and scope: `mechanistic_foundations/WORKFLOW.md`. Final reports are
+completion-gated. The old 32 missing C contrast/metric combinations remain 20
+deferred computational and 12 unavailable context-behavioral combinations, not
+repaired effects or zero estimates. D selection and predicted response transfer
+are frozen before its human evaluation. E produces prospective designs only.
+
+The first full old/new preflight passed 382 tests in 36.37 s; after native-anchor
+reuse and waited-subprocess CPU accounting, 384 passed in 36.62 s. A final
+pre-production audit found that the newly written nonlinear probe had initially
+rescaled the old MLP regularizer relative to its multi-output squared loss.
+Before any production decoder or intervention fit, matched the original scalar
+MLP objective and added an executed RED/GREEN finite-difference gradient test.
+Earlier synthetic fits and audit snapshots remain preserved as implementation
+evidence, not final scientific outcomes. The current-source gate must be rerun
+before freezing and launching. Native human anchors reuse exact condition/seed
+prediction files; they are not retrained or regenerated for each corruption.
+
+Launch verification: current source-bound preflight passed 386 tests in 36.73 s
+(two unchanged upstream pandas warnings). Code and executed-source snapshots are
+frozen. Actual retained profiles measured ISC epochs ~1.16--1.24 CPU-s, readout
+passes ~0.051--0.102 CPU-s, nested nonlinear probes ~16.68--17.13 CPU-s. The full
+forecast, including registered conditional maxima plus analysis reserve, is
+9.39 expected / 18.78 conservative CPU-hours; estimated additional output 16.99 GB.
+Measured RSS ~1.1 GB. All unchanged resource gates passed.
+
+All 16 frozen episode banks passed original episode/posterior/native prediction
+parity. Actual float32 label-head round trips had no zero probability cells;
+maximum native query-probability discrepancy ~7e-6, consistent with nearly
+recoverable within-model states under a privileged known-head inverse. Do not
+interpret independent compact-readout differences as erased information.
+
+Launched the resumable coordinator with --publish-on-complete. A optimized
+accessibility and B corruption/readout workflows were observed running, with the
+first B readout complete and behavioral evaluation producing original-helper
+parity records. C learned controls remain queued; D/E depend on validated primary
+results. This is a launch/status record, not a completed-study claim. Final
+reports, figures and publication remain completion-gated. See
+mechanistic_foundations/IMPLEMENTATION_STATUS.md and WORKFLOW.md.
+
+## 2026-12-12: Mechanistic Summary Repair And Resume
+
+A stopped after its cached baseline probes, before its new ISC fits. Its summary
+passed `model_seeds` explicitly and also unpacked the same key returned by the
+paired-bootstrap utility, raising a Python TypeError. This is summary metadata,
+not a change to the underlying bootstrap or training results.
+
+Stopped the observed original coordinator and B worker, verified their exit, and
+archived the original registered code, logs, gates and resource record before
+editing. Recovery snapshot `engineering_revisions/summary_resume_v2/snapshot.json`
+records 11,598 completed bound files and six resumable-prefix hashes. The original
+code/scientific source registries remain intact. Added a validated active-registry
+successor using the existing environmental-study recovery pattern; finalization
+and publication now resolve that successor. Resource accounting is cumulative,
+including a 66.63-s conservative stopped-worker accounting bound, never reset.
+
+TDD RED: the cached-probe regression reproduced the exact duplicate-keyword
+TypeError; two successor-registry tests also failed before implementation
+(3 failed / 2 passed). GREEN: all five recovery tests passed in 1.94 s, including
+unchanged cached-probe bytes, original registry preservation, unchanged completed
+checkpoint hashes, permitted advancement of partial prefixes, refusal of
+post-validation source edits and traversal-safe registry pointers. Raw logs:
+`/tmp/mechanistic_summary_resume_red.log` and `_green.log`, archived under the
+versioned recovery directory. Full regression, activation and resumed production
+are subsequent checks; this entry does not claim those already completed.
+
+Recovery validation completed: 391 tests passed in 37.82 s, with only the two
+unchanged upstream pandas warnings. Activated the source-bound successor after
+verifying all 11,598 retained completed files and all six partial-prefix hashes.
+The actual cached-probe summary then completed: 216 rows, four paired model seeds
+and two feature draws throughout. Its preregistered nonlinear-capacity sensitivity
+gate triggered; no thresholds or model settings were changed to obtain that result.
+
+Restarted the coordinator with --publish-on-complete. At the preservation check,
+340 B fits, 16 C readouts and 240 cached A probes were already complete; these are
+reused, not trained again. After restarting, A passed the failed summary stage and
+two new ISC40 models reached verified completion markers. A and B both report
+running; C remains complete. D/E and final reports/publication are still pending.
+Worker/coordinator logs are append-only, so the original A traceback remains in
+the log; current status records and new completion markers distinguish recovery
+progress from that historical error.
+
+## 2026-12-14: Mechanistic Study Completed; Publication Retry
+
+All A--E completion gates are now satisfied. Completed 120 primary ISC40 fits,
+52 triggered conditional ISC40 fits, 376 B readouts, 16 C readouts, and eight
+selected native CI400 fits in D. All 960 primary decoder jobs and 288 conditional
+decoder jobs completed. D/E, original human-task statistics and reporting also
+completed; E contains 610 prospective prediction records, not collected responses.
+
+Final outputs include ten reports, twelve source-backed PNG/PDF figures, the
+consolidated HTML report and reproducibility manifests. Scientific completion
+manifest SHA256: 43bb1597ed6f5505a88575e805dc36f229fd493330681b919e56f17dcf7fd039.
+The final recorded resources were 123,139.35 checked CPU-s (34.21 hours),
+21,620,676,675 study-output bytes and 1,131,905,024 maximum RSS bytes, within the
+unchanged limits. Historical missing-contrast classifications remain explicit.
+
+Automatic publication built and verified 25 Git LFS archives (20,038,145,800
+compressed bytes, 27,523 members) but stopped on git add with exit 128. This is a
+publication failure, not a model/analysis failure: complete.json is true and every
+workstream is complete. Retrying staging/publication with the required local Git
+write permissions, without changing scientific code, reports or archived outputs.

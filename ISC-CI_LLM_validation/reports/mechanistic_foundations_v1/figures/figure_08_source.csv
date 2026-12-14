@@ -1,0 +1,13 @@
+environment,component,difference,label
+human_original,native_delta,0.059280534261515215,human_original / native_delta
+human_unified,native_delta,0.031060209339809082,human_unified / native_delta
+nova,native_delta,0.061832725449709816,nova / native_delta
+v6,native_delta,0.06621023951591345,v6 / native_delta
+human_original,analytic_delta,0.06448099476533668,human_original / analytic_delta
+human_unified,analytic_delta,0.048312180726672434,human_unified / analytic_delta
+nova,analytic_delta,0.013587042523044305,nova / analytic_delta
+v6,analytic_delta,0.018992542054700717,v6 / analytic_delta
+human_original,residual_delta,-0.005200460503821473,human_original / residual_delta
+human_unified,residual_delta,-0.017251971386863362,human_unified / residual_delta
+nova,residual_delta,0.0482456829266655,nova / residual_delta
+v6,residual_delta,0.047217697461212724,v6 / residual_delta

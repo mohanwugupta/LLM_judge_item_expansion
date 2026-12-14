@@ -1,0 +1,17 @@
+centered_rank,condition_number,context_dimension,environment,full_column_rank,interpretation,label_dimension,maximum_recovery_error,model_id,seed
+128,25.415360413804716,128,human_original,True,theoretically_injective_label_head; readout accessibility can still differ,325,3.9968028886505635e-14,A0_context_seed0,0
+128,27.35732827318055,128,human_original,True,theoretically_injective_label_head; readout accessibility can still differ,325,3.71388157456925e-14,A0_context_seed1,1
+128,22.55985432632738,128,human_original,True,theoretically_injective_label_head; readout accessibility can still differ,325,4.063416270128073e-14,A0_context_seed2,2
+128,22.64794563292895,128,human_original,True,theoretically_injective_label_head; readout accessibility can still differ,325,4.1300296516055823e-14,A0_context_seed3,3
+128,15.204316853192044,128,human_unified,True,theoretically_injective_label_head; readout accessibility can still differ,1406,3.5083047578154947e-14,A1_context_seed0,0
+128,16.761167249459877,128,human_unified,True,theoretically_injective_label_head; readout accessibility can still differ,1406,3.419486915845482e-14,A1_context_seed1,1
+128,15.957229523921368,128,human_unified,True,theoretically_injective_label_head; readout accessibility can still differ,1406,3.574918139293004e-14,A1_context_seed2,2
+128,15.145147075384612,128,human_unified,True,theoretically_injective_label_head; readout accessibility can still differ,1406,2.8199664825478976e-14,A1_context_seed3,3
+128,15.402197916492343,128,v6,True,theoretically_injective_label_head; readout accessibility can still differ,3758,3.037323253716567e-14,B0_context_seed0,0
+128,15.384357700996155,128,v6,True,theoretically_injective_label_head; readout accessibility can still differ,3758,2.6201263381153694e-14,B0_context_seed1,1
+128,10.953499427068051,128,v6,True,theoretically_injective_label_head; readout accessibility can still differ,3758,2.3092638912203256e-14,B0_context_seed2,2
+128,11.25812488135433,128,v6,True,theoretically_injective_label_head; readout accessibility can still differ,3758,3.064215547965432e-14,B0_context_seed3,3
+128,15.230745684304756,128,nova,True,theoretically_injective_label_head; readout accessibility can still differ,4872,1.9095836023552692e-14,nova277_restricted228_min4_seed0,0
+128,14.721101121747209,128,nova,True,theoretically_injective_label_head; readout accessibility can still differ,4872,2.1760371282653068e-14,nova277_restricted228_min4_seed1,1
+128,9.706705952920384,128,nova,True,theoretically_injective_label_head; readout accessibility can still differ,4872,2.0872192862952943e-14,nova277_restricted228_min4_seed2,2
+128,14.682707414602188,128,nova,True,theoretically_injective_label_head; readout accessibility can still differ,4872,2.2881521442857816e-14,nova277_restricted228_min4_seed3,3

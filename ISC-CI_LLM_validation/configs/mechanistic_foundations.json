@@ -1,0 +1,55 @@
+{
+  "version": "mechanistic_foundations_v1",
+  "reference_commit": "e78936b9ebdeb40e7b516bded0a145f97faa3029",
+  "seeds": [0, 1, 2, 3],
+  "primary_environments": ["human_unified", "v6"],
+  "replication_environments": ["human_original", "nova"],
+  "isc_epochs": 40,
+  "ci_epochs": 400,
+  "episodes_per_epoch": 1024,
+  "hub": 64,
+  "context_width": 128,
+  "dependent_width": 128,
+  "bootstrap_draws": 2000,
+  "training_workers": 1,
+  "analysis_workers": 2,
+  "A": {
+    "interventions": ["R1_semantic_only", "R2_task_balanced", "R3_joint", "R3w_native_expectation", "R4_linear"],
+    "initial_heldout_families": ["stratified"],
+    "partition_draws": [0, 1],
+    "accessibility_effect_threshold": 0.01,
+    "gradient_tolerance": 0.0001,
+    "decoder_penalties": [0.1, 1.0, 10.0],
+    "decoder_iterations": 2000,
+    "nonlinear_hidden": 16,
+    "capacity_sensitivity_hidden": 32,
+    "maximum_selected_representations": 2
+  },
+  "B": {
+    "error_families": ["N0", "N1", "N2", "N3", "N4", "N5", "N6"],
+    "error_multipliers": [0.5, 1.0, 1.5],
+    "corruption_draws": [0, 1],
+    "readout_passes": 80,
+    "budget_sensitivity_passes": 160,
+    "train_episodes": 2048,
+    "validation_episodes": 512,
+    "test_episodes": 512,
+    "heldout_query_fraction": 0.2,
+    "meaningful_brier_interaction": 0.001
+  },
+  "C": {
+    "hidden_readout_rank": 8,
+    "readout_passes": 80,
+    "novel_bank_maximum": 240,
+    "minimum_direction_agreement": 0.75,
+    "probability_margin": 0.01
+  },
+  "resource_limits": {
+    "cpu_hours": 48,
+    "rss_bytes": 6000000000,
+    "disk_bytes": 25000000000
+  },
+  "no_paid_calls": true,
+  "no_reference_retraining": true,
+  "no_human_selection": true
+}

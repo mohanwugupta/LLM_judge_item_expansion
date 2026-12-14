@@ -1,0 +1,146 @@
+[
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_01.pdf": "3d7352a3ee6a47c1250c713965330a52604ea2a02640f3201da8981915758b6a",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_01.png": "aeaf9ca8fd472d7978ca94ababba9a16bcec79783cffba9a6b625f71143f8657",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_01_source.csv": "e88add13bd2a02d82771577ef9a2d5bcae3a451827bd2b14269831f879475724"
+    },
+    "nonblank": true,
+    "number": 1,
+    "numeric_points": 36,
+    "source_rows": 36,
+    "title": "ISC objective: exact mean task-example allocation"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_02.pdf": "c9490b573c59bfe384664085f6c6d0df496d5c95a58ac6245ea0a4d64aa5c55c",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_02.png": "fd9780515dbf8ca063d4e6fb14f314df990da6fb05403913c54937bd6b58b581",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_02_source.csv": "cec5e761dd127bb6e3fbf66e5cc66b3462be171c5e926a67d05a91c99170a6fc"
+    },
+    "nonblank": true,
+    "number": 2,
+    "numeric_points": 32,
+    "source_rows": 32,
+    "title": "Accessibility after learning-objective interventions"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_03.pdf": "0a895f127d819c0d4965e15e2a0d8048c5ec9cbf6acb6681bddbbe0d9e902c67",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_03.png": "c305e7617c3ab8edc3a09d07132fa1f0b4cf97f53e7a668e8fb0ffce51fd97f1",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_03_source.csv": "7087d3fa2ee8ed0a353b253aece5e86e13007b01e63a6f4e896906b9643f4ce2"
+    },
+    "nonblank": true,
+    "number": 3,
+    "numeric_points": 32,
+    "source_rows": 32,
+    "title": "Target-excluded recovery with matched permitted information"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_04.pdf": "90f40be8bb6e28c125f6e4d97790f4ebfff2b5313f8d63bae2f75dd45ae1d690",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_04.png": "4ca59215254f2746c03ea3462a0b8e16af427889f59ce444b40464cb56d635c2",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_04_source.csv": "12084f67bb8933e2c8dc098ada121c8fd0485c575389c66e35cfffc9ff9a88af"
+    },
+    "nonblank": true,
+    "number": 4,
+    "numeric_points": 57,
+    "source_rows": 57,
+    "title": "Object-disjoint linear accessibility over existing training snapshots"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_05.pdf": "c42bbd8f40875044ad07ed6962c88b65e6feef9f8b94df01463d5a53934bb414",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_05.png": "1b53951907839baed691c9ceec2e8061ad0e84f031159776434361435f2e9942",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_05_source.csv": "f382f1fd473ea0d408ee0b091c7599600c842a49a511966e481263a0dde699fe"
+    },
+    "nonblank": true,
+    "number": 5,
+    "numeric_points": 24,
+    "source_rows": 24,
+    "title": "Information quality by inference mechanism; fixed context source"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_06.pdf": "04b4b46942b6465de4af9c1fd93b53d19e40abe3d8895674e04e96088ecac99d",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_06.png": "5b9140c938ebd0eac29b346334f32217fd9559cd2bef92ce91fee96deffc86da",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_06_source.csv": "e7b3bf9e58894606c5c599ea139ef5132003d446a91de468992cdc24934ca276"
+    },
+    "nonblank": true,
+    "number": 6,
+    "numeric_points": 16,
+    "source_rows": 16,
+    "title": "Intermediate error structure: change in learned-minus-analytic loss gap"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_07.pdf": "3dbb60a02482f8d484c27e077e1879af18b2bf29d82edd602446ea0f7c13353b",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_07.png": "87c1a6169a7158ab6e6edaa8d872252875c92723b370fb5dce88a2deff0e795b",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_07_source.csv": "0357b59963c5415f7d146511782bdd426c39150e64e5d4cc75587ef95a2c127f"
+    },
+    "nonblank": true,
+    "number": 7,
+    "numeric_points": 16,
+    "source_rows": 16,
+    "title": "Learned application versus training-estimated analytical correction"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_08.pdf": "beabb4386eaf4a79b2885c28d0656ddb3ba7f61ecbbf0f1bd045a5da4aef3116",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_08.png": "6556e0ecbf6eb34b7aa045ba50515f7c1777a9c955e8e3d6e75c87008abccd4f",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_08_source.csv": "b768f6823678080fcf5cb75bacda4b88966d845432c2fc557c9b577fe6820e59"
+    },
+    "nonblank": true,
+    "number": 8,
+    "numeric_points": 12,
+    "source_rows": 12,
+    "title": "Native extension effect = mathematical effect + application residual"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_09.pdf": "596d77d7de0b2402978f2649c774f76f5593e445bc4e52559c3e42e127b829b4",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_09.png": "e96a01d1352bc9035eb3d30c3b7bf500d4b8ecc6d4f786256b276dc2f869dd31",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_09_source.csv": "6fc4c61f26172f7addf2877e6546940c46260ae7f6c4322d9aebed04a4a5182d"
+    },
+    "nonblank": true,
+    "number": 9,
+    "numeric_points": 208,
+    "source_rows": 208,
+    "title": "Native and mathematical extension effects on original human items"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_10.pdf": "7d121f329a8b055f76174944cd3ba361d42320a641c84cfe7518096cf5f4af7b",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_10.png": "d937939d0c7a4398e9dbcd6a4a373743096727098c258f4a3b5bfbfaf4022096",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_10_source.csv": "260cd58df477fbda534eca371b8bee9a2f46c380561eaa728b796faf95e7e335"
+    },
+    "nonblank": true,
+    "number": 10,
+    "numeric_points": 6,
+    "source_rows": 6,
+    "title": "Integrated representation by application interaction"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_11.pdf": "95a468a0ef30823ed867a714d48e737e8c7bda2fc0b02052de35aa06f03007e1",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_11.png": "031509a5d2218a752278f84a24bdefd45030c2aa906b7657769312fbb902b66e",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_11_source.csv": "8a37285751af5328a5c618ef3f3d40a660c86fb23bdd343f29463c895fbe3b05"
+    },
+    "nonblank": true,
+    "number": 11,
+    "numeric_points": 8,
+    "source_rows": 8,
+    "title": "Frozen response-function predictions versus observed new-encoder gaps"
+  },
+  {
+    "files": {
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_12.pdf": "0e5427af86d3fd3500600b82bbcf6caf3657c12e12467d94deea503df6fdebec",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_12.png": "7d0717beee2493b2294a525443aa55612f7661b7c20cae89712e57eeb626409a",
+      "/Users/mg9965/Library/CloudStorage/Box-Box/ResearchProjects/FalseMemoryISC-CI/LLM_judge_item_expansion/ISC-CI_LLM_validation/reports/mechanistic_foundations_v1/figures/figure_12_source.csv": "432a4f11417a935d0244db8c5d0cc544110867ce057a6ebbbe2987638825a635"
+    },
+    "nonblank": true,
+    "number": 12,
+    "numeric_points": 12,
+    "source_rows": 12,
+    "title": "Prospective diagnostic stimuli: native-minus-mathematical extension effects"
+  }
+]
